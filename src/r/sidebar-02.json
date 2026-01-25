@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sidebar-02",
+  "type": "registry:block",
+  "title": "Sidebar 02",
+  "description": "A simple statistics block",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-02/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/sidebar-02/page.tsx"
+    }
+  ]
+}

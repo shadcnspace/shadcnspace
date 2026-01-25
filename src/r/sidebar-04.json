@@ -1,0 +1,43 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sidebar-04",
+  "type": "registry:block",
+  "title": "Sidebar 04",
+  "description": "A simple statistics block",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "card",
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-04/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/sidebar-04/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-04/nav-main.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar04/nav-main.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-04/app-sidebar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar04/app-sidebar.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-04/sidebar-footer.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar04/sidebar-footer.tsx"
+    }
+  ]
+}

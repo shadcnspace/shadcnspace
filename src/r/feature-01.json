@@ -1,0 +1,34 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "feature-01",
+  "type": "registry:block",
+  "title": "Feature 01 - Feature with Testimonials",
+  "description": "A trust focused feature section combining a highlighted customer testimonial with supporting benefit cards, perfect for product or SaaS pages to showcase social proof and reinforce key advantages.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "avatar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/feature-01/page.tsx",
+      "content": "import Feature01 from \"@/components/shadcn-space/blocks/feature-01/index\"\r\n\r\nconst page = () => {\r\n  return (\r\n    <Feature01/>\r\n  )\r\n}\r\n\r\nexport default page",
+      "type": "registry:page",
+      "target": "app/feature-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/feature-01/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/feature-01/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/feature-01/feature.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/feature-01/feature.tsx"
+    }
+  ]
+}

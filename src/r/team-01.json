@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "team-01",
+  "type": "registry:block",
+  "title": "Team 01 - Creative Team Showcase",
+  "description": "A vibrant team section featuring profile cards with roles and social links, perfect for agencies or startups to humanize their brand, highlight talent, and build authentic connections.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/team-01/page.tsx",
+      "content": "import Team from \"@/components/shadcn-space/blocks/team-01/team\";\r\n\r\nconst Team01 = () => {\r\n  return (\r\n    <>\r\n      <Team />\r\n    </>\r\n  );\r\n};\r\n\r\nexport default Team01;\r\n",
+      "type": "registry:page",
+      "target": "app/team-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/team-01/team.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/team-01/team.tsx"
+    }
+  ]
+}

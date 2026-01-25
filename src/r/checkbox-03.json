@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "checkbox-03",
+  "type": "registry:component",
+  "title": "Checkbox-03 - Checkbox with colors",
+  "description": "Checkbox component",
+  "dependencies": [],
+  "registryDependencies": [
+    "checkbox",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/checkbox/checkbox-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/checkbox/checkbox-03.tsx"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-list",
+  "type": "registry:component",
+  "title": "Default",
+  "description": "Animated List component",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-list/animated-list.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-list/animated-list.tsx"
+    }
+  ]
+}

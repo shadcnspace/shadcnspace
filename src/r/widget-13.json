@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "widget-13",
+  "type": "registry:block",
+  "title": "Widget 13",
+  "description": "A upcoming schedule widget block",
+  "dependencies": [
+    "@iconify/react",
+    "react-icons"
+  ],
+  "registryDependencies": [
+    "card",
+    "tabs",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/widget-13/page.tsx",
+      "content": "import Widget13 from \"@/components/shadcn-space/blocks/widget-13/widget13\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Widget13 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/widget-13/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/widget-13/widget13.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/widget-13/widget13.tsx"
+    }
+  ]
+}

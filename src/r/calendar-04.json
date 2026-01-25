@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-04",
+  "type": "registry:component",
+  "title": "Calendar 04 - Dialog calendar",
+  "description": "Calendar component",
+  "dependencies": [
+    "faker",
+    "daterange"
+  ],
+  "registryDependencies": [
+    "calendar",
+    "dialog",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-04.tsx"
+    }
+  ]
+}

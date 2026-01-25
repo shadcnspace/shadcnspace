@@ -1,0 +1,32 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "table-11",
+  "type": "registry:block",
+  "title": "Table 11",
+  "description": "A recent projects table block",
+  "dependencies": [
+    "react-icons",
+    "react-apexcharts"
+  ],
+  "registryDependencies": [
+    "card",
+    "checkbox",
+    "table",
+    "tabs",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/table-11/page.tsx",
+      "content": "import Table11 from \"@/components/shadcn-space/blocks/table-11/table11\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Table11 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/table-11/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/table-11/table11.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/table-11/table11.tsx"
+    }
+  ]
+}

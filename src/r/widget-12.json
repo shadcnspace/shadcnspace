@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "widget-12",
+  "type": "registry:block",
+  "title": "Widget 12",
+  "description": "A developer card widget block",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/widget-12/page.tsx",
+      "content": "import Widget12 from \"@/components/shadcn-space/blocks/widget-12/widget12\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Widget12 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/widget-12/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/widget-12/widget12.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/widget-12/widget12.tsx"
+    }
+  ]
+}

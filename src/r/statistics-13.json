@@ -1,0 +1,34 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "statistics-13",
+  "type": "registry:block",
+  "title": "Statistics 13",
+  "description": "A simple statistics block",
+  "dependencies": [
+    "moment",
+    "react-apexcharts"
+  ],
+  "registryDependencies": [
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-13/page.tsx",
+      "content": "import Statistics13 from \"@/components/shadcn-space/blocks/statistics-13/statistics13\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Statistics13 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/statistics-13/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-13/statistics13.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/statistics-13/statistics13.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-13/styles/style.css",
+      "content": ".rounded-pill-bars .apexcharts-rangebar-area {\r\n    clip-path: inset(9% 0 11% round 24px);\r\n}",
+      "type": "registry:style",
+      "target": "components/shadcn-space/blocks/statistics-13/styles/style.css"
+    }
+  ]
+}

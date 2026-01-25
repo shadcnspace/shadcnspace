@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "textarea-07",
+  "type": "registry:component",
+  "title": "Textarea-07 - Textarea with floating label",
+  "description": "Textarea component",
+  "dependencies": [],
+  "registryDependencies": [
+    "textarea",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/textarea/textarea-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/textarea/textarea-07.tsx"
+    }
+  ]
+}

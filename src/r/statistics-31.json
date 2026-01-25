@@ -1,0 +1,36 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "statistics-31",
+  "type": "registry:block",
+  "title": "Statistics 31",
+  "description": "A earning statistics block",
+  "dependencies": [
+    "react-apexcharts",
+    "@iconify/react",
+    "react-icons"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-31/page.tsx",
+      "content": "import Statistics31 from \"@/components/shadcn-space/blocks/statistics-31/statistics31\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Statistics31 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/statistics-31/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-31/statistics31.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/statistics-31/statistics31.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-31/styles/style.css",
+      "content": ".rounded-bars .apexcharts-bar-series.apexcharts-plot-series .apexcharts-series path {\r\n    clip-path: inset(0 0 5% 0 round 20px);\r\n}",
+      "type": "registry:style",
+      "target": "components/shadcn-space/blocks/statistics-31/styles/style.css"
+    }
+  ]
+}

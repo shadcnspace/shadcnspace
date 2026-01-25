@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "statistics-16",
+  "type": "registry:block",
+  "title": "Statistics 16",
+  "description": "A sales profit statistics block",
+  "dependencies": [
+    "react-apexcharts",
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "card",
+    "button",
+    "badge",
+    "tabs"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-16/page.tsx",
+      "content": "import Statistics16 from \"@/components/shadcn-space/blocks/statistics-16/statistics16\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Statistics16 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/statistics-16/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-16/statistics16.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/statistics-16/statistics16.tsx"
+    }
+  ]
+}

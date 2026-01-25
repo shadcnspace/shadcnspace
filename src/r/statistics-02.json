@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "statistics-02",
+  "type": "registry:block",
+  "title": "Statistics 02 - Business Metrics Bar",
+  "description": "A horizontal KPI bar displaying orders, sales, profit, and expenses with weekly change indicators, ideal for dashboards to monitor short-term performance and trends at a glance.",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-02/page.tsx",
+      "content": "import Statistic from \"@/components/shadcn-space/blocks/statistics-02/statistics\";\r\n\r\nexport default function StatisticsPage() {\r\n    return (\r\n        <section className=\"min-h-screen flex items-center justify-center\">\r\n            <Statistic />\r\n        </section>\r\n    )\r\n}",
+      "type": "registry:page",
+      "target": "app/statistics-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/statistics-02/statistics.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/statistics-02/statistics.tsx"
+    }
+  ]
+}

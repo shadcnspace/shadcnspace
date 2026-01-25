@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-02",
+  "type": "registry:block",
+  "title": "Dropdown 02 - Notifications Dropdown",
+  "description": "A real-time notifications dropdown displaying upcoming events, meetings, and reminders with timestamps and unread count—keeping users informed without leaving their workflow.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "badge",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/dropdown-02/page.tsx",
+      "content": "import Dropdown from \"@/components/shadcn-space/blocks/dropdown-02/dropdown\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { BellRing } from \"lucide-react\";\r\n\r\nconst page = () => {\r\n  return (\r\n    <Dropdown\r\n      defaultOpen={true}\r\n      align=\"center\"\r\n      trigger={\r\n        <Button className=\"rounded-full h-5 w-5\">\r\n          <BellRing className=\"size-4\" />\r\n        </Button>\r\n      }\r\n    />\r\n  );\r\n};\r\n\r\nexport default page;\r\n",
+      "type": "registry:page",
+      "target": "app/dropdown-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dropdown-02/dropdown.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dropdown-02/dropdown.tsx"
+    }
+  ]
+}

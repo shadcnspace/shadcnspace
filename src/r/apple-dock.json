@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "apple-dock",
+  "type": "registry:component",
+  "title": "Default",
+  "description": "Apple Dock component",
+  "dependencies": [
+    "motion",
+    "lucide-react",
+    "class-variance-authority"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/apple-dock/apple-dock.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/apple-dock/apple-dock.tsx"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "services-02",
+  "type": "registry:block",
+  "title": "Services 02 - Services Animated Block",
+  "description": "A premium dark mode services section with interactive list, visual preview, and detailed descriptions, ideal for creative agencies to showcase capabilities while maintaining a bold, modern brand presence.",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/services-02/page.tsx",
+      "content": "import Services from \"@/components/shadcn-space/blocks/services-02/services\";\r\n\r\nexport default function Page() {\r\n    return (\r\n        <main>\r\n            <Services />\r\n        </main>\r\n    );\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/services-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/services-02/services.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/services-02/services.tsx"
+    }
+  ]
+}
