@@ -1,0 +1,82 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dashboard-shell-01",
+  "type": "registry:block",
+  "title": "Dashboard Shell 01",
+  "description": "A modern dashboard shell with a sidebar and header, ideal for admin dashboards to organize and navigate through different sections.",
+  "dependencies": [
+    "lucide-react",
+    "recharts",
+    "motion"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "scroll-area",
+    "card",
+    "button",
+    "badge",
+    "chart",
+    "collapsible",
+    "dropdown-menu",
+    "separator",
+    "checkbox",
+    "progress",
+    "table"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/dashboard-shell-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/salesbycountrywidget.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/salesbycountrywidget.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/site-header.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/site-header.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/top-product-table.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/top-product-table.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/statistics.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/statistics.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/sales-overview-chart.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/sales-overview-chart.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/nav-main.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/nav-main.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/earning-report-chart.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/earning-report-chart.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dashboard-shell-01/app-sidebar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dashboard-shell-01/app-sidebar.tsx"
+    }
+  ]
+}

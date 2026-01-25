@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "charts-04",
+  "type": "registry:block",
+  "title": "Chart 04 - Weekly Sales",
+  "description": "A compact bar chart widget showing daily sales for the past week with trend indicator, perfect for dashboards to highlight short-term performance and spot high-activity days instantly.",
+  "dependencies": [
+    "lucide-react",
+    "recharts"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/chart-04/page.tsx",
+      "content": "import Chart from \"@/components/shadcn-space/blocks/chart-04/chart\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div className=\"min-h-screen mx-10 flex flex-col items-center justify-center\">\r\n            <Chart className=\"max-w-sm w-full p-7 gap-6\" />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/chart-04/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/chart-04/chart.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/chart-04/chart.tsx"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tabs-04",
+  "type": "registry:component",
+  "title": "Tabs-04 - With Count",
+  "description": "Tabs component",
+  "dependencies": [],
+  "registryDependencies": [
+    "tabs",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tabs/tabs-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tabs/tabs-04.tsx"
+    }
+  ]
+}

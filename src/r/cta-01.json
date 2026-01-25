@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cta-01",
+  "type": "registry:block",
+  "title": "CTA 01 - Gradient Call-to-Action Banner",
+  "description": "A minimal full width CTA section with soft gradient background, persuasive headline, and primary action button, perfect for converting visitors into leads at the end of any page.",
+  "dependencies": [
+    "@iconify/react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/cta-01/page.tsx",
+      "content": "import CTA from \"@/components/shadcn-space/blocks/cta-01/cta\";\r\n\r\nexport default function Page() {\r\n    return (\r\n        <main>\r\n            <CTA />\r\n        </main>\r\n    )\r\n}",
+      "type": "registry:page",
+      "target": "app/cta-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/cta-01/cta.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/cta-01/cta.tsx"
+    }
+  ]
+}

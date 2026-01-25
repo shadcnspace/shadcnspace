@@ -1,0 +1,33 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cta-02",
+  "type": "registry:block",
+  "title": "CTA 02 - Video Background CTA",
+  "description": "A high impact call-to-action section with autoplay background video, bold overlay headline, primary button, and rotating ticker text, perfect for luxury brands or real estate to capture attention instantly.",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/cta-02/page.tsx",
+      "content": "import CTA from \"@/components/shadcn-space/blocks/cta-02/cta\";\r\n\r\nexport default function Page() {\r\n    return (\r\n        <main>\r\n            <CTA />\r\n        </main>\r\n    )\r\n}",
+      "type": "registry:page",
+      "target": "app/cta-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/cta-02/cta.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/cta-02/cta.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ]
+}

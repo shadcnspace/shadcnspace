@@ -1,0 +1,46 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hero-03",
+  "type": "registry:block",
+  "title": "Hero 03 - Digital Agency Hero Section",
+  "description": "High-impact digital agency hero section with cinematic background video, bold typography, brand driven headline, and clear CTA, perfect for creative studios and performance-focused marketing websites.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/hero-03/page.tsx",
+      "content": "import HeroPage from \"@/components/shadcn-space/blocks/hero-03/index\";\r\n\r\nconst Page = () => {\r\n  return (\r\n    <HeroPage />\r\n  );\r\n};\r\n\r\nexport default Page;",
+      "type": "registry:page",
+      "target": "app/hero-03/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-03/hero.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-03/hero.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-03/navbar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-03/navbar.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-03/navlink.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-03/navlink.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-03/index.tsx",
+      "content": "import Navbar from \"@/components/shadcn-space/blocks/hero-03/navbar\";\r\nimport { NavLinkItem } from \"@/components/shadcn-space/blocks/hero-03/navlink\";\r\nimport HeroSection from \"@/components/shadcn-space/blocks/hero-03/hero\";\r\n\r\nconst HeroPage = () => {\r\n  const navigationData: NavLinkItem[] = [\r\n    { title: \"Home\", href: \"#\", isActive: true },\r\n    { title: \"Properties\", href: \"#\", isActive: false },\r\n    { title: \"Blog\", href: \"#\", isActive: false },\r\n    { title: \"Contact\", href: \"#\", isActive: false },\r\n    { title: \"Docs\", href: \"#\", isActive: false },\r\n  ];\r\n  return (\r\n    <>\r\n      <Navbar navigationData={navigationData} />\r\n      <main className=\"-mt-20\">\r\n        <HeroSection />\r\n      </main>\r\n    </>\r\n  );\r\n};\r\n\r\nexport default HeroPage;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-03/index.tsx"
+    }
+  ]
+}

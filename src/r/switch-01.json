@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "switch-01",
+  "type": "registry:component",
+  "title": "Switch-01 - Active effect",
+  "description": "Switch with active effect component",
+  "dependencies": [],
+  "registryDependencies": [
+    "switch",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/switch/switch-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/switch/switch-01.tsx"
+    }
+  ]
+}

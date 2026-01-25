@@ -1,0 +1,54 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hero-02",
+  "type": "registry:block",
+  "title": "Hero 02 - Real Estate Hero Section",
+  "description": "Luxury real estate hero section crafted for property listings, featuring immersive imagery, location highlight, key amenities, pricing details, and prominent Schedule a tour CTA for faster inquiries.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "sheet",
+    "button",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/hero-02/page.tsx",
+      "content": "import Hero04Page from \"@/components/shadcn-space/blocks/hero-02/index\";\r\n\r\nconst Page = () => {\r\n    return (\r\n        <Hero04Page />\r\n    )\r\n}\r\n\r\nexport default Page",
+      "type": "registry:page",
+      "target": "app/hero-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-02/hero.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-02/hero.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-02/seamless-cloud.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-02/seamless-cloud.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-02/navbar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-02/navbar.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-02/index.tsx",
+      "content": "import HeroSection from \"@/components/shadcn-space/blocks/hero-02/hero\"\r\nimport Navbar from \"@/components/shadcn-space/blocks/hero-02/navbar\";\r\nimport { NavLinkItem } from \"@/components/shadcn-space/blocks/hero-02/navbar\";\r\n\r\nconst Hero04Page = () => {\r\n\r\n    const navData:NavLinkItem[] = [\r\n        { name: 'Home', href: '#',isActive: true },\r\n        { name: 'Properties', href: '#' ,isActive: false},\r\n        { name: 'Blog', href: '#' ,isActive: false},\r\n        { name: 'Contact', href: '#' ,isActive: false},\r\n        { name: 'Docs', href: '#' ,isActive: false},\r\n    ]\r\n    return (\r\n        <>\r\n            <Navbar navData={navData} />\r\n            <main className=\"-mt-20\">\r\n                <HeroSection />\r\n            </main>\r\n        </>\r\n    )\r\n}\r\n\r\nexport default Hero04Page",
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-02/index.tsx"
+    }
+  ]
+}

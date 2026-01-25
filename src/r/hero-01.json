@@ -1,0 +1,66 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "hero-01",
+  "type": "registry:block",
+  "title": "Hero 01 - Agency Hero Section",
+  "description": "Clean agency hero section designed for SaaS and startup websites, featuring bold headline, gradient background, trust badges, client logos, and high converting CTAs for lead generation.",
+  "dependencies": [
+    "@iconify/react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "sheet",
+    "navigation-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/hero-01/page.tsx",
+      "content": "import AgencyHeroSection from \"@/components/shadcn-space/blocks/hero-01/index\";\r\n\r\nexport default function page() {\r\n    return (\r\n        <AgencyHeroSection/>\r\n    )\r\n}",
+      "type": "registry:page",
+      "target": "app/hero-01/page.tsx"
+    },
+    {
+      "path": "src/assets/logo/logo.tsx",
+
+      "type": "registry:component",
+      "target": "assets/logo/logo.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-01/index.tsx",
+
+      "type": "registry:page",
+      "target": "components/shadcn-space/blocks/hero-01/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-01/hero.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-01/hero.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-01/header.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-01/header.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/hero-01/brand-slider.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/hero-01/brand-slider.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/splash-cursor.jsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/splash-cursor.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ]
+}

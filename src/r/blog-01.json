@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "blog-01",
+  "type": "registry:block",
+  "title": "Blog 01 - Latest Blog & News Grid",
+  "description": "A modern blog section with featured posts, large thumbnails, publish dates, and headlines, ideal for sharing agency updates, design insights, and thought leadership to keep visitors engaged.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/blog-01/page.tsx",
+      "content": "import Blog from \"@/components/shadcn-space/blocks/blog-01/blog\";\r\n\r\nconst BlogPage = () => {\r\n  return <Blog />;\r\n};\r\n\r\nexport default BlogPage;\r\n",
+      "type": "registry:page",
+      "target": "app/blog-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/blog-01/blog.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/blog-01/blog.tsx"
+    }
+  ]
+}

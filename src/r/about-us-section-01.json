@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "about-us-section-01",
+  "type": "registry:block",
+  "title": "About Us 01 - Impact Metrics",
+  "description": "A bold about us section combining value pillars, headline messaging, and performance counters, perfect for agencies or studios to highlight expertise, achievements, and credibility at a glance.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/about-us-01/page.tsx",
+      "content": "import AboutAndStats01 from \"@/components/shadcn-space/blocks/about-us-01/index\"\r\n\r\nconst page = () => {\r\n  return (\r\n    <AboutAndStats01/>\r\n  )\r\n}\r\n\r\nexport default page\r\n",
+      "type": "registry:page",
+      "target": "app/about-us-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/about-us-01/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/about-us-01/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/about-us-01/about-us.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/about-us-01/about-us.tsx"
+    }
+  ]
+}

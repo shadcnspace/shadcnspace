@@ -1,0 +1,32 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "widget-05",
+  "type": "registry:block",
+  "title": "Widget 05",
+  "description": "A payment methods widget block",
+  "dependencies": [
+    "react-icons",
+    "@iconify/react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge",
+    "table",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/widget-05/page.tsx",
+      "content": "import Widget05 from \"@/components/shadcn-space/blocks/widget-05/widget05\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Widget05 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/widget-05/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/widget-05/widget05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/widget-05/widget05.tsx"
+    }
+  ]
+}

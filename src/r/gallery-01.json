@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "gallery-01",
+  "type": "registry:block",
+  "title": "Gallery 01 - Image Gallery Section",
+  "description": "Explore a curated collection of breathtaking destinations and unforgettable experiences from around the world.",
+  "dependencies": [],
+  "registryDependencies": [
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/gallery-01/page.tsx",
+      "content": "import Gallery from \"@/components/shadcn-space/blocks/gallery-01/gallery\";\r\n\r\nconst Page = () => {\r\n  return <Gallery/>;\r\n};\r\n\r\nexport default Page;",
+      "type": "registry:page",
+      "target": "app/gallery-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/gallery-01/gallery.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/gallery-01/gallery.tsx"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "topbar-03",
+  "type": "registry:block",
+  "title": "Topbar 03",
+  "description": "A simple topbar block",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "sheet",
+    "button",
+    "separator",
+    "avatar",
+    "accordion",
+    "dropdown-menu",
+    "navigation-menu",
+    "react-visually-hidden"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-03/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/topbar-03/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-03/dropdown-language.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-03/dropdown-language.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-03/dropdown-profile.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-03/dropdown-profile.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-03/data.ts",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-03/data.ts"
+    }
+  ]
+}

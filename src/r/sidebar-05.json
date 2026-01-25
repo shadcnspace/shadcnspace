@@ -1,0 +1,56 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sidebar-05",
+  "type": "registry:block",
+  "title": "Sidebar 05",
+  "description": "A simple statistics block",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "breadcrumb",
+    "separator",
+    "collapsible",
+    "dropdown-menu",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-05/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/sidebar-05/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-05/nav-main.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar05/nav-main.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-05/app-sidebar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar05/app-sidebar.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-05/team-switcher.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar05/team-switcher.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-05/nav-user.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar05/nav-user.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/sidebar-05/nav-project.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/sidebar05/nav-project.tsx"
+    }
+  ]
+}

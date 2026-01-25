@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "widget-16",
+  "type": "registry:block",
+  "title": "Widget 16",
+  "description": "A upcoming schedule widget block",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "card",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/widget-16/page.tsx",
+      "content": "import Widget16 from \"@/components/shadcn-space/blocks/widget-16/widget16\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Widget16 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/widget-16/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/widget-16/widget16.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/widget-16/widget16.tsx"
+    }
+  ]
+}

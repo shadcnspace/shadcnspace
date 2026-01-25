@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-07",
+  "type": "registry:component",
+  "title": "Input-07 - Input with controls",
+  "description": "Input component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input/input-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/input/input-07.tsx"
+    }
+  ]
+}

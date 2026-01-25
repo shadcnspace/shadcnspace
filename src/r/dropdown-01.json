@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-01",
+  "type": "registry:block",
+  "title": "Dropdown 01 - User Account Dropdown",
+  "description": "A compact user profile dropdown with quick access to subscriptions, invoices, account settings, and secure sign out, designed to improve navigation within modern SaaS dashboards.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/dropdown-01/page.tsx",
+      "content": "import Dropdown from \"@/components/shadcn-space/blocks/dropdown-01/dropdown\";\r\nimport { Avatar, AvatarFallback, AvatarImage } from \"@/components/ui/avatar\";\r\n\r\nconst page = () => {\r\n  return (\r\n    <Dropdown\r\n      defaultOpen={true}\r\n      align=\"center\"\r\n      trigger={\r\n        <button className=\"rounded-full\">\r\n          <Avatar className=\"size-10 cursor-pointer\">\r\n            <AvatarImage\r\n              src=\"https://images.shadcnspace.com/assets/profiles/user-11.jpg\"\r\n              alt=\"David McMichael\"\r\n            />\r\n            <AvatarFallback>DM</AvatarFallback>\r\n          </Avatar>\r\n        </button>\r\n      }\r\n    />\r\n  );\r\n};\r\n\r\nexport default page;",
+      "type": "registry:page",
+      "target": "app/dropdown-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dropdown-01/dropdown.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dropdown-01/dropdown.tsx"
+    }
+  ]
+}

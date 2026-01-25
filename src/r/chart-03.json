@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chart-03",
+  "type": "registry:block",
+  "title": "Chart 03 - Yearly Sales Comparison",
+  "description": "A smooth line chart comparing this year versus last year sales with summary stats, ideal for dashboards to visualize performance trends and identify seasonal growth patterns quickly.",
+  "dependencies": [
+    "lucide-react",
+    "recharts"
+  ],
+  "registryDependencies": [
+    "card",
+    "chart",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/chart-03/page.tsx",
+      "content": "import Chart from \"@/components/shadcn-space/blocks/chart-03/chart\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div className=\"min-h-screen mx-10 flex items-center justify-center\">\r\n            <Chart />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/chart-03/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/chart-03/chart.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/chart-03/chart.tsx"
+    }
+  ]
+}

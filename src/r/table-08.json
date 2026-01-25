@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "table-08",
+  "type": "registry:block",
+  "title": "Table 08",
+  "description": "A top performing products table block",
+  "dependencies": [
+    "react-icons"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge",
+    "table",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/table-08/page.tsx",
+      "content": "import Table08 from \"@/components/shadcn-space/blocks/table-08/table08\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Table08 />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/table-08/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/table-08/table08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/table-08/table08.tsx"
+    }
+  ]
+}

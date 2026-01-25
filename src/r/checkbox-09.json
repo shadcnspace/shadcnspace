@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "checkbox-09",
+  "type": "registry:component",
+  "title": "Checkbox-09 - Checkbox with tree",
+  "description": "Checkbox component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "checkbox",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/checkbox/checkbox-09.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/checkbox/checkbox-09.tsx"
+    }
+  ]
+}
