@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pricing-01",
+  "type": "registry:block",
+  "title": "Pricing 01 - Startup Pricing Plans",
+  "description": "A clean two tier pricing section with feature comparison, highlighted plans, and strong CTAs, suited for agencies, Startups & SaaS to convert visitors by clearly presenting value and monthly subscription options.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge",
+    "separator",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/pricing-01/page.tsx",
+      "content": "import Pricing from \"@/components/shadcn-space/blocks/pricing-01/pricing\";\r\n\r\nconst Pricing01Page = () => {\r\n  return <Pricing />;\r\n};\r\n\r\nexport default Pricing01Page;\r\n",
+      "type": "registry:page",
+      "target": "app/pricing-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/pricing-01/pricing.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/pricing-01/pricing.tsx"
+    }
+  ]
+}

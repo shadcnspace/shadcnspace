@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "newsletter-01",
+  "type": "registry:block",
+  "title": "Newsletter 01 - Newsletter Subscription CTA",
+  "description": "A minimal newsletter signup section with bold headline, social-proof subtext, and inline email form, ideal for capturing leads and growing your audience with a frictionless experience.",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/newsletter-01/page.tsx",
+      "content": "import Newsletter from \"@/components/shadcn-space/blocks/newsletter-01/newsletter\";\r\n\r\nexport default function Page() {\r\n    return <Newsletter />;\r\n}",
+      "type": "registry:page",
+      "target": "app/newsletter-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/newsletter-01/newsletter.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/newsletter-01/newsletter.tsx"
+    }
+  ]
+}

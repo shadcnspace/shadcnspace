@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "verify-email-01",
+  "type": "registry:block",
+  "title": "Verify Email 01 - Email Verification Page",
+  "description": "A clean email verification screen that confirms account activation, guides users to check their inbox, and offers resend functionality for a smooth onboarding experience.",
+  "dependencies": [
+    ""
+  ],
+  "registryDependencies": [
+    "button",
+    "card",
+    "field"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/verify-email-01/page.tsx",
+      "content": "import VerifyEmail from \"@/components/shadcn-space/blocks/verify-email-01/verify-email\";\r\n\r\nconst Page = () => {\r\n  return <VerifyEmail />;\r\n};\r\n\r\nexport default Page;\r\n",
+      "type": "registry:page",
+      "target": "app/verify-email-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/verify-email-01/verify-email.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/verify-email-01/verify-email.tsx"
+    }
+  ]
+}

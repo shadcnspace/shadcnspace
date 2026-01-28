@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dialog-01",
+  "type": "registry:block",
+  "title": "Dialog 01 - Newsletter Subscription Dialog",
+  "description": "A modern modal popup for capturing newsletter signups with a friendly hero image, email field, opt-out checkbox, and clear call-to-action to boost conversions.",
+  "dependencies": [
+    ""
+  ],
+  "registryDependencies": [
+    "dialog",
+    "button",
+    "input",
+    "field",
+    "checkbox"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/dialog-01/page.tsx",
+      "content": "import DialogBlock from \"@/components/shadcn-space/blocks/dialog-01/dialog\";\r\n\r\nconst Page = () => {\r\n  return <DialogBlock/>;\r\n};\r\n\r\nexport default Page;",
+      "type": "registry:page",
+      "target": "app/dialog-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/dialog-01/dialog.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/dialog-01/dialog.tsx"
+    }
+  ]
+}

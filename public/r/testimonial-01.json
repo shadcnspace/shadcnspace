@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "testimonial-01",
+  "type": "registry:block",
+  "title": "Testimonial 01 - Bentro Grid Testimonials",
+  "description": "A multi card testimonial section combining customer quotes, imagery, and performance stats, ideal for showcasing social proof, building trust, and reinforcing brand credibility across product or agency websites.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/testimonial-01/page.tsx",
+      "content": "import Testimonials from \"@/components/shadcn-space/blocks/testimonial-01/testimonial\";\r\n\r\nconst Testimonials01Page = () => {\r\n  return <Testimonials />;\r\n};\r\n\r\nexport default Testimonials01Page;\r\n",
+      "type": "registry:page",
+      "target": "app/testimonial-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/testimonial-01/testimonial.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/testimonial-01/testimonial.tsx"
+    }
+  ]
+}

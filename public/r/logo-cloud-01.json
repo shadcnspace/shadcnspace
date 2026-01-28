@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "logo-cloud-01",
+  "type": "registry:block",
+  "title": "Logo Cloud 01",
+  "description": "A simple logo cloud built with Shadcn styling, using a subtle background, underlined heading, and a flexible grid of brand images that adapts smoothly across screen sizes.",
+  "dependencies": [
+    ""
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/logo-cloud-01/page.tsx",
+      "content": "import LogoCloudDemo from \"@/components/shadcn-space/blocks/logo-cloud-01/logo-cloud\";\r\n\r\nconst page = () => {\r\n  return <LogoCloudDemo />;\r\n};\r\n\r\nexport default page;\r\n",
+      "type": "registry:page",
+      "target": "app/logo-cloud-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/logo-cloud-01/logo-cloud.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/logo-cloud-01/logo-cloud.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ]
+}

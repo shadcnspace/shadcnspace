@@ -1,0 +1,52 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "contact-01",
+  "type": "registry:block",
+  "title": "Contact 01 - Project Inquiry Contact Form",
+  "description": "A conversion focused contact section with project inquiry form, contact details, and trust badges, ideal for agencies or freelancers to capture qualified leads and start meaningful client conversations.",
+  "dependencies": [
+    ""
+  ],
+  "registryDependencies": [
+    "card",
+    "button",
+    "input",
+    "textarea",
+    "checkbox",
+    "label",
+    "select",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/contact-01/page.tsx",
+      "content": "import Contact from \"@/components/shadcn-space/blocks/contact-01/index\";\r\n\r\nconst Page = () => {\r\n  return <Contact />;\r\n};\r\n\r\nexport default Page;\r\n",
+      "type": "registry:page",
+      "target": "app/contact-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/contact-01/index.tsx",
+      "content": "import ContactInfo from \"@/components/shadcn-space/blocks/contact-01/contact-info\";\r\nimport ContactForm from \"@/components/shadcn-space/blocks/contact-01/contact-form\";\r\n\r\nconst Contact = () => {\r\n  return (\r\n    <section className=\"py-10 md:py-20\">\r\n      <div className=\"max-w-7xl xl:px-16 lg:px-8 px-4 mx-auto\">\r\n        <div className=\"grid grid-cols-12 content-center justify-between gap-8 md:gap-0\">\r\n          <div className=\"w-full col-span-12 md:col-span-6\">\r\n            <ContactInfo />\r\n          </div>\r\n          <div className=\"col-span-1\"></div>\r\n          <div className=\"w-full col-span-12 md:col-span-5\">\r\n            <ContactForm />\r\n          </div>\r\n        </div>\r\n      </div>\r\n    </section>\r\n  );\r\n};\r\n\r\nexport default Contact;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/contact-01/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/contact-01/contact-info.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/contact-01/contact-info.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/contact-01/contact-form.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/contact-01/contact-form.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ]
+}

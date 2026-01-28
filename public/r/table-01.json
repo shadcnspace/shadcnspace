@@ -1,0 +1,32 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "table-01",
+  "type": "registry:block",
+  "title": "Table 01 - Project Management Table",
+  "description": "A sortable projects table with manager, team avatars, progress indicators, search, and pagination, ideal for admin dashboards to track project status and streamline team workflows efficiently.",
+  "dependencies": [
+    "lucide-react",
+    "simplebar-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "progress",
+    "checkbox",
+    "table",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/table-01/page.tsx",
+      "content": "import Table from \"@/components/shadcn-space/blocks/table-01/table\"\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div>\r\n            <Table />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/table-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/table-01/table.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/table-01/table.tsx"
+    }
+  ]
+}

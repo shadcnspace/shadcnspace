@@ -1,0 +1,33 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "footer-01",
+  "type": "registry:block",
+  "title": "Footer 01 - Agency Footer Layout",
+  "description": "A clean multi column footer with brand summary, sitemap links, legal pages, contact details, and social icons, perfect for agencies to provide clarity, trust, and easy navigation.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/footer-01/page.tsx",
+      "content": "import Footer from \"@/components/shadcn-space/blocks/footer-01/footer\";\r\n\r\nconst FooterPage = () => {\r\n  return <Footer />;\r\n};\r\n\r\nexport default FooterPage;\r\n",
+      "type": "registry:page",
+      "target": "app/footer-01/page.tsx"
+    },
+    {
+      "path": "src/assets/logo/logo.tsx",
+
+      "type": "registry:component",
+      "target": "assets/logo/logo.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/footer-01/footer.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/footer-01/footer.tsx"
+    }
+  ]
+}

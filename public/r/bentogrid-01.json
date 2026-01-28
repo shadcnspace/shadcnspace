@@ -1,0 +1,38 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bentogrid-01",
+  "type": "registry:block",
+  "title": "Bento Grid 01 - Bento Grid Section",
+  "description": "A visually rich bento grid that brings the world closer—highlighting stunning locations, cultural moments, and unforgettable experiences in a dynamic, bite-sized layout.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/bento-grid-01/page.tsx",
+      "content": "import Bentogrid from \"@/components/shadcn-space/blocks/bento-grid-01/bentogrid\";\r\n\r\nconst Page = () => {\r\n  return <Bentogrid />;\r\n};\r\n\r\nexport default Page;",
+      "type": "registry:page",
+      "target": "app/bento-grid-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/bento-grid-01/bentogrid.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/bento-grid-01/bentogrid.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/bento-grid-01/AnimatedUiBlock.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/bento-grid-01/AnimatedUiBlock.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/bento-grid-01/ReminderAnimation.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/bento-grid-01/ReminderAnimation.tsx"
+    }
+  ]
+}

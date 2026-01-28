@@ -1,0 +1,68 @@
+<svg width="670" height="379" viewBox="0 0 670 379" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<mask id="path-2-outside-1_1008_5" maskUnits="userSpaceOnUse" x="84.5" y="75" width="543" height="220" fill="black">
+<rect fill="white" x="84.5" y="75" width="543" height="220"/>
+
+</mask>
+
+<rect x="170" y="78.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="225" y="78.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="84" y="215.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="452" y="215.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="83" y="249.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="451" y="249.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="128" y="213.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="496" y="213.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="184" y="213.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="183" y="125.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="226" y="213.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="252" y="213.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="311" y="185.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="319" y="227.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="315" y="144.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="352" y="110.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="352" y="74.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="406" y="95.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="295" y="95.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="430" y="136.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="273" y="136.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="436" y="185.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="267" y="181.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="426" y="241.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="277" y="241.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="394" y="278.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="352" y="290.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="303" y="274.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="386" y="144.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="386" y="227.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="352" y="253.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="390" y="185.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="252" y="249.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="226" y="249.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="226" y="286.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="184" y="286.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="184" y="249.5" width="7" height="7" fill="white" stroke="#030712"/>
+<rect x="44" y="31.5" width="484" height="309" fill="#1B1D1E" fill-opacity="0.05" stroke="#030712"/>
+<rect x="38" y="26.5" width="11" height="11" fill="white" stroke="#030712"/>
+<rect x="523" y="26.5" width="11" height="11" fill="white" stroke="#030712"/>
+<rect x="523" y="335.5" width="11" height="11" fill="white" stroke="#030712"/>
+<rect x="38" y="335.5" width="11" height="11" fill="white" stroke="#030712"/>
+<g filter="url(#filter0_d_1008_5)">
+
+
+<path d="M555.918 367.043V361.29C555.918 360.946 555.638 360.667 555.293 360.667C554.948 360.667 554.668 360.946 554.668 361.29V367.043C554.668 367.388 554.948 367.667 555.293 367.667C555.638 367.667 555.918 367.388 555.918 367.043Z" fill="#030712"/>
+<path d="M552.615 367.041L552.582 361.285C552.58 360.942 552.299 360.665 551.953 360.667C551.608 360.669 551.33 360.949 551.332 361.292L551.365 367.048C551.367 367.392 551.649 367.669 551.994 367.667C552.339 367.665 552.617 367.385 552.615 367.041Z" fill="#030712"/>
+<path d="M548 361.298L548.033 367.042C548.035 367.389 548.317 367.669 548.662 367.667C549.007 367.665 549.285 367.382 549.283 367.035L549.25 361.291C549.248 360.944 548.967 360.665 548.621 360.667C548.276 360.669 547.998 360.952 548 361.298Z" fill="#030712"/>
+</g>
+<defs>
+<filter id="filter0_d_1008_5" x="534.987" y="345.686" width="27.9102" height="29.7646" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.66667"/>
+<feGaussianBlur stdDeviation="0.666667"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1008_5"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1008_5" result="shape"/>
+</filter>
+</defs>
+</svg>

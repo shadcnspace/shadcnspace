@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "navbar-01",
+  "type": "registry:block",
+  "title": "Navbar 01 - Minimal Agency Navbar",
+  "description": "A clean top navigation bar with logo, page links, and standout CTA button, ideal for agency or SaaS websites to guide users and drive collaboration effortlessly.",
+  "dependencies": [
+    "@iconify/react"
+  ],
+  "registryDependencies": [
+    "button",
+    "dropdown-menu",
+    "navigation-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/navbar-01/page.tsx",
+      "content": "import Navbar from \"@/components/shadcn-space/blocks/navbar-01/navbar\"\r\n\r\nconst Navbar01 = () => {\r\n  return (\r\n    <>\r\n    <Navbar />\r\n    </>\r\n  )\r\n}\r\n\r\nexport default Navbar01",
+      "type": "registry:page",
+      "target": "app/navbar-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/navbar-01/navbar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/navbar-01/navbar.tsx"
+    }
+  ]
+}

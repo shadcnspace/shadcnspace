@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "team-02",
+  "type": "registry:block",
+  "title": "Team 02 - Modern Team Grid",
+  "description": "A clean team grid with large profile cards, roles, and social icons, ideal for agencies or SaaS companies to introduce key members and strengthen brand authenticity.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/team-02/page.tsx",
+      "content": "import Team from \"@/components/shadcn-space/blocks/team-02/team\";\r\n\r\nconst Team02 = () => {\r\n  return (\r\n    <>\r\n      <Team />\r\n    </>\r\n  );\r\n};\r\n\r\nexport default Team02;\r\n",
+      "type": "registry:page",
+      "target": "app/team-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/team-02/team.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/team-02/team.tsx"
+    }
+  ]
+}

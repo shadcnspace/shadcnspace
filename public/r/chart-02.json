@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "chart-02",
+  "type": "registry:block",
+  "title": "Chart 02 - Earnings Pie Chart",
+  "description": "A clean donut chart widget summarizing total earnings with source-wise breakdown, perfect for admin dashboards to compare revenue streams, monitor growth, and highlight performance insights.",
+  "dependencies": [
+    "recharts"
+  ],
+  "registryDependencies": [
+    "card",
+    "chart",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/chart-02/page.tsx",
+      "content": "import Chart from \"@/components/shadcn-space/blocks/chart-02/chart\";\r\n\r\nexport default function Page() {\r\n    return (\r\n        <div className=\"min-h-screen mx-10 flex flex-col items-center justify-center\">\r\n            <Chart />\r\n        </div>\r\n    )\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/chart-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/chart-02/chart.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/chart-02/chart.tsx"
+    }
+  ]
+}

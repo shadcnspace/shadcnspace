@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "textarea-01",
+  "type": "registry:component",
+  "title": "Textarea-01 - Feedback Textarea",
+  "description": "Textarea component",
+  "dependencies": [],
+  "registryDependencies": [
+    "textarea"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/textarea/textarea-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/textarea/textarea-01.tsx"
+    }
+  ]
+}

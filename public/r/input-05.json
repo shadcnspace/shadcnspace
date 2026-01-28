@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-05",
+  "type": "registry:component",
+  "title": "Input-05 - Input with start select",
+  "description": "Input component",
+  "dependencies": [],
+  "registryDependencies": [
+    "input",
+    "select",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input/input-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/input/input-05.tsx"
+    }
+  ]
+}

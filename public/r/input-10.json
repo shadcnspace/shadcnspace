@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-10",
+  "type": "registry:component",
+  "title": "Input-10 - Input with clear button",
+  "description": "Input component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input/input-10.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/input/input-10.tsx"
+    }
+  ]
+}
