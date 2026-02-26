@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group-06",
+  "type": "registry:component",
+  "title": "Button Group-06 - Vercel",
+  "description": "Vercel style button group component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "button-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button-group/button-group-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button-group/button-group-06.tsx"
+    }
+  ]
+}
