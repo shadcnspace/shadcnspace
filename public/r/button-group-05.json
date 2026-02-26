@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group-05",
+  "type": "registry:component",
+  "title": "Button Group-05 - Currency",
+  "description": "Currency style button group component",
+  "dependencies": [],
+  "registryDependencies": [
+    "button",
+    "button-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button-group/button-group-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button-group/button-group-05.tsx"
+    }
+  ]
+}
