@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox-06",
+  "type": "registry:component",
+  "title": "Combobox-06 - With Flag",
+  "description": "Combobox component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "combobox",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/combobox/combobox-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/combobox/combobox-06.tsx"
+    }
+  ]
+}

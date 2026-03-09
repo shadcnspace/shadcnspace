@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "breadcrumb-02",
+  "type": "registry:component",
+  "title": "breadcrumb-02 - Breadcrumb",
+  "description": "Breadcrumb component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "breadcrumb"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/breadcrumb/breadcrumb-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/breadcrumb/breadcrumb-02.tsx"
+    }
+  ]
+}

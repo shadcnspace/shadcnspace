@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "alert-03",
+  "type": "registry:component",
+  "title": "Alert-03 - Social Alert",
+  "description": "Alert component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "alert",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/alert/alert-03.tsx",
+      "content": "import { Alert, AlertDescription } from \"@/components/ui/alert\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { ConfettiButton } from \"@/components/ui/confetti\";\r\nimport { Check, X } from \"lucide-react\";\r\n\r\nexport default function AlertSocialComponent() {\r\n  return (\r\n    <Alert className=\"flex items-center justify-between\">\r\n      <AlertDescription className=\"text-sm font-medium\">Your connection request has been sent.</AlertDescription>\r\n      <div className=\"flex gap-2\">\r\n        <ConfettiButton className=\"rounded-lg! px-3 py-1 bg-teal-400/20 hover:bg-teal-400/25 text-teal-400\">\r\n          <Check className=\"text-teal-400\"/>\r\n          <span>Accept</span>\r\n        </ConfettiButton>\r\n        <Button variant={\"destructive\"} className=\"\"><X/></Button>\r\n      </div>\r\n    </Alert>\r\n  );\r\n}",
+      "type": "registry:component",
+      "target": "components/shadcn-space/alert/alert-03.tsx"
+    },
+    {
+      "path": "src/components/ui/confetti.tsx",
+
+      "type": "registry:component",
+      "target": "components/ui/confetti.tsx"
+    }
+  ]
+}
