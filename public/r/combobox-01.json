@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox-01",
+  "type": "registry:component",
+  "title": "Combobox-01 - With Icons",
+  "description": "Combobox component with icons",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "combobox",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/combobox/combobox-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/combobox/combobox-01.tsx"
+    }
+  ]
+}

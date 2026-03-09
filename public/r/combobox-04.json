@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox-04",
+  "type": "registry:component",
+  "title": "Combobox-04 - Timezone",
+  "description": "Combobox component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "combobox",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/combobox/combobox-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/combobox/combobox-04.tsx"
+    }
+  ]
+}
