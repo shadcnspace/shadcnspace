@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-13",
+  "type": "registry:component",
+  "title": "Card-13 - Contributed Card",
+  "description": "Card component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge",
+    "avatar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-13.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-13.tsx"
+    }
+  ]
+}

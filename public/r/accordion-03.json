@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "accordion-03",
+  "type": "registry:component",
+  "title": "Accordion-03 - Numbered FAQ",
+  "description": "FAQ accordion with numbered items, background fill on open, and +/- toggle",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "accordion"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/accordion/accordion-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/accordion/accordion-03.tsx"
+    }
+  ]
+}

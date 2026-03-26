@@ -4,9 +4,7 @@
   "type": "registry:block",
   "title": "Footer 01 - Agency Footer Layout",
   "description": "A clean multi column footer with brand summary, sitemap links, legal pages, contact details, and social icons, perfect for agencies to provide clarity, trust, and easy navigation.",
-  "dependencies": [
-    "lucide-react"
-  ],
+  "dependencies": [],
   "registryDependencies": [
     "separator"
   ],

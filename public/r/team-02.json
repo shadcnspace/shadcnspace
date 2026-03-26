@@ -4,9 +4,7 @@
   "type": "registry:block",
   "title": "Team 02 - Modern Team Grid",
   "description": "A clean team grid with large profile cards, roles, and social icons, ideal for agencies or SaaS companies to introduce key members and strengthen brand authenticity.",
-  "dependencies": [
-    "lucide-react"
-  ],
+  "dependencies": [],
   "registryDependencies": [
     "badge"
   ],
