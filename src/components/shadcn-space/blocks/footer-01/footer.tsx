@@ -1,6 +1,50 @@
 import Logo from "@/assets/logo/logo";
 import { Separator } from "@/components/ui/separator";
-import { Twitter, Linkedin, Instagram, Dribbble } from "lucide-react";
+
+const TwitterIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M11.791 2.188 8.46 5.996 5.58 2.188H1.408l4.984 6.518-4.723 5.399H3.69l3.646-4.166 3.187 4.166h4.068l-5.196-6.87 4.417-5.047zm-.71 10.707L3.77 3.335h1.2l7.23 9.56z" fill="currentColor" />
+  </svg>
+);
+
+const LinkedinIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clipPath="url(#footer01-linkedin-clip)">
+      <path d="M13.633 13.633h-2.37V9.92c0-.885-.017-2.025-1.234-2.025-1.235 0-1.424.965-1.424 1.96v3.778h-2.37V5.998H8.51v1.043h.031a2.5 2.5 0 0 1 2.246-1.233c2.403 0 2.846 1.58 2.846 3.637zM3.56 4.954a1.376 1.376 0 1 1 0-2.751 1.376 1.376 0 0 1 0 2.751m1.185 8.679H2.372V5.998h2.373zM14.815.001H1.18A1.17 1.17 0 0 0 0 1.154v13.691A1.17 1.17 0 0 0 1.18 16h13.635A1.17 1.17 0 0 0 16 14.845V1.153A1.17 1.17 0 0 0 14.815 0" fill="currentColor" />
+    </g>
+    <defs>
+      <clipPath id="footer01-linkedin-clip">
+        <path d="M0 0h16v16H0z" />
+      </clipPath>
+    </defs>
+  </svg>
+);
+
+const DribbbleIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clipPath="url(#footer01-dribbble-clip)">
+      <path d="M15.942 4.242C12.683 7.617 8.333 8.7 1.874 9.117m16.25 1.583c-5.517-1.175-10.117.833-13.65 5.267M7.133 2.292c3.642 5 5 7.85 6.667 14.766M18.333 10a8.333 8.333 0 1 1-16.666 0 8.333 8.333 0 0 1 16.666 0" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </g>
+    <defs>
+      <clipPath id="footer01-dribbble-clip">
+        <path fill="currentColor" d="M0 0h20v20H0z" />
+      </clipPath>
+    </defs>
+  </svg>
+);
+
+const InstagramIcon = () => (
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clipPath="url(#footer01-instagram-clip)">
+
+    </g>
+    <defs>
+      <clipPath id="footer01-instagram-clip">
+        <path fill="currentColor" d="M0 0h24v24H0z" />
+      </clipPath>
+    </defs>
+  </svg>
+);
 
 type FooterData = {
   title: string;
@@ -79,25 +123,25 @@ const Footer = () => {
                     href="#"
                     className="text-muted-foreground hover:text-foreground"
                   >
-                    <Twitter size={20} />
+                    <TwitterIcon />
                   </a>
                   <a
                     href="#"
                     className="text-muted-foreground hover:text-foreground"
                   >
-                    <Linkedin size={20} />
+                    <LinkedinIcon />
                   </a>
                   <a
                     href="#"
                     className="text-muted-foreground hover:text-foreground"
                   >
-                    <Dribbble size={20} />
+                    <DribbbleIcon />
                   </a>
                   <a
                     href="#"
                     className="text-muted-foreground hover:text-foreground"
                   >
-                    <Instagram size={20} />
+                    <InstagramIcon />
                   </a>
                 </div>
               </div>

@@ -1,7 +1,45 @@
 "use client";
 import { Badge } from "@/components/ui/badge";
-import { Dribbble, Instagram, Linkedin, Twitter } from "lucide-react";
 import { motion } from "motion/react";
+
+const InstagramIcon = ({ size = 16 }: { size?: number }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clipPath="url(#clip-instagram-team02)">
+
+    </g>
+    <defs>
+      <clipPath id="clip-instagram-team02">
+        <rect width="24" height="24" fill="white" />
+      </clipPath>
+    </defs>
+  </svg>
+);
+
+const LinkedinIcon = ({ size = 16 }: { size?: number }) => (
+  <svg width={size} height={size} viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clipPath="url(#clip-linkedin-team02)">
+      <path d="M13.633 13.633h-2.37V9.92c0-.885-.017-2.025-1.234-2.025-1.235 0-1.424.965-1.424 1.96v3.778h-2.37V5.998H8.51v1.043h.031a2.5 2.5 0 0 1 2.246-1.233c2.403 0 2.846 1.58 2.846 3.637zM3.56 4.954a1.376 1.376 0 1 1 0-2.751 1.376 1.376 0 0 1 0 2.751m1.185 8.679H2.372V5.998h2.373zM14.815.001H1.18A1.17 1.17 0 0 0 0 1.154v13.691A1.17 1.17 0 0 0 1.18 16h13.635A1.17 1.17 0 0 0 16 14.845V1.153A1.17 1.17 0 0 0 14.815 0" fill="currentColor" />
+    </g>
+    <defs>
+      <clipPath id="clip-linkedin-team02">
+        <rect width="16" height="16" fill="white" />
+      </clipPath>
+    </defs>
+  </svg>
+);
+
+const DribbbleIcon = ({ size = 16 }: { size?: number }) => (
+  <svg width={size} height={size} viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <g clipPath="url(#clip-dribbble-team02)">
+      <path d="M15.942 4.242C12.683 7.617 8.333 8.7 1.874 9.117m16.25 1.583c-5.517-1.175-10.117.833-13.65 5.267M7.133 2.292c3.642 5 5 7.85 6.667 14.766M18.333 10a8.333 8.333 0 1 1-16.666 0 8.333 8.333 0 0 1 16.666 0" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </g>
+    <defs>
+      <clipPath id="clip-dribbble-team02">
+        <rect width="20" height="20" fill="white" />
+      </clipPath>
+    </defs>
+  </svg>
+);
 
 type team = {
   name: string;
@@ -20,15 +58,15 @@ const teamData: team = [
     image: "https://images.shadcnspace.com/assets/team/team-img-5.webp",
     socials: [
       {
-        icon: <Instagram size={16} />,
+        icon: <InstagramIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Dribbble size={16} />,
+        icon: <DribbbleIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Linkedin size={16} />,
+        icon: <LinkedinIcon size={16} />,
         link: "#",
       },
     ],
@@ -39,15 +77,15 @@ const teamData: team = [
     image: "https://images.shadcnspace.com/assets/team/team-img-6.webp",
     socials: [
       {
-        icon: <Instagram size={16} />,
+        icon: <InstagramIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Dribbble size={16} />,
+        icon: <DribbbleIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Linkedin size={16} />,
+        icon: <LinkedinIcon size={16} />,
         link: "#",
       },
     ],
@@ -58,15 +96,15 @@ const teamData: team = [
     image: "https://images.shadcnspace.com/assets/team/team-img-7.webp",
     socials: [
       {
-        icon: <Instagram size={16} />,
+        icon: <InstagramIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Dribbble size={16} />,
+        icon: <DribbbleIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Linkedin size={16} />,
+        icon: <LinkedinIcon size={16} />,
         link: "#",
       },
     ],
@@ -77,15 +115,15 @@ const teamData: team = [
     image: "https://images.shadcnspace.com/assets/team/team-img-8.webp",
     socials: [
       {
-        icon: <Instagram size={16} />,
+        icon: <InstagramIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Dribbble size={16} />,
+        icon: <DribbbleIcon size={16} />,
         link: "#",
       },
       {
-        icon: <Linkedin size={16} />,
+        icon: <LinkedinIcon size={16} />,
         link: "#",
       },
     ],
@@ -95,8 +133,8 @@ const teamData: team = [
 const Team = () => {
   return (
     <section>
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="mx-auto max-w-7xl px-4 lg:px-8 xl:px-16 py-8 lg:py-12">
+      <div className="lg:py-20 sm:py-16 py-8">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8 xl:px-16">
           <div className="flex flex-col items-center justify-center gap-16">
             <motion.div
               initial={{ y: -40, opacity: 0 }}
