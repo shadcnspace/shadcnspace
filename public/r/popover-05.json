@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "popover-05",
+  "type": "registry:component",
+  "title": "Popover 05 - Download Progress",
+  "description": "Download progress popover with pause/resume/cancel controls and background fill animation.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/popover/popover-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/popover/popover-05.tsx"
+    }
+  ]
+}
