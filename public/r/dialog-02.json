@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dialog-02",
+  "type": "registry:component",
+  "title": "Dialog 02 - Slide from Bottom",
+  "description": "Dialog that slides in from the bottom — ideal for confirmations and destructive actions.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "dialog",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dialog/dialog-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dialog/dialog-02.tsx"
+    }
+  ]
+}

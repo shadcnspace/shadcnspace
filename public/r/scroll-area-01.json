@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "scroll-area-01",
+  "type": "registry:component",
+  "title": "Scroll Area 01 - Custom File Explorer",
+  "description": "A scrollable file explorer list with custom icons, badges, and smooth scroll area performance.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "scroll-area",
+    "badge",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/scroll-area/scroll-area-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/scroll-area/scroll-area-01.tsx"
+    }
+  ]
+}

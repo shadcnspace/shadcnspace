@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dialog-06",
+  "type": "registry:component",
+  "title": "Dialog 06 - Zoom Out",
+  "description": "Dialog that shrinks into place from a larger scale — ideal for announcements and feature highlights.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "dialog",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dialog/dialog-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dialog/dialog-06.tsx"
+    }
+  ]
+}

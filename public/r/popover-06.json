@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "popover-06",
+  "type": "registry:component",
+  "title": "Popover 06 - Location",
+  "description": "Popover that slides in from the top - ideal for location details.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/popover/popover-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/popover/popover-06.tsx"
+    }
+  ]
+}

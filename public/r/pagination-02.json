@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "pagination-02",
+  "type": "registry:component",
+  "title": "Pagination 02 - Premium Ribbon",
+  "description": "A premium ribbon-style pagination with glowing active indicators.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "pagination"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/pagination/pagination-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/pagination/pagination-02.tsx"
+    }
+  ]
+}
