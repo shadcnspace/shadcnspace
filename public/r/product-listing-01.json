@@ -1,0 +1,35 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "product-listing-01",
+  "type": "registry:block",
+  "title": "Product Listing 01 - Multi Column Grid",
+  "description": "A multi-column layout featuring product cards with images, reviews, and pricing details, helping users scan, compare, and select products quickly.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "badge",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/product-listing-01/page.tsx",
+      "content": "import ProductListing from \"@/components/shadcn-space/blocks/product-listing-01\"\r\n\r\nexport default function ProductListingPage() {\r\n  return (\r\n      <ProductListing />\r\n  )\r\n}",
+      "type": "registry:page",
+      "target": "app/product-listing-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/product-listing-01/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/product-listing-01/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/product-listing-01/product-card.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/product-listing-01/product-card.tsx"
+    }
+  ]
+}

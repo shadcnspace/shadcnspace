@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "product-category-01",
+  "type": "registry:block",
+  "title": "Product Category 01 - Horizontal List",
+  "description": "A horizontal category list displaying product groups with icons, item counts, and quick links, enabling users to scan categories quickly and navigate products efficiently.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/product-category-01/page.tsx",
+      "content": "import ProductCategory from \"@/components/shadcn-space/blocks/product-category-01/product-category\";\r\n\r\nexport default function page() {\r\n  return <ProductCategory />;\r\n}\r\n",
+      "type": "registry:page",
+      "target": "app/product-category-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/product-category-01/product-category.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/product-category-01/product-category.tsx"
+    }
+  ]
+}
