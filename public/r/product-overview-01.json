@@ -1,0 +1,37 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "product-overview-01",
+  "type": "registry:block",
+  "title": "Product Overview 01 - For Skincare Product",
+  "description": "A structured skincare layout featuring image grid previews, descriptive content, pricing details, size selection, and collapsible sections for ingredients, shipping, and product overview information.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button",
+    "separator",
+    "accordion",
+    "sonner"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/product-overview-01/page.tsx",
+      "content": "import ProductOverviewBlock from \"@/components/shadcn-space/blocks/product-overview-01\";\r\n\r\nexport default function Page() {\r\n    return <ProductOverviewBlock />\r\n}",
+      "type": "registry:page",
+      "target": "app/product-overview-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/product-overview-01/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/product-overview-01/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/product-overview-01/product-overview.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/product-overview-01/product-overview.tsx"
+    }
+  ]
+}

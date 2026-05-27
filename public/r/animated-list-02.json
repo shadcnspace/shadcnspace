@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-list-02",
+  "type": "registry:component",
+  "title": "Animated List 02 - Setup Steps",
+  "description": "Setup Steps component",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-list/animated-list-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-list/animated-list-02.tsx"
+    }
+  ]
+}

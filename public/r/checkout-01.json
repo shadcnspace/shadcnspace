@@ -1,0 +1,32 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "checkout-01",
+  "type": "registry:block",
+  "title": "Checkout 01 - Tabbed Billing Checkout",
+  "description": "A clean checkout interface with tab-based payment selection, subscription pricing details, and streamlined billing inputs for smooth transaction flows.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "card",
+    "input",
+    "label",
+    "select",
+    "tabs"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/checkout-01/page.tsx",
+      "content": "import Checkout01 from \"@/components/shadcn-space/blocks/checkout-01\";\r\n\r\nconst Page = () => {\r\n    return (\r\n        <Checkout01 />\r\n    );\r\n};\r\n\r\nexport default Page;\r\n",
+      "type": "registry:page",
+      "target": "app/checkout-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/checkout-01/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/checkout-01/index.tsx"
+    }
+  ]
+}

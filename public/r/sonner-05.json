@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sonner-05",
+  "type": "registry:component",
+  "title": "Sonner 05 - Custom Sync Status",
+  "description": "A clean, minimal toast notification showing active repository sync status.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "sonner",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sonner/sonner-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sonner/sonner-05.tsx"
+    }
+  ]
+}
