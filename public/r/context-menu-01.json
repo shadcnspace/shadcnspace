@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "context-menu-01",
+  "title": "Context Menu-01 - Animated Actions",
+  "description": "Animated context menu with colored icon badges, keyboard shortcuts, and a destructive action separator",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/context-menu/context-menu-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/context-menu/context-menu-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

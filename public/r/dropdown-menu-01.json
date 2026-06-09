@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-menu-01",
+  "title": "Dropdown Menu 01 - User Profile",
+  "description": "A professional user profile dropdown with avatar, status indicator, and categorized links for profile, settings, and logout.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "dropdown-menu",
+    "avatar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dropdown-menu/dropdown-menu-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dropdown-menu/dropdown-menu-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

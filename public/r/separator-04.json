@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "separator-04",
+  "title": "Separator 04 - Vertical Label Placement",
+  "description": "Vertical separators with top, center, and bottom text labels",
+  "dependencies": [],
+  "registryDependencies": [
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/separator/separator-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/separator/separator-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

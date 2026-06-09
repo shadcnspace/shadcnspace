@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-menu-02",
+  "title": "Dropdown Menu 02 - Notifications",
+  "description": "A sleek notification dropdown with color-coded category icons, activity summaries, and a 'See All' action button.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "dropdown-menu",
+    "badge",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dropdown-menu/dropdown-menu-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dropdown-menu/dropdown-menu-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "autocomplete-01",
+  "title": "Autocomplete-01 - Default",
+  "description": "Default autocomplete component",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/autocomplete.tsx",
+
+      "type": "registry:component",
+      "target": "components/ui/autocomplete.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/autocomplete/autocomplete-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/autocomplete/autocomplete-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

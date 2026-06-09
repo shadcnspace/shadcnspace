@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-09",
+  "title": "Badge-09 - Failed",
+  "description": "Animated failed badge with top glow and letter-by-letter reveal",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-09.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

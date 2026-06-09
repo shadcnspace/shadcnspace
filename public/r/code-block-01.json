@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "code-block-01",
+  "title": "Code Block 01 - Default",
+  "description": "Syntax-highlighted code block with filename header and copy button",
+  "dependencies": [
+    "shiki",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/code-block/code-block-01.tsx",
+      "content": "import { CodeBlock } from \"@/components/ui/code-block\";\n\nconst code = `import { Button } from \"@/components/ui/button\"\n\nexport function MyComponent() {\n  return <Button>Click me</Button>\n}`;\n\nexport default function CodeBlockDefault() {\n  return (\n    <div className=\"w-full max-w-lg\">\n      <CodeBlock code={code} filename=\"index.tsx\" language=\"tsx\" />\n    </div>\n  );\n}\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/code-block/code-block-01.tsx"
+    },
+    {
+      "path": "src/components/ui/code-block.tsx",
+
+      "type": "registry:ui",
+      "target": "components/ui/code-block.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

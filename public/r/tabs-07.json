@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tabs-07",
+  "title": "Tabs-07 - Icon & Description",
+  "description": "Tabs with icon and description component",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "tabs"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tabs/tabs-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tabs/tabs-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-05",
+  "title": "Command-05 - Developer Actions",
+  "description": "Command component for developer actions",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

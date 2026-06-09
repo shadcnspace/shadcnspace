@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kbd-05",
+  "title": "KBD 05 - KBD Generator",
+  "description": "Interactive keyboard shortcut generator — pick modifiers, enter a key, preview and copy JSX code",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "kbd",
+    "button",
+    "input",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/kbd/kbd-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/kbd/kbd-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

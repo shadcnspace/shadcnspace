@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-01",
+  "title": "Command-01 - Shortcut Menu",
+  "description": "Command component with different size variants",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

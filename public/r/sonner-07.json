@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sonner-07",
+  "title": "Sonner 07 - Failed Payout",
+  "description": "Animated payout toast that transitions from an amber pending state to a red-500 failed state with a smooth ripple wave and slide-in text animation.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "sonner",
+    "spinner"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sonner/sonner-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sonner/sonner-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

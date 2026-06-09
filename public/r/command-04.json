@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-04",
+  "title": "Command-04 - Team Member Search",
+  "description": "Command component for searching and inviting team members",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command",
+    "avatar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-15",
+  "title": "Calendar 15 - With Pricing",
+  "description": "Calendar component",
+  "dependencies": [],
+  "registryDependencies": [
+    "button",
+    "badge",
+    "card",
+    "calendar",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-15.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-15.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "context-menu-02",
+  "title": "Context Menu-02 - Radial Bubble",
+  "description": "Spring-animated radial bubble menu that fans colored icon buttons in a circle from a central trigger",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/context-menu/context-menu-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/context-menu/context-menu-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,7 +1,6 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "tabs-03",
-  "type": "registry:component",
   "title": "Tabs-03 - With Icon",
   "description": "Tabs component",
   "dependencies": [
@@ -17,5 +16,6 @@
       "type": "registry:component",
       "target": "components/shadcn-space/tabs/tabs-03.tsx"
     }
-  ]
+  ],
+  "type": "registry:component"
 }

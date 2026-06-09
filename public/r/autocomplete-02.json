@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "autocomplete-02",
+  "title": "Autocomplete-02 - Size variants",
+  "description": "Autocomplete component with different size variants",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/autocomplete.tsx",
+
+      "type": "registry:component",
+      "target": "components/ui/autocomplete.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/autocomplete/autocomplete-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/autocomplete/autocomplete-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

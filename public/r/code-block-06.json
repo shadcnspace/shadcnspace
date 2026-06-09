@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "code-block-06",
+  "title": "Code Block 06 - Language Tabs",
+  "description": "Code block with language selector tabs (JavaScript, Python, React) and scrollable content",
+  "dependencies": [
+    "shiki",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/code-block/code-block-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/code-block/code-block-06.tsx"
+    },
+    {
+      "path": "src/components/ui/code-block.tsx",
+
+      "type": "registry:ui",
+      "target": "components/ui/code-block.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

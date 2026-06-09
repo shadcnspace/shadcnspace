@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "autocomplete-04",
+  "title": "Autocomplete-04 - Team Member Search",
+  "description": "Autocomplete with grouped team members, avatars, status dots, and spring-animated list items",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/autocomplete.tsx",
+
+      "type": "registry:component",
+      "target": "components/ui/autocomplete.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/autocomplete/autocomplete-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/autocomplete/autocomplete-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

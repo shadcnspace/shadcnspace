@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kbd-03",
+  "title": "KBD 03 - KBD in Tooltip",
+  "description": "ButtonGroup with KBD shortcut hints shown inside tooltips on hover, with Mac/Windows platform switch",
+  "dependencies": [],
+  "registryDependencies": [
+    "kbd",
+    "button",
+    "button-group",
+    "tooltip",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/kbd/kbd-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/kbd/kbd-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

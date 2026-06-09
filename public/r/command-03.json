@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-03",
+  "title": "Command-03 - Palette",
+  "description": "Palette command component with groups and separators",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

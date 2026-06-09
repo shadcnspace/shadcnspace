@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-07",
+  "title": "Command-07 - Filter Search",
+  "description": "Command component for filter search",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command",
+    "label",
+    "checkbox",
+    "radio-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
