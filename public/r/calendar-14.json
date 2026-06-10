@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-14",
+  "title": "Calendar 14 - Range Selection",
+  "description": "Calendar component",
+  "dependencies": [
+    "date-fns",
+    "react-day-picker"
+  ],
+  "registryDependencies": [
+    "button",
+    "calendar",
+    "card",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-14.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-14.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

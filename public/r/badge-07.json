@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-07",
+  "title": "Badge-07 - Success",
+  "description": "Animated success badge with top glow and letter-by-letter reveal",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-14",
+  "title": "Card-14 - Ecommerce Product Card",
+  "description": "A clean editorial ecommerce product card with slide-up CTA, color swatches, sale badge, and wishlist.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-14.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-14.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,7 +1,6 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "charts-04",
-  "type": "registry:block",
   "title": "Chart 04 - Weekly Sales",
   "description": "A compact bar chart widget showing daily sales for the past week with trend indicator, perfect for dashboards to highlight short-term performance and spot high-activity days instantly.",
   "dependencies": [
@@ -26,5 +25,6 @@
       "type": "registry:component",
       "target": "components/shadcn-space/blocks/chart-04/chart.tsx"
     }
-  ]
+  ],
+  "type": "registry:block"
 }

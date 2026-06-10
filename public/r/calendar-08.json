@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-08",
+  "title": "Calendar 08 - With Event List",
+  "description": "Calendar component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "card",
+    "calendar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

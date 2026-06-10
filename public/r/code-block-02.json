@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "code-block-02",
+  "title": "Code Block 02 - Scrollable",
+  "description": "Scrollable code block with line numbers and fixed max height",
+  "dependencies": [
+    "shiki",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/code-block/code-block-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/code-block/code-block-02.tsx"
+    },
+    {
+      "path": "src/components/ui/code-block.tsx",
+
+      "type": "registry:ui",
+      "target": "components/ui/code-block.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

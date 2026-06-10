@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-12",
+  "title": "Calendar 12 - With Today Button",
+  "description": "Calendar component",
+  "dependencies": [],
+  "registryDependencies": [
+    "button",
+    "card",
+    "calendar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-12.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

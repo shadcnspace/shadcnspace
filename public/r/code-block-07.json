@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "code-block-07",
+  "title": "Code Block 07 - Install Command",
+  "description": "Package manager install command tabs (pnpm, npm, yarn, bun) with copy button",
+  "dependencies": [
+    "shiki",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/code-block/code-block-07.tsx",
+      "content": "import { InstallCommand } from \"@/components/ui/code-block\";\n\nexport default function CodeBlockInstallCommand() {\n  return (\n    <div className=\"w-full max-w-lg\">\n      <InstallCommand registryUrl=\"@shadcn-space/code-block-03\" />\n    </div>\n  );\n}\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/code-block/code-block-07.tsx"
+    },
+    {
+      "path": "src/components/ui/code-block.tsx",
+
+      "type": "registry:ui",
+      "target": "components/ui/code-block.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

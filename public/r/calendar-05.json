@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-05",
+  "title": "Calendar 05 - Month and Year Select",
+  "description": "Calendar component",
+  "dependencies": [
+    "react-day-picker"
+  ],
+  "registryDependencies": [
+    "calendar",
+    "card",
+    "select"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

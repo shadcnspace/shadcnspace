@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-06",
+  "title": "Command-06 - Search Files",
+  "description": "Command component for searching files",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command",
+    "kbd"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

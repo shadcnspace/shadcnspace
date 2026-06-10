@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sonner-06",
+  "title": "Sonner 06 - Success Payout",
+  "description": "Animated payout toast that transitions from an amber pending state to a teal success state with a smooth ocean-wave ripple emanating from the icon.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "sonner",
+    "spinner"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sonner/sonner-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sonner/sonner-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "autocomplete-05",
+  "title": "Autocomplete-05 - Async Search",
+  "description": "Autocomplete with debounced async search, loading spinner, error handling, avatars, and spring-animated results",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/autocomplete.tsx",
+
+      "type": "registry:component",
+      "target": "components/ui/autocomplete.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/autocomplete/autocomplete-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/autocomplete/autocomplete-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "autocomplete-03",
+  "title": "Autocomplete-03 - Vanish Animation",
+  "description": "Autocomplete with vanish animation",
+  "dependencies": [
+    "class-variance-authority",
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/autocomplete.tsx",
+
+      "type": "registry:component",
+      "target": "components/ui/autocomplete.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/autocomplete/autocomplete-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/autocomplete/autocomplete-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

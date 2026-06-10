@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-15",
+  "title": "Card-15 - Credit Card",
+  "description": "An interactive credit card with 3D flip animation, masked card number, balance toggle, and quick action buttons.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-15.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-15.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

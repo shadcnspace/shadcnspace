@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "code-block-05",
+  "title": "Code Block 05 - Multi File",
+  "description": "Code block with switchable file tabs, line numbers, and scrollable content",
+  "dependencies": [
+    "shiki",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/code-block/code-block-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/code-block/code-block-05.tsx"
+    },
+    {
+      "path": "src/components/ui/code-block.tsx",
+
+      "type": "registry:ui",
+      "target": "components/ui/code-block.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

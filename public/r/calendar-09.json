@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-09",
+  "title": "Calendar 09 - Custom Range Select",
+  "description": "Calendar component",
+  "dependencies": [
+    "react-day-picker"
+  ],
+  "registryDependencies": [
+    "calendar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-09.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

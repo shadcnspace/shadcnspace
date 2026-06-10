@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kbd-04",
+  "title": "KBD 04 - KBD in Search Input",
+  "description": "Search input with KBD shortcut in the input group addon, with Mac/Windows platform switch",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "kbd",
+    "input-group",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/kbd/kbd-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/kbd/kbd-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

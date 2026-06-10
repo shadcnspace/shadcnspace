@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tabs-05",
+  "title": "Tabs-05 - Underline",
+  "description": "Animated underline tabs component",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tabs/tabs-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tabs/tabs-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

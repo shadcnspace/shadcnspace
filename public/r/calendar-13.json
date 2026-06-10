@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-13",
+  "title": "Calendar 13 - With Date Input",
+  "description": "Calendar component",
+  "dependencies": [
+    "date-fns",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "calendar",
+    "card",
+    "label",
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-13.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-13.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

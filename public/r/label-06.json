@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "label-06",
+  "title": "Label 06 - Floating Label",
+  "description": "Floating label that transitions from inside the input to the top on focus or fill",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/label/label-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/label/label-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-10",
+  "title": "Calendar 10 - Right Side Navigation",
+  "description": "Calendar component",
+  "dependencies": [
+    "lucide-react",
+    "react-day-picker"
+  ],
+  "registryDependencies": [
+    "calendar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-10.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

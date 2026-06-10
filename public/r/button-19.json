@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-19",
+  "title": "Button-19 - Interactive Hover",
+  "description": "Interactive Hover button",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-19.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-19.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

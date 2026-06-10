@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kbd-01",
+  "title": "KBD 01 - KBD in Button",
+  "description": "Buttons with inline keyboard shortcut hints with Mac/Windows platform switch",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "kbd",
+    "button",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/kbd/kbd-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/kbd/kbd-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

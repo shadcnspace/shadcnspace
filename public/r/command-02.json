@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command-02",
+  "title": "Command-02 - Scrollable",
+  "description": "Scrollable command component with groups and separators",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/command/command-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/command/command-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
