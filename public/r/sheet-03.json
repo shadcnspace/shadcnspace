@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sheet-03",
+  "title": "Sheet 03 - Shopping Cart",
+  "description": "Drawer with products list, quantity controls, and sticky footer with total and checkout button",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "sheet",
+    "button",
+    "button-group",
+    "badge",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sheet/sheet-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sheet/sheet-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

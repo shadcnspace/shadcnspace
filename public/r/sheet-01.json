@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sheet-01",
+  "title": "Sheet 01 - Different Directions",
+  "description": "Drawer with different directions - top, right, bottom, left",
+  "dependencies": [],
+  "registryDependencies": [
+    "sheet",
+    "button",
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sheet/sheet-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sheet/sheet-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

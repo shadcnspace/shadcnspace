@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-menu-03",
+  "title": "Dropdown Menu 03 - Voice Chat",
+  "description": "A voice chat dropdown with avatar previews, real-time search, and smooth layout animations.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dropdown-menu/dropdown-menu-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dropdown-menu/dropdown-menu-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

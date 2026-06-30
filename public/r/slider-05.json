@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "slider-05",
+  "title": "Slider 05 - Price Range Filter",
+  "description": "A dual-thumb price range filter slider with a hover ghost preview — hover outside the selected range to see a semi-transparent extension, with thumb scale animation on hover.",
+  "dependencies": [
+    "@number-flow/react",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "slider",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/slider/slider-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/slider/slider-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
