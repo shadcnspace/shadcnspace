@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sheet-02",
+  "title": "Sheet 02 - Scrollable Content",
+  "description": "Drawer with scrollable content",
+  "dependencies": [],
+  "registryDependencies": [
+    "sheet",
+    "button",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sheet/sheet-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sheet/sheet-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

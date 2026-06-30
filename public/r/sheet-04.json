@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sheet-04",
+  "title": "Sheet 04 - Filter Panel",
+  "description": "Drawer with products list, quantity controls, and sticky footer with total and checkout button",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "sheet",
+    "button",
+    "checkbox",
+    "slider",
+    "label",
+    "badge",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sheet/sheet-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sheet/sheet-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

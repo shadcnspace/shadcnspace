@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-20",
+  "title": "Input 20 - Range",
+  "description": "Input component",
+  "dependencies": [],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input/input-20.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/input/input-20.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

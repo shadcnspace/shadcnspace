@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "collapsible-04",
+  "title": "Collapsible 04 - User Profile",
+  "description": "A collapsible user profile with user information like last activity, online since and location and actions.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "collapsible",
+    "avatar",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/collapsible/collapsible-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/collapsible/collapsible-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

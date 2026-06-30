@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "collapsible-05",
+  "title": "Collapsible 05 - Token Usage",
+  "description": "A collapsible usage card with a progress bar, summary and details.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "collapsible",
+    "button",
+    "progress",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/collapsible/collapsible-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/collapsible/collapsible-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
