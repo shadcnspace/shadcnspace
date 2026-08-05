@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, type ReactNode } from 'react'
+import { useState, type ReactElement } from 'react'
 import {
     DropdownMenu,
     DropdownMenuContent,
@@ -8,10 +8,9 @@ import {
     DropdownMenuRadioItem,
     DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
-import { Icon } from '@iconify/react'
 
 type Props = {
-    trigger: ReactNode
+    trigger: ReactElement
     defaultOpen?: boolean
     align?: 'start' | 'center' | 'end'
 }
@@ -26,22 +25,22 @@ const LANGUAGES: Language[] = [
     {
         value: 'english',
         label: 'English (UK)',
-        icon: 'circle-flags:uk',
+        icon: 'https://images.shadcnspace.com/assets/flags/flag-us.svg',
     },
     {
         value: 'chinese',
         label: '中国人 (Chinese)',
-        icon: 'circle-flags:lang-zh',
+        icon: 'https://images.shadcnspace.com/assets/flags/flag-china.svg',
     },
     {
         value: 'french',
         label: 'français (French)',
-        icon: 'circle-flags:lang-fr',
+        icon: 'https://images.shadcnspace.com/assets/flags/flag-france.svg',
     },
     {
         value: 'arabic',
         label: 'عربي (Arabic)',
-        icon: 'circle-flags:lang-ar',
+        icon: 'https://images.shadcnspace.com/assets/flags/flag-australia.svg',
     },
 ]
 
@@ -53,7 +52,9 @@ const LanguageDropdown = ({ trigger, defaultOpen, align = 'end' }: Props) => {
 
     return (
         <DropdownMenu defaultOpen={defaultOpen}>
-            <DropdownMenuTrigger>{trigger}</DropdownMenuTrigger>
+            <DropdownMenuTrigger>
+                {trigger}
+            </DropdownMenuTrigger>
 
             <DropdownMenuContent className="w-50" align={align}>
                 <DropdownMenuRadioGroup
@@ -63,7 +64,7 @@ const LanguageDropdown = ({ trigger, defaultOpen, align = 'end' }: Props) => {
                 >
                     {LANGUAGES.map(({ value, label, icon }) => (
                         <DropdownMenuRadioItem key={value} value={value} className={itemClass}>
-                            <Icon icon={icon} width={16} height={16} />
+                            <img src={icon} alt={label} width={16} height={16} className='rounded-full' />
                             {label}
                         </DropdownMenuRadioItem>
                     ))}

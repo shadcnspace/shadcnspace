@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-25",
+  "title": "Button 25 - Ripple Button",
+  "description": "Animated ripple button component with mouse-click tracking",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-25.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-25.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

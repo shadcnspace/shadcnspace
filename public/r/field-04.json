@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "field-04",
+  "title": "Field 04 - Shipping Address",
+  "description": "A shipping address fieldset built with the Field primitive, combining responsive field orientation, inputs, a select, and a checkbox confirmation field",
+  "dependencies": [],
+  "registryDependencies": [
+    "field",
+    "input",
+    "select",
+    "checkbox"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/field/field-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/field/field-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

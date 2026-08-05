@@ -1,0 +1,28 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dialog-07",
+  "title": "Dialog 07 - Connect Integration",
+  "description": "Dialog with a decorative header connecting two app icons — ideal for third-party integration and calendar connect flows.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "dialog",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dialog/dialog-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dialog/dialog-07.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/dialog/dialog-07.css",
+      "content": "@keyframes dialog-07-bubble-right {\r\n  0% {\r\n    left: 0%;\r\n    opacity: 0;\r\n  }\r\n  10% {\r\n    opacity: 1;\r\n  }\r\n  90% {\r\n    opacity: 1;\r\n  }\r\n  100% {\r\n    left: 100%;\r\n    opacity: 0;\r\n  }\r\n}\r\n\r\n@keyframes dialog-07-bubble-left {\r\n  0% {\r\n    left: 100%;\r\n    opacity: 0;\r\n  }\r\n  10% {\r\n    opacity: 1;\r\n  }\r\n  90% {\r\n    opacity: 1;\r\n  }\r\n  100% {\r\n    left: 0%;\r\n    opacity: 0;\r\n  }\r\n}\r\n\r\n.dialog-07-bubble {\r\n  animation-timing-function: linear;\r\n  animation-iteration-count: infinite;\r\n}\r\n\r\n.dialog-07-bubble-amber {\r\n  animation-name: dialog-07-bubble-right;\r\n}\r\n\r\n.dialog-07-bubble-blue {\r\n  animation-name: dialog-07-bubble-left;\r\n}\r\n",
+      "type": "registry:style",
+      "target": "components/shadcn-space/dialog/dialog-07.css"
+    }
+  ],
+  "type": "registry:component"
+}

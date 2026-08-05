@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "empty-state-03",
+  "title": "Empty State 03 - Chart Data Empty State",
+  "description": "A simple card-based empty state with a chart-themed icon, title, description, and primary connection CTA button, perfect for dashboards before metric data sources are connected.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "empty",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/empty-state-03/page.tsx",
+      "content": "import EmptyState from \"@/components/shadcn-space/blocks/empty-state-03/empty-state\";\r\n\r\nconst Page = () => {\r\n  return <EmptyState />;\r\n};\r\n\r\nexport default Page;\r\n",
+      "type": "registry:page",
+      "target": "app/empty-state-03/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/empty-state-03/empty-state.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/empty-state-03/empty-state.tsx"
+    }
+  ],
+  "type": "registry:block"
+}

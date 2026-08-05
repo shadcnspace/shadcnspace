@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-24",
+  "title": "Button 24 - Copy Button",
+  "description": "Animated copy button component with spring transitions",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-24.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-24.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

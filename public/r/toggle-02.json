@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toggle-02",
+  "title": "Toggle 02 - Animated Like Button",
+  "description": "An animated like (heart) button with active scale pop-up animation and particle radial burst effects.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/toggle/toggle-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/toggle/toggle-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "item-01",
+  "title": "Item 01 - Team Members List",
+  "description": "A team members list built with the Item primitive, showing avatar, name, email, role badge, and a dropdown menu with change role, view profile, and revoke access actions",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "item",
+    "button",
+    "badge",
+    "avatar",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/item/item-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/item/item-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

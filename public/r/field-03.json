@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "field-03",
+  "title": "Field 03 - Choose a Plan",
+  "description": "A plan selection layout built with the Field primitive, wrapping a radio group in field labels to create selectable, highlighted pricing cards",
+  "dependencies": [],
+  "registryDependencies": [
+    "field",
+    "radio-group",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/field/field-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/field/field-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "topbar-05",
+  "title": "Topbar 05 - Sidebar Integrated Topbar",
+  "description": "Topbar paired with a collapsible sidebar, combining primary navigation, quick actions, notifications, and user controls in a unified workspace layout.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "sheet",
+    "button",
+    "separator",
+    "avatar",
+    "accordion",
+    "dropdown-menu",
+    "scroll-area",
+    "navigation-menu",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/topbar-05/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/data.ts",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/data.ts"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/types.ts",
+      "content": "import { LucideIcon } from \"lucide-react\";\r\n\r\nexport interface NavItem {\r\n  label: string;\r\n  icon: LucideIcon;\r\n  href: string;\r\n}\r\n\r\nexport interface NavGroup {\r\n  type: string;\r\n  label: string;\r\n  icon: LucideIcon;\r\n  href?: string;\r\n  items?: NavItem[];\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/types.ts"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/header/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/header/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/header/desktop-nav.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/header/desktop-nav.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/header/dropdown-language.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/header/dropdown-language.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/header/dropdown-profile.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/header/dropdown-profile.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-05/header/notification-dropdown.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-05/header/notification-dropdown.tsx"
+    }
+  ],
+  "type": "registry:block"
+}

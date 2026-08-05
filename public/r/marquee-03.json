@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "marquee-03",
+  "title": "Marquee 03 - Vertical Testimonials",
+  "description": "Vertical Testimonials marquee component",
+  "dependencies": [],
+  "registryDependencies": [
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/marquee/marquee-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/marquee/marquee-03.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "calendar-16",
+  "title": "Calendar 16 - Date Time Scheduler",
+  "description": "A responsive calendar component with date selection, controlled time range inputs, and duration presets.",
+  "dependencies": [
+    "date-fns",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "calendar",
+    "input-group",
+    "popover",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/calendar/calendar-16.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/calendar/calendar-16.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

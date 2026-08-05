@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toggle-03",
+  "title": "Toggle 03 - Animated Upvote Button",
+  "description": "An animated Product Hunt / Reddit style upvote button with bouncing arrow and sliding digit counter.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/toggle/toggle-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/toggle/toggle-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

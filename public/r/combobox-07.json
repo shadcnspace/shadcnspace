@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox-07",
+  "title": "Combobox 07 - Creatable",
+  "description": "Combobox with inline item creation — type a new value and select 'Create' to add it on the fly",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button",
+    "command",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/combobox/combobox-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/combobox/combobox-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

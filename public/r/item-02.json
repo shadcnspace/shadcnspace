@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "item-02",
+  "title": "Item 02 - Model Grid Cards",
+  "description": "A grid of model cards built with the Item primitive, showing a gradient preview thumbnail, name, and description per option",
+  "dependencies": [],
+  "registryDependencies": [
+    "item"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/item/item-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/item/item-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

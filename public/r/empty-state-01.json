@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "empty-state-01",
+  "title": "Empty State 01 - No Projects Yet",
+  "description": "A compact, bordered card empty state with a folder icon, heading, description, and a single primary call-to-action, ideal for project lists and dashboards before anything has been created.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "empty"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/empty-state-01/page.tsx",
+      "content": "import EmptyState from \"@/components/shadcn-space/blocks/empty-state-01/empty-state\";\r\n\r\nconst Page = () => {\r\n  return <EmptyState />;\r\n};\r\n\r\nexport default Page;\r\n",
+      "type": "registry:page",
+      "target": "app/empty-state-01/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/empty-state-01/empty-state.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/empty-state-01/empty-state.tsx"
+    }
+  ],
+  "type": "registry:block"
+}

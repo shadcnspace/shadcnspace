@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "date-picker-03",
+  "title": "Date Picker 03 - Time Picker",
+  "description": "A professional time picker with time selection.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "label",
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/date-picker/date-picker-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/date-picker/date-picker-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

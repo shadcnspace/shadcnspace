@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-26",
+  "title": "Button 26 - Encrypt",
+  "description": "Hover text scramble decrypt effect with animated sweep highlight",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-26.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-26.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

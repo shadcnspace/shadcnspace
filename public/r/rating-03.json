@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "rating-03",
+  "title": "Rating 03 - NPS Scale Rating",
+  "description": "A 0-10 numeric scale rating component for CSAT/NPS-style feedback surveys.",
+  "dependencies": [],
+  "registryDependencies": [
+    "select",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/rating/rating-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/rating/rating-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

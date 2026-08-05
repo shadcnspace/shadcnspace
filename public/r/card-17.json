@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-17",
+  "title": "Card 17 - Testimonial Card",
+  "description": "An animated integration card with SVG connection paths, floating integration icons, and a pulsing center logo.",
+  "dependencies": [],
+  "registryDependencies": [
+    "avatar",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-17.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-17.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

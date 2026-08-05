@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "spinner-10",
+  "title": "Spinner 10 - Liquid Wave",
+  "description": "A mathematically precise 1:1 replica of a liquid wave Lottie animation with TextMorph text transitions.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/spinner/spinner-10.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/spinner/spinner-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

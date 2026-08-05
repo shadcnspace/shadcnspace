@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-group-01",
+  "title": "Input Group 01 - Autosave Typing Indicator",
+  "description": "A premium text input field containing a real-time autosave status indicator (Saving spinner and Saved checkmark) triggered dynamically on user input.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-group/input-group-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-group/input-group-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

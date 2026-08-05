@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "drawer-01",
+  "title": "Drawer 01 - Onboarding Checklist",
+  "description": "Right side drawer with a progress bar and an interactive onboarding checklist",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "drawer",
+    "button",
+    "progress",
+    "checkbox",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/drawer/drawer-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/drawer/drawer-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

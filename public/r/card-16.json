@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-16",
+  "title": "Card 16 - Integration Card",
+  "description": "An animated integration card with SVG connection paths, floating integration icons, and a pulsing center logo.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-16.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-16.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

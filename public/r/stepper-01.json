@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stepper-01",
+  "title": "Stepper 01 - Custom Square Badges",
+  "description": "Responsive stepper component with customizable indicators, checkmarks for completed steps, active and pending states, and content transitions",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/stepper/stepper-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/stepper/stepper-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

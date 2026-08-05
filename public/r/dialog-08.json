@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dialog-08",
+  "title": "Dialog 08 - Connectors",
+  "description": "Searchable connectors dialog listing popular integrations with an add action for each — ideal for source/connector picker flows.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "dialog",
+    "button",
+    "input"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dialog/dialog-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dialog/dialog-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

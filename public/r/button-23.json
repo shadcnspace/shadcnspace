@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-23",
+  "title": "Button 23 - Permissions Button",
+  "description": "Animated Permissions button component",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-23.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-23.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
