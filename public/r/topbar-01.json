@@ -1,12 +1,13 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "name": "topbar-01",
-  "title": "Topbar 01",
-  "description": "A simple topbar block",
+  "title": "Topbar 01 - Simple Navigation Topbar",
+  "description": "Clean navigation topbar with brand logo, navigation menu, notifications, language switcher, and user profile. Ideal for admin panels, SaaS platforms, internal tools, and business applications.",
   "dependencies": [
-    "@iconify/react"
+    "lucide-react"
   ],
   "registryDependencies": [
+    "badge",
     "sidebar",
     "button",
     "separator",
@@ -32,6 +33,12 @@
 
       "type": "registry:component",
       "target": "components/shadcn-space/blocks/topbar-01/dropdown-profile.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-01/notification-dropdown.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-01/notification-dropdown.tsx"
     }
   ],
   "type": "registry:block"

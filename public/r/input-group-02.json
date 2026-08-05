@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-group-02",
+  "title": "Input Group 02 - Email Validation Indicator",
+  "description": "An email input field with an animated leading icon that switches between a mail icon, a verified shield check, and a validation-error shield alert as the user types.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-group/input-group-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-group/input-group-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

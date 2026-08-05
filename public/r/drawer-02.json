@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "drawer-02",
+  "title": "Drawer 02 - Shopping Cart",
+  "description": "Floating right side drawer with a free shipping progress bar, editable cart items, product suggestions, and an order summary",
+  "dependencies": [
+    "lucide-react",
+    "canvas-confetti"
+  ],
+  "registryDependencies": [
+    "drawer",
+    "button",
+    "button-group",
+    "progress",
+    "separator",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/drawer/drawer-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/drawer/drawer-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

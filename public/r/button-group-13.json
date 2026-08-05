@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group-13",
+  "title": "Button Group 13 - Star Rating",
+  "description": "Interactive star rating button group with hover preview and pop animation",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "button-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button-group/button-group-13.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button-group/button-group-13.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

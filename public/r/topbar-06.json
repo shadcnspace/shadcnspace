@@ -1,0 +1,68 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "topbar-06",
+  "title": "Topbar 06 - Search Focused Topbar",
+  "description": "Clean topbar with a prominent search bar, sidebar toggle, notifications, and profile actions for faster navigation and content discovery.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "sheet",
+    "button",
+    "separator",
+    "avatar",
+    "accordion",
+    "dropdown-menu",
+    "scroll-area",
+    "navigation-menu",
+    "badge",
+    "dialog",
+    "input"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/page.tsx",
+
+      "type": "registry:page",
+      "target": "app/topbar-06/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/data.ts",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-06/data.ts"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/header/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-06/header/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/header/search.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-06/header/search.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/header/dropdown-language.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-06/header/dropdown-language.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/header/dropdown-profile.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-06/header/dropdown-profile.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-06/header/notification-dropdown.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-06/header/notification-dropdown.tsx"
+    }
+  ],
+  "type": "registry:block"
+}

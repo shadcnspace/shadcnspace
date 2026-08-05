@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group-11",
+  "title": "Button Group 11 - Deploy Environment",
+  "description": "Button group component used for selecting deploy environment",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "button-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button-group/button-group-11.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button-group/button-group-11.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

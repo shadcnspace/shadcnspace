@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "field-01",
+  "title": "Field 01 - Sign In Form",
+  "description": "A sign in form built with the Field primitive, featuring an email field with inline validation, a password field with a forgot-password link, and social sign in buttons",
+  "dependencies": [],
+  "registryDependencies": [
+    "field",
+    "button",
+    "input"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/field/field-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/field/field-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

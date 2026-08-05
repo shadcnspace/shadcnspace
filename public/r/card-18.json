@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-18",
+  "title": "Card 18 - Highlighted Comparison Card",
+  "description": "A comparison card comparing other tools vs Shadcnspace, featuring custom dark theme transition, checklist, and dynamic gradient effects.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "separator",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-18.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-18.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

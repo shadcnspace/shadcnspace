@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "rating-01",
+  "title": "Rating 01 - Star Rating",
+  "description": "A rating component that allows users to rate items on a scale of 1 to 5.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "rating"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/rating/rating-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/rating/rating-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

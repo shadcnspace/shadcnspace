@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "resizable-01",
+  "title": "Resizable 01 - Master-Detail Split Pane",
+  "description": "A horizontal resizable layout featuring a searchable order list table on the left and a detailed order inspector panel on the right",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "resizable",
+    "button",
+    "badge",
+    "scroll-area",
+    "table",
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/resizable/resizable-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/resizable/resizable-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

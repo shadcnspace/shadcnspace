@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-28",
+  "title": "Button 28 - Hold to Charge",
+  "description": "Press and hold button with circular SVG progress meter for critical actions and confirmations",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-28.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-28.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

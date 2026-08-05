@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toggle-group-02",
+  "title": "Toggle Group 02 - Animated Social Reactions Widget",
+  "description": "A premium social reactions toolbar (Like, Love, Dislike) using Base UI Toggle Group and Framer Motion spring micro-animations.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "toggle-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/toggle-group/toggle-group-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/toggle-group/toggle-group-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

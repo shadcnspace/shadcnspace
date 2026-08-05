@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group-12",
+  "title": "Button Group 12 - Action Dropdown",
+  "description": "Button group with a split action dropdown menu, featuring micro-animations and smooth open transitions",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "button-group",
+    "dropdown-menu"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button-group/button-group-12.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button-group/button-group-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

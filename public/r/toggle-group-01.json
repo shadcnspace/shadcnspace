@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "toggle-group-01",
+  "title": "Toggle Group 01 - Animated Formatting Toolbar",
+  "description": "A premium animated view switcher and styling toolbar utilizing Radix UI Toggle Group and Framer Motion spring sliding highlights.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "toggle-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/toggle-group/toggle-group-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/toggle-group/toggle-group-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

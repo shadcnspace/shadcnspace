@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tabs-08",
+  "title": "Tabs 08 - Animated Dashboard Tabs",
+  "description": "A reusable, animated tabs component with a sliding active pill, icons, badges, and direction-aware content transitions, driven by a simple data array.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "tabs",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tabs/tabs-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tabs/tabs-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

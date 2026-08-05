@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "empty-state-02",
+  "title": "Empty State 02 - Invite Your Team",
+  "description": "A centered empty state with a custom illustration, heading, description, and two calls-to-action for inviting teammates or copying a shareable invite link, complete with an animated copy confirmation.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "empty"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/empty-state-02/page.tsx",
+      "content": "import EmptyState from \"@/components/shadcn-space/blocks/empty-state-02/empty-state\";\r\n\r\nconst Page = () => {\r\n  return <EmptyState />;\r\n};\r\n\r\nexport default Page;\r\n",
+      "type": "registry:page",
+      "target": "app/empty-state-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/empty-state-02/empty-state.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/empty-state-02/empty-state.tsx"
+    }
+  ],
+  "type": "registry:block"
+}

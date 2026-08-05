@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "marquee-01",
+  "title": "Marquee 01 - Testimonials",
+  "description": "Testimonials marquee component",
+  "dependencies": [],
+  "registryDependencies": [
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/marquee/marquee-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/marquee/marquee-01.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

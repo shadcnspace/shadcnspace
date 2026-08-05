@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-27",
+  "title": "Button 27 - Slide to Confirm",
+  "description": "Interactive drag-to-confirm slider track for high-security actions, payments, and deployments",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-27.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-27.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tabs-09",
+  "title": "Tabs 09 - Seasonal PixelSnow Tabs",
+  "description": "A Winter/Monsoon tabs demo where the Winter panel is covered in a live pixel-snow WebGL shader effect and the Monsoon panel shows falling rain beams that collide and burst at the bottom.",
+  "dependencies": [
+    "lucide-react",
+    "three",
+    "motion"
+  ],
+  "registryDependencies": [
+    "tabs",
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tabs/tabs-09.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tabs/tabs-09.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/PixelSnow.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/PixelSnow.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/PixelSnow.css",
+      "content": ".pixel-snow-container {\r\n  width: 100%;\r\n  height: 100%;\r\n  position: relative;\r\n  overflow: hidden;\r\n  contain: layout style paint;\r\n}\r\n\r\n.pixel-snow-container canvas {\r\n  display: block;\r\n  width: 100%;\r\n  height: 100%;\r\n  transform: translateZ(0);\r\n  will-change: transform;\r\n  backface-visibility: hidden;\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/PixelSnow.css"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/BackgroundBeamsWithCollision.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/BackgroundBeamsWithCollision.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

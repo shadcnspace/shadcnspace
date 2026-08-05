@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "spinner-08",
+  "title": "Spinner 08 - Clock Ring",
+  "description": "A clock-style loading indicator with a rotating ring and a marker arm that completes a full rotation.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/spinner/spinner-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/spinner/spinner-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-text-08",
+  "title": "Animated Text 08 - Marker Highlight",
+  "description": "Marker Highlight animation component using motion",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-text/animated-text-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-text/animated-text-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

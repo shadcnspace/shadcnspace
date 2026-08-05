@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-group-08",
+  "title": "Button Group 08 - Github star bar",
+  "description": "Github star bar style button group component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "button-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button-group/button-group-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button-group/button-group-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

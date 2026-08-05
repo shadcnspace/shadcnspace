@@ -1,0 +1,78 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "topbar-02",
+  "title": "Topbar 02 - Navigation Mega Menu Topbar",
+  "description": "Multi level topbar with categorized navigation, quick access links, notifications, and user profile in a clean horizontal layout. Ideal for documentation sites, design systems, developer platforms, and large web applications.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "sidebar",
+    "sheet",
+    "button",
+    "separator",
+    "avatar",
+    "accordion",
+    "dropdown-menu",
+    "navigation-menu",
+    "badge",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/page.tsx",
+      "content": "import Header from \"@/components/shadcn-space/blocks/topbar-02/header\";\r\n\r\nexport default function Page() {\r\n  return (\r\n    <div className=\"min-h-screen bg-background\">\r\n      <Header />\r\n\r\n      {/* MAIN CONTENT */}\r\n      <main className=\"mx-auto max-w-7xl p-4 md:p-6\">\r\n        <div className=\"rounded-xl border border-border overflow-hidden\">\r\n          <div className=\"flex flex-1 flex-col gap-4 p-4\">\r\n            {Array.from({ length: 8 }).map((_, index) => (\r\n              <div\r\n                key={index}\r\n                className=\"skeleton bg-muted/50 aspect-video h-12 w-full rounded-lg\"\r\n              />\r\n            ))}\r\n          </div>\r\n        </div>\r\n      </main>\r\n    </div>\r\n  );\r\n}",
+      "type": "registry:page",
+      "target": "app/topbar-02/page.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/data.ts",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/data.ts"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/types.ts",
+      "content": "import { LucideIcon } from \"lucide-react\";\r\n\r\nexport interface NavItem {\r\n  label: string;\r\n  icon: LucideIcon;\r\n  href: string;\r\n}\r\n\r\nexport interface NavGroup {\r\n  type: string;\r\n  label: string;\r\n  icon: LucideIcon;\r\n  items: NavItem[];\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/types.ts"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/header/index.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/header/index.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/header/sidebar.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/header/sidebar.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/header/desktop-nav.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/header/desktop-nav.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/header/dropdown-language.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/header/dropdown-language.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/header/dropdown-profile.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/header/dropdown-profile.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/blocks/topbar-02/header/notification-dropdown.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/blocks/topbar-02/header/notification-dropdown.tsx"
+    }
+  ],
+  "type": "registry:block"
+}

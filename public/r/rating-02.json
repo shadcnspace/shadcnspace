@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "rating-02",
+  "title": "Rating 02 - Emoji Rating",
+  "description": "A emoji-based rating component that allows users to rate items on a scale of 1 to 5.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "rating"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/rating/rating-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/rating/rating-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
