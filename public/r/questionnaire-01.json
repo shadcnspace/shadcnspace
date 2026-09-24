@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "questionnaire-01",
+  "title": "Questionnaire 01 - Topic-Based Assessment",
+  "description": "An interactive physics concept assessment component with topic-based accordion sections and multi-step questionnaire questions.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "accordion",
+    "button",
+    "badge",
+    "card",
+    "separator",
+    "questionnaire"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/questionnaire/questionnaire-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/questionnaire/questionnaire-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

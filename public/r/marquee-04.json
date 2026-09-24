@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "marquee-04",
+  "title": "Marquee 04 - Fashion Video Showcase",
+  "description": "Fashion video showcase marquee component",
+  "dependencies": [],
+  "registryDependencies": [
+    "card"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/marquee/marquee-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/marquee/marquee-04.tsx"
+    },
+    {
+      "path": "src/components/shadcn-space/animations/marquee.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animations/marquee.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

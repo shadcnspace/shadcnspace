@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "number-ticker-08",
+  "title": "Number Ticker 08 - Segmented LCD",
+  "description": "A retro seven-segment LCD display that renders digits as illuminated SVG segments, perfect for odometers, counters, temperature readouts, or any instrument-style metric.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/number-ticker/number-ticker-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/number-ticker/number-ticker-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

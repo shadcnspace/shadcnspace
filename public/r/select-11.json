@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "select-11",
+  "title": "Select 11 - Alert Channels Multi-Select",
+  "description": "Multi-select trigger that summarizes chosen alert channels as an animated overlapping icon stack with a spring-counted badge",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "select",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/select/select-11.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/select/select-11.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

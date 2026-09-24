@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-menu-04",
+  "title": "Dropdown Menu 04 - Shopping Cart",
+  "description": "An e-commerce cart dropdown that expands in place, with free-delivery progress, discounted prices, quantity controls, price details, and a place order button.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button",
+    "button-group",
+    "progress",
+    "scroll-area",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dropdown-menu/dropdown-menu-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dropdown-menu/dropdown-menu-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

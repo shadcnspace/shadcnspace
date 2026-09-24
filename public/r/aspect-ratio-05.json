@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aspect-ratio-05",
+  "title": "Aspect Ratio 05 - Ratio Switcher",
+  "description": "An interactive demo that lets you switch an image between common aspect ratios like 1:1, 4:3, 16:9, and 21:9.",
+  "dependencies": [],
+  "registryDependencies": [
+    "aspect-ratio",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/aspect-ratio/aspect-ratio-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/aspect-ratio/aspect-ratio-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

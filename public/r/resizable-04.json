@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "resizable-04",
+  "title": "Resizable 04 - Nested Panels",
+  "description": "A nested resizable layout combining horizontal and vertical panel groups for a header, sidebar, and content area.",
+  "dependencies": [],
+  "registryDependencies": [
+    "resizable"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/resizable/resizable-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/resizable/resizable-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

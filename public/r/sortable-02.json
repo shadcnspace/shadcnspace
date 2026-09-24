@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sortable-02",
+  "title": "Sortable 02 - Sortable Asset Grid",
+  "description": "A drag-and-drop sortable asset grid component using @dnd-kit with type badges, file sizes, and smooth reordering feedback across a responsive card layout.",
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sortable/sortable-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sortable/sortable-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "popover-08",
+  "title": "Popover 08 - Product Tour",
+  "description": "Icon-led product tour popover with progress dots and skip/next controls.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/popover/popover-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/popover/popover-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

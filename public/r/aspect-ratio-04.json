@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aspect-ratio-04",
+  "title": "Aspect Ratio 04 - Video Thumbnail",
+  "description": "A 16:9 video thumbnail with a play button overlay and duration badge.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "aspect-ratio"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/aspect-ratio/aspect-ratio-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/aspect-ratio/aspect-ratio-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-12",
+  "title": "Badge 12 - Removable Filter Chip",
+  "description": "Dismissible filter chip badge with hover/tap micro-interactions and animated removal",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-12.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

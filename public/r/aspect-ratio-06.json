@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aspect-ratio-06",
+  "title": "Aspect Ratio 06 - Product Card",
+  "description": "A product card using a 4:5 aspect ratio image with a discount badge and pricing details.",
+  "dependencies": [],
+  "registryDependencies": [
+    "aspect-ratio",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/aspect-ratio/aspect-ratio-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/aspect-ratio/aspect-ratio-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

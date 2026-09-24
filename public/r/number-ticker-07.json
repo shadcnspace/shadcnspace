@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "number-ticker-07",
+  "title": "Number Ticker 07 - Trading",
+  "description": "A live trading ticker with an animated stock price, change percentage chip, sparkline chart, and volume data. Ideal for crypto prices, forex pairs, or market watchlists.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/number-ticker/number-ticker-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/number-ticker/number-ticker-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

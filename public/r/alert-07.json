@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "alert-07",
+  "title": "Alert 07 - With Hover-Fill Dismiss",
+  "description": "Toast-style alert with a spring entrance, icon pop-in, and a close button whose ring fills in on hover, built with motion/react",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "alert",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/alert/alert-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/alert/alert-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sortable-05",
+  "title": "Sortable 05 - Sortable Numbered Checklist",
+  "description": "A drag-and-drop sortable numbered checklist component using @dnd-kit with pill-shaped rows, a drag handle, and auto-updating step numbers as items are reordered.",
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sortable/sortable-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sortable/sortable-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

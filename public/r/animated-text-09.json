@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-text-09",
+  "title": "Animated Text 09 - Text Decoder",
+  "description": "Scrambled cipher characters decode into the word, then re-encrypt",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-text/animated-text-09.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-text/animated-text-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

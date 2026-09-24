@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "switch-08",
+  "title": "Switch 08 - Role Picker",
+  "description": "A colorful role-picker switch that swaps track color and thumb icon per state, with a soft ambient glow and side labels that emphasize the active choice.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/switch/switch-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/switch/switch-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

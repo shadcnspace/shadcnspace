@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "src/components/shadcn-space/code-block/code-block-04.tsx",
-      "content": "import { CodeBlock } from \"@/components/ui/code-block\";\n\nconst code = `import { Button } from \"@/components/ui/button\"\n\nexport default function ButtonDemo() {\n  return <Button variant=\"outline\">Shadcnspace</Button>\n}`;\n\nexport default function CodeBlockHighlighted() {\n  return (\n    <div className=\"w-full max-w-lg\">\n      <CodeBlock\n        code={code}\n        filename=\"button.tsx\"\n        language=\"tsx\"\n        showLineNumbers\n        highlightLines={[4]}\n      />\n    </div>\n  );\n}\n",
+      "content": "import { CodeBlock } from \"@/components/ui/code-block\";\r\n\r\nconst code = `import { Button } from \"@/components/ui/button\"\r\n\r\nexport default function ButtonDemo() {\r\n  return <Button variant=\"outline\">Shadcnspace</Button>\r\n}`;\r\n\r\nexport default function CodeBlockHighlighted() {\r\n  return (\r\n    <div className=\"w-full max-w-lg\">\r\n      <CodeBlock\r\n        code={code}\r\n        filename=\"button.tsx\"\r\n        language=\"tsx\"\r\n        showLineNumbers\r\n        highlightLines={[4]}\r\n      />\r\n    </div>\r\n  );\r\n}\r\n",
       "type": "registry:component",
       "target": "components/shadcn-space/code-block/code-block-04.tsx"
     },

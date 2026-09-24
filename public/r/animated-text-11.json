@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-text-11",
+  "title": "Animated Text 11 - Light Leak",
+  "description": "Cinematic colour veils wash diagonally through the word",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-text/animated-text-11.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-text/animated-text-11.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

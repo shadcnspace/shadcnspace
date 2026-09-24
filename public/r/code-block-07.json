@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "src/components/shadcn-space/code-block/code-block-07.tsx",
-      "content": "import { InstallCommand } from \"@/components/ui/code-block\";\n\nexport default function CodeBlockInstallCommand() {\n  return (\n    <div className=\"w-full max-w-lg\">\n      <InstallCommand registryUrl=\"@shadcn-space/code-block-03\" />\n    </div>\n  );\n}\n",
+      "content": "import { InstallCommand } from \"@/components/ui/code-block\";\r\n\r\nexport default function CodeBlockInstallCommand() {\r\n  return (\r\n    <div className=\"w-full max-w-lg\">\r\n      <InstallCommand registryUrl=\"@shadcn-space/code-block-03\" />\r\n    </div>\r\n  );\r\n}\r\n",
       "type": "registry:component",
       "target": "components/shadcn-space/code-block/code-block-07.tsx"
     },

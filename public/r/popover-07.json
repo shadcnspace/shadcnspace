@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "popover-07",
+  "title": "Popover 07 - Color Picker",
+  "description": "Color picker popover with preset swatches, a live hex input, and a copy-to-clipboard action.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "input",
+    "label",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/popover/popover-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/popover/popover-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

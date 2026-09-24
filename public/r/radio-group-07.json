@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "radio-group-07",
+  "title": "Radio Group 07 - Ripple Effect",
+  "description": "Radio Group component",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "label",
+    "radio-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/radio-group/radio-group-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/radio-group/radio-group-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

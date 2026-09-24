@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "card-20",
+  "title": "Card 20 - Animated Event Card",
+  "description": "An animated event card with a cover image, floating date badge, staggered content reveal, time and location details, an attendee avatar stack, and an RSVP button.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge",
+    "button",
+    "separator",
+    "avatar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/card/card-20.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/card/card-20.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

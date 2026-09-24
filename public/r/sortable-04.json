@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sortable-04",
+  "title": "Sortable 04 - Sortable Media Library Grid",
+  "description": "A drag-and-drop sortable media library component using @dnd-kit for reordering image assets by display priority within a responsive card grid.",
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sortable/sortable-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sortable/sortable-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

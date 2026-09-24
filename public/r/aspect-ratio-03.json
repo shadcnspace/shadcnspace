@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aspect-ratio-03",
+  "title": "Aspect Ratio 03 - Caption Overlay",
+  "description": "A portrait aspect ratio card with a gradient overlay and caption text.",
+  "dependencies": [],
+  "registryDependencies": [
+    "aspect-ratio"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/aspect-ratio/aspect-ratio-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/aspect-ratio/aspect-ratio-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

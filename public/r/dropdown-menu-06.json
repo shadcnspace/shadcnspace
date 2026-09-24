@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "dropdown-menu-06",
+  "title": "Dropdown Menu 06 - Filters",
+  "description": "A filter dropdown that expands in place with a price range slider, category checkboxes, rating chips, availability switches, and a live result count.",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button",
+    "checkbox",
+    "label",
+    "scroll-area",
+    "separator",
+    "slider",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/dropdown-menu/dropdown-menu-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/dropdown-menu/dropdown-menu-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

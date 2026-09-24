@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tooltip-09",
+  "title": "Tooltip 09 - Gooey Status Tooltip",
+  "description": "Tooltip component",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tooltip/tooltip-09.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tooltip/tooltip-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
