@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-11",
+  "title": "Badge 11 - Count Pop",
+  "description": "Notification/cart count badge that springs and pops on every count change",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-11.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-11.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

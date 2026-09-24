@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "switch-07",
+  "title": "Switch 07 - Labeled Toggle",
+  "description": "A reusable labeled switch with custom onLabel/offLabel props, a track that auto-sizes to the label text, and a spring-driven grip-textured thumb.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/switch/switch-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/switch/switch-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

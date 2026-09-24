@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "select-10",
+  "title": "Select 10 - Flip Clock Daypart Picker",
+  "description": "Pill-shaped hour/minute/period time picker with flip-digit transitions, a day/night glow ring, and quick daypart presets",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "select",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/select/select-10.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/select/select-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

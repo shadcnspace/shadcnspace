@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stepper-03",
+  "title": "Stepper 03 - Animated Progress Indicators",
+  "description": "Stepper with spring-based progress line, traveling dot, pulsing active badge, icon to checkmark morphing, and reduced-motion support for guided multi-step workflows.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/stepper/stepper-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/stepper/stepper-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

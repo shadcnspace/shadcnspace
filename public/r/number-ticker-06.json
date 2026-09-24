@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "number-ticker-06",
+  "title": "Number Ticker 06 - Social Proof",
+  "description": "A social proof counter with a counting member number and a stacked avatar cluster, perfect for signup counts, community memberships, or join notifications.",
+  "dependencies": [
+    "@number-flow/react"
+  ],
+  "registryDependencies": [
+    "avatar"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/number-ticker/number-ticker-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/number-ticker/number-ticker-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

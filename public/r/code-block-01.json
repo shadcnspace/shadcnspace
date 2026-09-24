@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "src/components/shadcn-space/code-block/code-block-01.tsx",
-      "content": "import { CodeBlock } from \"@/components/ui/code-block\";\n\nconst code = `import { Button } from \"@/components/ui/button\"\n\nexport function MyComponent() {\n  return <Button>Click me</Button>\n}`;\n\nexport default function CodeBlockDefault() {\n  return (\n    <div className=\"w-full max-w-lg\">\n      <CodeBlock code={code} filename=\"index.tsx\" language=\"tsx\" />\n    </div>\n  );\n}\n",
+      "content": "import { CodeBlock } from \"@/components/ui/code-block\";\r\n\r\nconst code = `import { Button } from \"@/components/ui/button\"\r\n\r\nexport function MyComponent() {\r\n  return <Button>Click me</Button>\r\n}`;\r\n\r\nexport default function CodeBlockDefault() {\r\n  return (\r\n    <div className=\"w-full max-w-lg\">\r\n      <CodeBlock code={code} filename=\"index.tsx\" language=\"tsx\" />\r\n    </div>\r\n  );\r\n}\r\n",
       "type": "registry:component",
       "target": "components/shadcn-space/code-block/code-block-01.tsx"
     },

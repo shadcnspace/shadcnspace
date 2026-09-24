@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-text-10",
+  "title": "Animated Text 10 - Scanner",
+  "description": "A scanning bar sweeps the word, lighting letters as it passes",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-text/animated-text-10.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-text/animated-text-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

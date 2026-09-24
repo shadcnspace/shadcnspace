@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tooltip-08",
+  "title": "Tooltip 08 - Editor Toolbar Tooltip",
+  "description": "Tooltip component",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "kbd"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/tooltip/tooltip-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/tooltip/tooltip-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

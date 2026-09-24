@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sortable-06",
+  "title": "Sortable 06 - Sortable Music Queue",
+  "description": "A drag-and-drop sortable music queue component using @dnd-kit with track artwork, artist and album details, a now playing badge, play count, and duration.",
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sortable/sortable-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sortable/sortable-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

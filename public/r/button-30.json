@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-30",
+  "title": "Button 30 - Confetti",
+  "description": "Celebration button that fires a confetti burst from the button and springs on click",
+  "dependencies": [
+    "motion",
+    "canvas-confetti"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-30.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-30.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

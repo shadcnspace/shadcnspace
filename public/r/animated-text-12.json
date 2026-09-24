@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "animated-text-12",
+  "title": "Animated Text 12 - Origami Fold",
+  "description": "Paper letters hinge open on staggered folds, then tuck shut",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/animated-text/animated-text-12.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/animated-text/animated-text-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

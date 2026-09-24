@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-13",
+  "title": "Badge 13 - Streak Display",
+  "description": "Flame streak badge with a flickering icon loop and an animated roll-in day count",
+  "dependencies": [
+    "motion",
+    "lucide-react",
+    "@number-flow/react"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-13.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-13.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

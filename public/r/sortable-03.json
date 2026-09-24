@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sortable-03",
+  "title": "Sortable 03 - Sortable Grouped List",
+  "description": "A nested drag-and-drop sortable component using @dnd-kit for reordering option groups and the items within each group, with drag handles on both group and item rows.",
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sortable/sortable-03.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sortable/sortable-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-32",
+  "title": "Button 32 - Generate AI",
+  "description": "AI generate button with a continuously spinning conic-gradient border",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-32.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-32.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

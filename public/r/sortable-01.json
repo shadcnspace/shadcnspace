@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "sortable-01",
+  "title": "Sortable 01 - Sortable Asset List",
+  "description": "A drag-and-drop sortable asset list component using @dnd-kit with drag handles, file type icons, status badges, and smooth reordering feedback.",
+  "dependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities"
+  ],
+  "registryDependencies": [
+    "badge",
+    "item"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/sortable/sortable-01.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/sortable/sortable-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

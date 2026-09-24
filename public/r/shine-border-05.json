@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shine-border-05",
+  "title": "Shine Border 05 - Aurora Glow",
+  "description": "An aurora glow shine border with a hue-rotating gradient ring and pulsing halo wrapping a simple centered card.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/shine-border/shine-border-05.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/shine-border/shine-border-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

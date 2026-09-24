@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shine-border-07",
+  "title": "Shine Border 07 - Marching Dashes",
+  "description": "A marching dashes shine border with a crisp animated dashed outline continuously travelling around the edge, wrapping a simple centered card.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/shine-border/shine-border-07.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/shine-border/shine-border-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

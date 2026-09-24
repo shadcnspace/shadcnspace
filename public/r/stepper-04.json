@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "stepper-04",
+  "title": "Stepper 04 - Segmented Progress Pill",
+  "description": "Minimal segmented stepper with a spring-animated progress pill sliding across rounded segments, clickable step labels, and gentle content transitions.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "button",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/stepper/stepper-04.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/stepper/stepper-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

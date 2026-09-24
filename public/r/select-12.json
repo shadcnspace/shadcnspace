@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "select-12",
+  "title": "Select 12 - Workspace Role Select",
+  "description": "Select for workspace roles with colored icon badges and descriptive subtext per option",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "select"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/select/select-12.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/select/select-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

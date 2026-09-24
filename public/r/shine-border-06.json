@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shine-border-06",
+  "title": "Shine Border 06 - Focus Frame",
+  "description": "A camera focus-lock shine border with pulsing corner brackets instead of a continuous glowing ring, wrapping a simple centered card.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "card",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/shine-border/shine-border-06.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/shine-border/shine-border-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

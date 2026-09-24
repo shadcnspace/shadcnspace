@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "alert-08",
+  "title": "Alert 08 - Evaporate Dismiss",
+  "description": "Alert that dissolves away like evaporating water when dismissed, fading and blurring out with rising vapor wisps, built with motion/react",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "alert",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/alert/alert-08.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/alert/alert-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

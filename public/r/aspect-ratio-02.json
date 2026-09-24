@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "aspect-ratio-02",
+  "title": "Aspect Ratio 02 - Square Grid",
+  "description": "A responsive photo gallery grid using square aspect ratio tiles with a hover zoom effect.",
+  "dependencies": [],
+  "registryDependencies": [
+    "aspect-ratio"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/aspect-ratio/aspect-ratio-02.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/aspect-ratio/aspect-ratio-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-31",
+  "title": "Button 31 - Emoji Burst",
+  "description": "Like/react button that launches emoji particles that arc, collide with the button, and settle on top, built with a lightweight canvas physics loop",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-31.tsx",
+
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-31.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
