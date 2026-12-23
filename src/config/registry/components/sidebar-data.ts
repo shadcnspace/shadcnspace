@@ -19,6 +19,7 @@ import {
   ClipboardList,
   Workflow,
   Clock,
+  FolderTree,
 } from "lucide-react";
 import React from "react";
 
@@ -911,6 +912,20 @@ export const componentsMap: ComponentsMap = {
     image: "https://images.shadcnspace.com/assets/components/time-picker.webp",
     component: React.lazy(
       () => import("@/app/(site)/docs/component-info/time-picker"),
+    ),
+  },
+  "tree-view": {
+    title: "Tree View",
+    headingTitle: "Shadcn Tree View",
+    url: "/components/tree-view",
+    blockName: "tree-view",
+    icon: FolderTree,
+    columns: 3,
+    description:
+      "Explore 6+ Shadcn Tree View components for site maps, tasks, workflows, organizations, mind maps and file explorers, with animated connectors, styled with your theme tokens.",
+    isNew: true,
+    component: React.lazy(
+      () => import("@/app/(site)/docs/component-info/tree-view"),
     ),
   },
   form: {

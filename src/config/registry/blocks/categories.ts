@@ -454,4 +454,40 @@ export const categories = {
     metaDescription:
       "Explore Shadcn empty state blocks designed for no-data pages, empty search results, onboarding, error states, and first-time experiences. Guide users with clear messaging, helpful visuals, and meaningful actions.",
   },
+
+  timeline: {
+    name: "timeline",
+    title: "Timeline",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/marketing/timeline-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn timeline",
+    metaTitle: "Shadcn Timeline Blocks for SaaS, Startups & Products",
+    metaDescription:
+      "Explore Shadcn UI timeline blocks built with React, Tailwind CSS, and shadcn/ui. Perfect for product roadmaps, milestones, launches, and company journeys.",
+  },
+
+  calendarApplication: {
+    name: "calendar-application",
+    title: "Calendar Application",
+    icon: "mdi:calendar-month-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/calendar-application/calendar-application-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn calendar application",
+    metaTitle: "Shadcn Calendar Application Blocks",
+    metaDescription:
+      "Discover Shadcn calendar application blocks for scheduling, event management, and planning with month, week, day, and agenda views. Create clean layouts for event schedules, bookings, and team coordination.",
+  },
+
+  dashboardHeader: {
+    name: "dashboard-header",
+    title: "Dashboard Header",
+    icon: "mdi:view-grid-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/dashboard/top-bar-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn Dashboard Header",
+    metaTitle: "Shadcn Dashboard Header",
+    metaDescription:
+      "Explore shadcn UI dashboard header component for top navigation in dashboards. Includes menus, actions, and user controls with a clean, customizable layout.",
+  },
 } as const;

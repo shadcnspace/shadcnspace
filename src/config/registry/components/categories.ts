@@ -536,4 +536,12 @@ export const categories = {
     metaDescription:
       "Explore ready-to-use Shadcn Time Picker components for React and Next.js. Pick times with scroll columns, booking slots, an analog clock, time ranges, steppers, and time zones.",
   },
+  "tree-view": {
+    name: "tree-view",
+    title: "Tree View",
+    metaKeyword: "shadcn tree view",
+    metaTitle: "{count}+ Shadcn Tree View Components for React & Next.js",
+    metaDescription:
+      "Explore {count}+ Shadcn Tree View components for React and Next.js. Animated site map, task, workflow, organization, mind map and file explorer trees.",
+  },
 } as const;

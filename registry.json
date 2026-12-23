@@ -1965,6 +1965,358 @@
       ]
     },
     {
+      "name": "dashboard-header-01",
+      "title": "Dashboard Header 01 - Simple Navigation Header",
+      "description": "Clean dashboard header with brand logo, navigation menu, notifications, language switcher, and user profile. Ideal for admin panels, SaaS platforms, internal tools, and business applications.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "badge",
+        "sidebar",
+        "button",
+        "separator",
+        "avatar",
+        "dropdown-menu",
+        "navigation-menu"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-01/page.tsx",
+          "type": "registry:page",
+          "target": "app/dashboard-header-01/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-01/dropdown-language.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/dashboard-header-01/dropdown-language.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-01/dropdown-profile.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/dashboard-header-01/dropdown-profile.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-01/notification-dropdown.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/dashboard-header-01/notification-dropdown.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dashboard-header-02",
+      "title": "Dashboard Header 02 - Dashboard Page Header with Tabs & Actions",
+      "description": "A dashboard page header with breadcrumb, title, live status badge, last-updated time, a date range picker, data refresh, export to CSV, PDF, or PNG, share and layout actions, and sub-navigation tabs for Overview, Revenue, Customers, Products, and Reports.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "badge",
+        "breadcrumb",
+        "button",
+        "dropdown-menu",
+        "select",
+        "separator",
+        "sidebar",
+        "tabs"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-02/page.tsx",
+          "type": "registry:page",
+          "target": "app/dashboard-header-02/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-02/dashboard-header-02.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/dashboard-header-02/dashboard-header-02.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/dashboard-header-02/data.ts",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/dashboard-header-02/data.ts"
+        }
+      ]
+    },
+    {
+      "name": "empty-state-04",
+      "title": "Empty State 04 - Upload First File",
+      "description": "A drag-and-drop upload empty state for file libraries and document pages. Highlights the drop zone on drag, validates file size, and shows each upload with a progress bar and remove action.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "card",
+        "empty",
+        "progress",
+        "input"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/empty-state-04/page.tsx",
+          "type": "registry:page",
+          "target": "app/empty-state-04/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/empty-state-04/empty-state.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/empty-state-04/empty-state.tsx"
+        }
+      ]
+    },
+    {
+      "name": "forms-02",
+      "title": "Forms 02 - Two-Factor Authentication Setup",
+      "description": "A complete two-factor authentication setup flow: choose authenticator app or SMS, scan a QR code or copy the setup key, verify a 6-digit code with error handling, then save recovery codes with copy and download. Includes an enabled state with change method, regenerate codes, and a confirmation before turning 2FA off.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react",
+        "sonner"
+      ],
+      "registryDependencies": [
+        "alert-dialog",
+        "badge",
+        "button",
+        "card",
+        "checkbox",
+        "field",
+        "input",
+        "input-otp",
+        "label",
+        "sonner",
+        "radio-group"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/forms-02/page.tsx",
+          "type": "registry:page",
+          "target": "app/forms-02/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/forms-02/two-factor-setup.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/forms-02/two-factor-setup.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hero-04",
+      "title": "Hero 04 - Sun Cycle Resort Hero",
+      "description": "A resort hero that moves through a day: one view crossfades from sunrise to stargazing while a sun and moon icon travels a dotted arc across the sky, with a floating glass navbar and ringing concierge bell, a dotted timeline of the day, a booking bar for dates and guests, and a room sheet that slides over the hero and drifts sideways on scroll, built with shadcn components and motion.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react",
+        "motion",
+        "react-day-picker"
+      ],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "calendar",
+        "drawer",
+        "popover",
+        "sheet"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/index.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/index.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/hero.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/hero.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/day-sky.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/day-sky.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/sky-badge.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/sky-badge.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/rooms-panel.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/rooms-panel.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/time-bar.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/time-bar.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/navbar.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/navbar.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/booking-bar.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/booking-bar.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/icon-badge.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/icon-badge.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/data.ts",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-04/data.ts"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-04/page.tsx",
+          "type": "registry:page",
+          "target": "app/hero-04/page.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calendar-application-01",
+      "title": "Calendar 07 - Room Booking Calendar",
+      "description": "A room booking calendar with a column for every room, an hourly day grid, status colors for booked, in use and cleaning, a live time indicator and day navigation. Click any slot or use Add booking to open a dialog that blocks overlapping bookings, and click a booking to edit or delete it.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react",
+        "date-fns"
+      ],
+      "registryDependencies": [
+        "button",
+        "dialog",
+        "field",
+        "input",
+        "native-select"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/calendar-application-01/page.tsx",
+          "type": "registry:page",
+          "target": "app/calendar-application-01/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/calendar-application-01/index.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/calendar-application-01/index.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/calendar-application-01/booking-dialog.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/calendar-application-01/booking-dialog.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/calendar-application-01/data.ts",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/calendar-application-01/data.ts"
+        }
+      ]
+    },
+    {
+      "name": "calendar-application-02",
+      "title": "Calendar 08 - Drag to Book Appointments",
+      "description": "An appointment schedule for one provider with 30 minute slots. Drag over free time to book a slot with a live preview that turns red when it overlaps, then rename or cancel it from the side panel. Includes client avatars, a free slot count and day navigation.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react",
+        "date-fns"
+      ],
+      "registryDependencies": [
+        "avatar",
+        "button",
+        "input"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/calendar-application-02/page.tsx",
+          "type": "registry:page",
+          "target": "app/calendar-application-02/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/calendar-application-02/index.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/calendar-application-02/index.tsx"
+        }
+      ]
+    },
+    {
+      "name": "hero-05",
+      "title": "Hero 05 - Santa Sleigh Christmas Hero",
+      "description": "A cinematic Christmas hero with a navbar, a twilight winter scene with aurora and mist, layered realistic snowfall, and Santa's sleigh gliding from the top right into the centre in a sparkle trail, then sending a Merry Christmas greeting out of the sleigh letter by letter in sparkles, built with shadcn components, motion and canvas.",
+      "type": "registry:block",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button",
+        "sheet"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/hero-05/index.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-05/index.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-05/hero.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-05/hero.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-05/team.ts",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-05/team.ts"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-05/navbar.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/hero-05/navbar.tsx"
+        },
+        {
+          "path": "src/assets/logo/logo.tsx",
+          "type": "registry:component",
+          "target": "assets/logo/logo.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/hero-05/page.tsx",
+          "type": "registry:page",
+          "target": "app/hero-05/page.tsx"
+        }
+      ]
+    },
+    {
+      "name": "timeline-01",
+      "title": "Timeline 01 - Animated Milestones",
+      "description": "An alternating milestone timeline with date cards, photos, tags, and a team member highlight. The center line fills on scroll and cards slide in from each side.",
+      "type": "registry:block",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "avatar",
+        "badge"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/blocks/timeline-01/page.tsx",
+          "type": "registry:page",
+          "target": "app/timeline-01/page.tsx"
+        },
+        {
+          "path": "src/components/shadcn-space/blocks/timeline-01/index.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/blocks/timeline-01/index.tsx"
+        }
+      ]
+    },
+    {
       "name": "apple-dock",
       "title": "Default",
       "description": "Apple Dock component",
@@ -12419,6 +12771,932 @@
           "path": "src/components/shadcn-space/animated-beam/animated-beam-04.css",
           "type": "registry:style",
           "target": "components/shadcn-space/animated-beam/animated-beam-04.css"
+        }
+      ]
+    },
+    {
+      "name": "button-36",
+      "title": "Button 36 - Share",
+      "description": "Share button where five channel bubbles fan out on an arc, the picked one hops back home, then the button takes its color and bursts with confetti dots",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-36.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-36.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-37",
+      "title": "Button 37 - Attach Button",
+      "description": "Attach pill that stretches open to reveal Photo, File and Camera, then uploads in place with a sky progress line and counting percent, fills with a rising sky liquid wave and a drawn check, and shrinks back with a count badge",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-37.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-37.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-38",
+      "title": "Button 38 - Reading List Ribbon",
+      "description": "Add to reading list button where an orange ribbon drops from the top edge and hangs over the button with a little swing, the icon flips to a check and the label rolls to saved",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-38.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-38.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-39",
+      "title": "Button 39 - Parachute Download",
+      "description": "Download button where the ring opens into a progress bar and the arrow parachutes down onto it, with cancel and a drawn check on completion",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-39.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-39.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-40",
+      "title": "Button 40 - Pay Button",
+      "description": "Pay button that closes into a Face ID scan while the payment runs, then springs open with a green paid or red declined result",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-40.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-40.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-41",
+      "title": "Button 41 - Add to Cart",
+      "description": "Chunky push-style add to cart button that presses down on click, hops the cart icon, flips to Added and bumps a count badge",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-41.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-41.tsx"
+        }
+      ]
+    },
+    {
+      "name": "rating-04",
+      "title": "Rating 04 - Review Summary",
+      "description": "A review summary card with average score, star breakdown bars, and an inline write-a-review star picker that updates the totals.",
+      "type": "registry:component",
+      "dependencies": [
+        "@base-ui/react",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "card",
+        "progress",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/rating/rating-04.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/rating/rating-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "slider-11",
+      "title": "Slider 11 - Spice Level",
+      "description": "Spice level slider with a heat gradient track, a colored knob that pulses on every step, a level pill with a counting heat number and heat marks under each step",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "card"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/slider/slider-11.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/slider/slider-11.tsx"
+        }
+      ]
+    },
+    {
+      "name": "switch-14",
+      "title": "Switch 14 - Bedside Lamp",
+      "description": "Sleepy bedside lamp switch: pull the cord or flip the switch and the lamp hops up, opens its eyes and glows warm, then slumps back to sleep when turned off",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "switch",
+        "label",
+        "card"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/switch/switch-14.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/switch/switch-14.tsx"
+        }
+      ]
+    },
+    {
+      "name": "autocomplete-07",
+      "title": "Autocomplete 07 - Ghost Completion",
+      "description": "A large search field that shows the rest of the top suggestion as faint ghost text. Press Tab or the right arrow to accept it. Results are ranked by popularity with the matched prefix in bold, and a highlight slides between rows as you move through them.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "input"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/autocomplete/autocomplete-07.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/autocomplete/autocomplete-07.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-42",
+      "title": "Button 42 - Copy Stream",
+      "description": "Copy button that streams the text out word by word along a curve into the button, dims the original text, then flips to a check and brings the words back",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-42.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-42.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button-43",
+      "title": "Button 43 - Hold to Shred",
+      "description": "A file row with a small hold to delete button. While held, the file feeds right to left through a slot and breaks into torn pieces that spin and fly away, then it shows Deleted and the file reassembles. Letting go early pulls it back.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/button/button-43.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/button/button-43.tsx"
+        }
+      ]
+    },
+    {
+      "name": "card-21",
+      "title": "Card 21 - Folded Brochure",
+      "description": "A paper brochure folded to its cover; hovering unfolds it in 3D leaf by leaf, and the cursor works the fold, so moving down opens it and moving back up closes it",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "card"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/card/card-21.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/card/card-21.tsx"
+        }
+      ]
+    },
+    {
+      "name": "card-22",
+      "title": "Card 22 - Photo Printer",
+      "description": "Printer card that slides a photo out of its slot and develops it from a hazy black and white print to full colour, then ejects it when you print the next one",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "card"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/card/card-22.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/card/card-22.tsx"
+        }
+      ]
+    },
+    {
+      "name": "carousel-05",
+      "title": "Carousel 05 - Pinned Photos",
+      "description": "A stack of captioned photo prints pinned to a wall. Next pulls the top pin and slides that card off to the left, revealing the card behind it, which is already in place. Previous brings the last card back in from the left. Drag the top card with the cursor or a finger to change it, or use the arrow buttons, counter and keyboard. No background.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/carousel/carousel-05.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/carousel/carousel-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checkbox-13",
+      "title": "Checkbox 13 - Role Permissions Matrix",
+      "description": "Permission table where each tick updates the row access level, with an animated success screen after saving that lists what changed and offers undo.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "checkbox",
+        "button",
+        "table",
+        "badge",
+        "spinner"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/checkbox/checkbox-13.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/checkbox/checkbox-13.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checkbox-14",
+      "title": "Checkbox 14 - Cinema Seat Picker",
+      "description": "Seat map built from checkboxes with booked seats, a four seat limit, a live total, and an animated ticket after booking.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "checkbox",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/checkbox/checkbox-14.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/checkbox/checkbox-14.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checkbox-15",
+      "title": "Checkbox 15 - Export Builder",
+      "description": "Column picker with a live animated table preview and CSV export of only the ticked columns.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "checkbox",
+        "button",
+        "card",
+        "table"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/checkbox/checkbox-15.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/checkbox/checkbox-15.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-picker-07",
+      "title": "Date Picker 07 - Schedule Post",
+      "description": "Write a post, pick a date and time to publish it, and see an animated preview of when it will go out.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "date-fns",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "card",
+        "input",
+        "popover",
+        "textarea"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/date-picker/date-picker-07.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/date-picker/date-picker-07.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-picker-08",
+      "title": "Date Picker 08 - Meeting Agenda",
+      "description": "Calendar with dots on days that have meetings. Click a day to see its agenda and add a meeting with a time.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "date-fns",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "card",
+        "input-group"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/date-picker/date-picker-08.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/date-picker/date-picker-08.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-picker-09",
+      "title": "Date Picker 09 - Repeat Schedule",
+      "description": "Set a start date and a daily, weekly or monthly repeat, with a live list of the next dates.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "date-fns",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "card",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/date-picker/date-picker-09.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/date-picker/date-picker-09.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-upload-02",
+      "title": "File Upload 02 - Progress List",
+      "description": "Dropzone with a file list showing per file progress bars, upload status, and remove buttons",
+      "type": "registry:component",
+      "dependencies": [
+        "react-dropzone",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "progress"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/file-upload/file-upload-02.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/file-upload/file-upload-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-upload-03",
+      "title": "File Upload 03 - Image Gallery",
+      "description": "Image gallery uploader with a thumbnail grid, cover badge, hover remove buttons, and an add photo tile",
+      "type": "registry:component",
+      "dependencies": [
+        "react-dropzone",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "badge"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/file-upload/file-upload-03.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/file-upload/file-upload-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-upload-04",
+      "title": "File Upload 04 - Avatar",
+      "description": "Avatar uploader with a camera overlay, drag and drop onto the avatar, and upload and remove actions",
+      "type": "registry:component",
+      "dependencies": [
+        "react-dropzone",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "avatar",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/file-upload/file-upload-04.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/file-upload/file-upload-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-upload-05",
+      "title": "File Upload 05 - Compact Input",
+      "description": "Compact file input row with a browse button, drag and drop support, and a selected file chip",
+      "type": "registry:component",
+      "dependencies": [
+        "react-dropzone",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/file-upload/file-upload-05.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/file-upload/file-upload-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-upload-06",
+      "title": "File Upload 06 - Cover Image",
+      "description": "Wide cover image uploader with hover change and remove actions and a dashed empty state",
+      "type": "registry:component",
+      "dependencies": [
+        "react-dropzone",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/file-upload/file-upload-06.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/file-upload/file-upload-06.tsx"
+        }
+      ]
+    },
+    {
+      "name": "file-upload-07",
+      "title": "File Upload 07 - With Validation",
+      "description": "Dropzone that validates file type and size, highlights rejected drags, and lists accepted files and errors",
+      "type": "registry:component",
+      "dependencies": [
+        "react-dropzone",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/file-upload/file-upload-07.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/file-upload/file-upload-07.tsx"
+        }
+      ]
+    },
+    {
+      "name": "item-03",
+      "title": "Item 03 - Ticket Tear",
+      "description": "Ticket rows with a perforated stub you pull off: the stub peels from the top, a jagged torn edge appears on both pieces, and past the halfway point it tears away and a Redeemed stamp lands",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "item",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/item/item-03.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/item/item-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "item-04",
+      "title": "Item 04 - Magnetic Reorder",
+      "description": "Drag to reorder list where the held row leans with your speed, the other rows step back, and the rank numbers roll like an odometer, with Alt and arrow keys as the keyboard route",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "item"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/item/item-04.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/item/item-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "item-05",
+      "title": "Item 05 - Liquid Meter",
+      "description": "Metric rows filled with a liquid whose edge sloshes when the value changes or the pointer moves across the row, with a counting percent and stepper buttons",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "item",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/item/item-05.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/item/item-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "item-06",
+      "title": "Item 06 - Press to Stamp",
+      "description": "Approval rows where you press and hold a stamp: a ring fills while ink bleeds across the row, then a distressed Approved stamp lands with a thud and can be undone",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "item",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/item/item-06.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/item/item-06.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spinning-text-03",
+      "title": "Spinning Text 03 - Text Globe",
+      "description": "Bands of text wrapped around a 3D globe, each turning at its own pace. Drag to spin it with inertia, hover to slow it down. Depth, perspective and a tilt make flat text read as a sphere.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/spinning-text/spinning-text-03.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/spinning-text/spinning-text-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spinning-text-04",
+      "title": "Spinning Text 04 - Text Vortex",
+      "description": "One continuous line of text that winds into a spiral, shrinking toward the centre as it turns. The spiral keeps turning at a steady pace. Drag it to spin it with inertia, and it keeps turning in the direction you dragged.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/spinning-text/spinning-text-04.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/spinning-text/spinning-text-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spinning-text-05",
+      "title": "Spinning Text 05 - Rolling Word Wheel",
+      "description": "Words set around a vertical 3D drum that keeps rolling upward. The front word is sharp while the others curve away and fade at the top and bottom. Hovering a word rolls it to the centre, stops the wheel and lifts it, and the mouse wheel turns the drum by hand. Reduced motion keeps the wheel still.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/spinning-text/spinning-text-05.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/spinning-text/spinning-text-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "spinning-text-06",
+      "title": "Spinning Text 06 - Swipe Smear Word",
+      "description": "A heavy word that swipes away by tearing into thin strips that smear sideways, flatten and vanish, while the next word stretches in from the left. The top strips travel furthest. Reduced motion swaps the words without the smear.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/spinning-text/spinning-text-06.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/spinning-text/spinning-text-06.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tabs-16",
+      "title": "Tabs 16 - Arc Ring",
+      "description": "Bottom tab bar with a ring of light that stretches between tabs, changes color per tab, can be dragged along the bar and reveals a big headline letter by letter.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "tabs"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tabs/tabs-16.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tabs/tabs-16.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tabs-17",
+      "title": "Tabs 17 - Magnetic Spotlight",
+      "description": "Hovering a tab shows a coloured pill, and the selected pill slides to the tab you pick. Clicking sends a ring rippling from the click point and the content opens as a circle from the same spot.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "tabs"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tabs/tabs-17.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tabs/tabs-17.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tabs-18",
+      "title": "Tabs 18 - Floating Bubble",
+      "description": "Tab bar where a colored bubble floats above the active tab, stretches as it travels, lands with a pulse and glows under the bar. Each tab shows its own image.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "tabs"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tabs/tabs-18.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tabs/tabs-18.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tabs-19",
+      "title": "Tabs 19 - Icon Pill",
+      "description": "Icon only pill tab bar where a raised pill slides to the active tab. Each tab swaps in its own image card with a caption that rises in.",
+      "type": "registry:component",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "tabs"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tabs/tabs-19.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tabs/tabs-19.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree-view-01",
+      "title": "Tree View 01 - Site Map Tree",
+      "description": "A top down site map tree with animated rounded connectors, a lit path through sections and items, and the install command for the chosen item.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tree-view/tree-view-01.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tree-view/tree-view-01.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree-view-02",
+      "title": "Tree View 02 - Task Hierarchy Tree",
+      "description": "A nested task tree with branch connectors, animated progress bars, parent and child checkboxes and assignee avatars.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "avatar",
+        "button",
+        "checkbox",
+        "collapsible",
+        "progress"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tree-view/tree-view-02.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tree-view/tree-view-02.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree-view-03",
+      "title": "Tree View 03 - Workflow Tree",
+      "description": "A connected workflow tree with a conditional branch, a run button and live status indicators on each node.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "spinner"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tree-view/tree-view-03.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tree-view/tree-view-03.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree-view-04",
+      "title": "Tree View 04 - Organization Tree",
+      "description": "An organization tree with employee profile cards, avatars, expandable teams and the reporting line of the chosen person.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "avatar",
+        "badge",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tree-view/tree-view-04.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tree-view/tree-view-04.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree-view-05",
+      "title": "Tree View 05 - Mind Map Tree",
+      "description": "A colorful mind map with curved branches and ideas that expand from each topic.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "badge",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tree-view/tree-view-05.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tree-view/tree-view-05.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tree-view-06",
+      "title": "Tree View 06 - File Explorer Tree",
+      "description": "A file explorer tree with search, indent guides, file type icons, change badges, a gliding selection and full arrow key navigation.",
+      "type": "registry:component",
+      "dependencies": [
+        "lucide-react",
+        "motion"
+      ],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "input-group"
+      ],
+      "files": [
+        {
+          "path": "src/components/shadcn-space/tree-view/tree-view-06.tsx",
+          "type": "registry:component",
+          "target": "components/shadcn-space/tree-view/tree-view-06.tsx"
         }
       ]
     }

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "file-upload-05",
+  "title": "File Upload 05 - Compact Input",
+  "description": "Compact file input row with a browse button, drag and drop support, and a selected file chip",
+  "dependencies": [
+    "react-dropzone",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/file-upload/file-upload-05.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { useDropzone } from \"react-dropzone\";\r\nimport { FileText, Paperclip, X } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst formatSize = (bytes: number) =>\r\n  bytes < 1024 * 1024\r\n    ? `${Math.max(1, Math.round(bytes / 1024))} KB`\r\n    : `${(bytes / 1024 / 1024).toFixed(1)} MB`;\r\n\r\nexport default function FileUploadCompactInput() {\r\n  const [file, setFile] = useState<File | null>(null);\r\n\r\n  const { getRootProps, getInputProps, isDragActive, open } = useDropzone({\r\n    multiple: false,\r\n    noClick: true,\r\n    noKeyboard: true,\r\n    onDrop: (files) => setFile(files[0] ?? null),\r\n  });\r\n\r\n  return (\r\n    <div className=\"w-full max-w-md space-y-2\">\r\n      <label className=\"text-sm font-medium\">Resume</label>\r\n      <div\r\n        {...getRootProps()}\r\n        className={cn(\r\n          \"flex items-center gap-3 rounded-lg border bg-background p-2 pl-3 transition-colors\",\r\n          isDragActive && \"border-primary bg-primary/5 ring-3 ring-primary/20\",\r\n        )}\r\n      >\r\n        <input {...getInputProps()} />\r\n        {file ? (\r\n          <>\r\n            <FileText className=\"size-4 shrink-0 text-primary\" />\r\n            <div className=\"min-w-0 flex-1\">\r\n              <p className=\"truncate text-sm font-medium\">{file.name}</p>\r\n              <p className=\"text-xs text-muted-foreground\">{formatSize(file.size)}</p>\r\n            </div>\r\n            <Button\r\n              size=\"icon\"\r\n              variant=\"ghost\"\r\n              aria-label=\"Remove file\"\r\n              className=\"size-8 shrink-0 cursor-pointer\"\r\n              onClick={() => setFile(null)}\r\n            >\r\n              <X className=\"size-4\" />\r\n            </Button>\r\n          </>\r\n        ) : (\r\n          <>\r\n            <Paperclip className=\"size-4 shrink-0 text-muted-foreground\" />\r\n            <p className=\"min-w-0 flex-1 truncate text-sm text-muted-foreground\">\r\n              {isDragActive ? \"Drop your file here\" : \"No file selected\"}\r\n            </p>\r\n            <Button size=\"sm\" variant=\"outline\" className=\"shrink-0 cursor-pointer\" onClick={open}>\r\n              Browse\r\n            </Button>\r\n          </>\r\n        )}\r\n      </div>\r\n      <p className=\"text-xs text-muted-foreground\">PDF or DOC up to 10 MB. You can also drag a file in.</p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/file-upload/file-upload-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

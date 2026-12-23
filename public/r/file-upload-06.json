@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "file-upload-06",
+  "title": "File Upload 06 - Cover Image",
+  "description": "Wide cover image uploader with hover change and remove actions and a dashed empty state",
+  "dependencies": [
+    "react-dropzone",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/file-upload/file-upload-06.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { useDropzone } from \"react-dropzone\";\r\nimport { Image as ImageIcon, Pencil, Trash2 } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst DEFAULT_COVER =\r\n  \"https://images.shadcnspace.com/assets/gallery/destinations-2.webp\";\r\n\r\nexport default function FileUploadCoverImage() {\r\n  const [cover, setCover] = useState<string | null>(DEFAULT_COVER);\r\n\r\n  const replace = (next: string | null) => {\r\n    setCover((prev) => {\r\n      if (prev?.startsWith(\"blob:\")) URL.revokeObjectURL(prev);\r\n      return next;\r\n    });\r\n  };\r\n\r\n  const { getRootProps, getInputProps, isDragActive, open } = useDropzone({\r\n    accept: { \"image/*\": [] },\r\n    multiple: false,\r\n    noClick: true,\r\n    noKeyboard: true,\r\n    onDrop: (files) => {\r\n      if (files[0]) replace(URL.createObjectURL(files[0]));\r\n    },\r\n  });\r\n\r\n  return (\r\n    <div className=\"w-full max-w-xl space-y-2\">\r\n      <div className=\"flex items-center justify-between\">\r\n        <h3 className=\"text-sm font-semibold\">Cover image</h3>\r\n        <span className=\"text-xs text-muted-foreground\">1600 × 600 recommended</span>\r\n      </div>\r\n\r\n      <div\r\n        {...getRootProps()}\r\n        className={cn(\r\n          \"group relative aspect-8/3 w-full overflow-hidden rounded-xl border transition-colors\",\r\n          !cover && \"border-dashed bg-muted/30\",\r\n          isDragActive && \"border-primary ring-3 ring-primary/20\",\r\n        )}\r\n      >\r\n        <input {...getInputProps()} />\r\n        {cover ? (\r\n          <>\r\n            {/* eslint-disable-next-line @next/next/no-img-element */}\r\n            <img src={cover} alt=\"Cover\" className=\"size-full object-cover\" />\r\n            <div\r\n              className={cn(\r\n                \"absolute inset-0 flex items-center justify-center gap-2 bg-black/50 transition-opacity\",\r\n                isDragActive ? \"opacity-100\" : \"opacity-0 group-hover:opacity-100 focus-within:opacity-100\",\r\n              )}\r\n            >\r\n              {isDragActive ? (\r\n                <span className=\"text-sm font-medium text-white\">Drop to replace</span>\r\n              ) : (\r\n                <>\r\n                  <Button size=\"sm\" variant=\"secondary\" className=\"cursor-pointer\" onClick={open}>\r\n                    <Pencil /> Change\r\n                  </Button>\r\n                  <Button size=\"sm\" variant=\"secondary\" className=\"cursor-pointer\" onClick={() => replace(null)}>\r\n                    <Trash2 /> Remove\r\n                  </Button>\r\n                </>\r\n              )}\r\n            </div>\r\n          </>\r\n        ) : (\r\n          <button\r\n            type=\"button\"\r\n            onClick={open}\r\n            className=\"flex size-full cursor-pointer flex-col items-center justify-center gap-2 text-muted-foreground transition-colors hover:text-primary\"\r\n          >\r\n            <ImageIcon className=\"size-7\" />\r\n            <span className=\"text-sm font-medium\">\r\n              {isDragActive ? \"Drop your image here\" : \"Click or drag an image to add a cover\"}\r\n            </span>\r\n            <span className=\"text-xs\">PNG, JPG or WebP up to 5 MB</span>\r\n          </button>\r\n        )}\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/file-upload/file-upload-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

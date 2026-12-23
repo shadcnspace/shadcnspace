@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 interface ComponentCardProps {
   title: string;
   href: string;
-  image: string;
+  image?: string;
   count?: number;
   newCount?: number;
 }
@@ -20,15 +20,17 @@ export default function ComponentCard({
 }: ComponentCardProps) {
   return (
     <div className="rounded-lg group bg-card hover:shadow-sm overflow-hidden flex flex-col">
-      <Link href={href} className="bg-muted overflow-hidden">
-        <Image
-          src={image}
-          alt={title}
-          width={484}
-          height={290}
-          className="group-hover:scale-105 duration-200 transition-all"
-        />
-      </Link>
+      {image && (
+        <Link href={href} className="bg-muted overflow-hidden">
+          <Image
+            src={image}
+            alt={title}
+            width={484}
+            height={290}
+            className="group-hover:scale-105 duration-200 transition-all"
+          />
+        </Link>
+      )}
       <div className="flex flex-col justify-between items-start w-full flex-1">
         <div className="py-5 px-6 w-full">
           <div className="flex items-center justify-between">
