@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "scroll-area-05",
+  "title": "Scroll Area 05 - Horizontal Filter Chips",
+  "description": "A horizontally scrolling row of filter chips that filters the list below it.",
+  "dependencies": [],
+  "registryDependencies": [
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/scroll-area/scroll-area-05.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { ScrollArea, ScrollBar } from \"@/components/ui/scroll-area\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst categories = [\r\n  \"All\",\r\n  \"Design\",\r\n  \"Engineering\",\r\n  \"Product\",\r\n  \"Marketing\",\r\n  \"Sales\",\r\n  \"Support\",\r\n  \"Finance\",\r\n  \"Operations\",\r\n  \"People\",\r\n  \"Legal\",\r\n  \"Data\",\r\n];\r\n\r\nconst posts = [\r\n  { title: \"How we ship design reviews in a day\", tag: \"Design\" },\r\n  { title: \"Moving our API to edge functions\", tag: \"Engineering\" },\r\n  { title: \"Writing a launch plan that people read\", tag: \"Marketing\" },\r\n  { title: \"Pricing pages that answer the real question\", tag: \"Product\" },\r\n  { title: \"Support macros without the robot voice\", tag: \"Support\" },\r\n  { title: \"Monthly close in three days\", tag: \"Finance\" },\r\n];\r\n\r\nexport default function ScrollArea05() {\r\n  const [active, setActive] = useState(\"All\");\r\n  const visible = active === \"All\" ? posts : posts.filter((post) => post.tag === active);\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-md flex-col gap-4\">\r\n      <ScrollArea className=\"w-full whitespace-nowrap\">\r\n        <div role=\"group\" aria-label=\"Filter by team\" className=\"flex gap-2 pb-3\">\r\n          {categories.map((category) => (\r\n            <button\r\n              key={category}\r\n              type=\"button\"\r\n              aria-pressed={active === category}\r\n              onClick={() => setActive(category)}\r\n              className={cn(\r\n                \"border-border text-muted-foreground hover:text-foreground h-8 shrink-0 cursor-pointer rounded-full border px-3.5 text-sm transition-colors\",\r\n                \"aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background\",\r\n              )}\r\n            >\r\n              {category}\r\n            </button>\r\n          ))}\r\n        </div>\r\n        <ScrollBar orientation=\"horizontal\" />\r\n      </ScrollArea>\r\n\r\n      <ul className=\"bg-background divide-y divide-border rounded-xl border border-border\">\r\n        {visible.length > 0 ? (\r\n          visible.map((post) => (\r\n            <li key={post.title} className=\"flex items-center justify-between gap-3 px-4 py-3\">\r\n              <span className=\"text-foreground text-sm\">{post.title}</span>\r\n              <span className=\"text-muted-foreground shrink-0 text-xs\">{post.tag}</span>\r\n            </li>\r\n          ))\r\n        ) : (\r\n          <li className=\"text-muted-foreground px-4 py-6 text-center text-sm\">\r\n            No posts in {active} yet.\r\n          </li>\r\n        )}\r\n      </ul>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/scroll-area/scroll-area-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

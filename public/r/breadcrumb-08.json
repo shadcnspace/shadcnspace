@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "breadcrumb-08",
+  "title": "Breadcrumb 08 - File Path with Copy",
+  "description": "A monospace file path breadcrumb with folder and file icons and a copy path button.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "breadcrumb",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/breadcrumb/breadcrumb-08.tsx",
+      "content": "\"use client\";\r\n\r\nimport { Fragment, useEffect, useState } from \"react\";\r\nimport { CheckIcon, CopyIcon, FileCodeIcon, FolderIcon } from \"lucide-react\";\r\nimport {\r\n  Breadcrumb,\r\n  BreadcrumbItem,\r\n  BreadcrumbLink,\r\n  BreadcrumbList,\r\n  BreadcrumbPage,\r\n  BreadcrumbSeparator,\r\n} from \"@/components/ui/breadcrumb\";\r\nimport { Button } from \"@/components/ui/button\";\r\n\r\nconst segments = [\"src\", \"components\", \"ui\", \"button.tsx\"];\r\n\r\nexport default function Breadcrumb08() {\r\n  const [copied, setCopied] = useState(false);\r\n\r\n  useEffect(() => {\r\n    if (!copied) return;\r\n    const timer = setTimeout(() => setCopied(false), 1500);\r\n    return () => clearTimeout(timer);\r\n  }, [copied]);\r\n\r\n  const copy = async () => {\r\n    try {\r\n      await navigator.clipboard.writeText(segments.join(\"/\"));\r\n      setCopied(true);\r\n    } catch {\r\n      setCopied(false);\r\n    }\r\n  };\r\n\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-lg items-center justify-between gap-3 rounded-lg border border-border py-1.5 pr-1.5 pl-3\">\r\n      <Breadcrumb className=\"min-w-0\">\r\n        <BreadcrumbList className=\"flex-nowrap gap-1 font-mono text-xs sm:gap-1\">\r\n          {segments.map((segment, index) => {\r\n            const isLast = index === segments.length - 1;\r\n            return (\r\n              <Fragment key={segment}>\r\n                <BreadcrumbItem>\r\n                  {isLast ? (\r\n                    <BreadcrumbPage className=\"flex items-center gap-1.5 truncate\">\r\n                      <FileCodeIcon className=\"size-3.5 text-blue-500\" />\r\n                      {segment}\r\n                    </BreadcrumbPage>\r\n                  ) : (\r\n                    <BreadcrumbLink\r\n                      href=\"#\"\r\n                      className=\"flex items-center gap-1.5 underline-offset-4 hover:underline\"\r\n                    >\r\n                      <FolderIcon className=\"size-3.5 text-amber-300\" />\r\n                      {segment}\r\n                    </BreadcrumbLink>\r\n                  )}\r\n                </BreadcrumbItem>\r\n                {!isLast && (\r\n                  <BreadcrumbSeparator className=\"text-muted-foreground/50\">\r\n                    <span>/</span>\r\n                  </BreadcrumbSeparator>\r\n                )}\r\n              </Fragment>\r\n            );\r\n          })}\r\n        </BreadcrumbList>\r\n      </Breadcrumb>\r\n      <Button\r\n        variant=\"ghost\"\r\n        size=\"icon-sm\"\r\n        onClick={copy}\r\n        aria-label={copied ? \"Path copied\" : \"Copy path\"}\r\n        className=\"text-muted-foreground shrink-0 cursor-pointer\"\r\n      >\r\n        {copied ? <CheckIcon className=\"text-teal-400\" /> : <CopyIcon />}\r\n      </Button>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/breadcrumb/breadcrumb-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

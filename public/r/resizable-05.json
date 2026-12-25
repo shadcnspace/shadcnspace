@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "resizable-05",
+  "title": "Resizable 05 - Collapsible Sidebar",
+  "description": "A resizable layout whose sidebar collapses to icons by dragging or with a toggle button.",
+  "dependencies": [
+    "lucide-react",
+    "react-resizable-panels"
+  ],
+  "registryDependencies": [
+    "button",
+    "resizable"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/resizable/resizable-05.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { usePanelRef } from \"react-resizable-panels\";\r\nimport {\r\n  FolderIcon,\r\n  HomeIcon,\r\n  InboxIcon,\r\n  PanelLeftCloseIcon,\r\n  PanelLeftOpenIcon,\r\n  SettingsIcon,\r\n} from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport {\r\n  ResizableHandle,\r\n  ResizablePanel,\r\n  ResizablePanelGroup,\r\n} from \"@/components/ui/resizable\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst nav = [\r\n  { label: \"Home\", icon: HomeIcon },\r\n  { label: \"Inbox\", icon: InboxIcon },\r\n  { label: \"Projects\", icon: FolderIcon },\r\n  { label: \"Settings\", icon: SettingsIcon },\r\n];\r\n\r\nexport default function Resizable05() {\r\n  const sidebarRef = usePanelRef();\r\n  const [collapsed, setCollapsed] = useState(false);\r\n  const [active, setActive] = useState(\"Inbox\");\r\n\r\n  const toggle = () => {\r\n    const panel = sidebarRef.current;\r\n    if (!panel) return;\r\n    if (panel.isCollapsed()) panel.expand();\r\n    else panel.collapse();\r\n  };\r\n\r\n  return (\r\n    <ResizablePanelGroup\r\n      orientation=\"horizontal\"\r\n      className=\"bg-background min-h-72 w-full max-w-xl rounded-xl border border-border\"\r\n    >\r\n      <ResizablePanel\r\n        panelRef={sidebarRef}\r\n        defaultSize=\"32%\"\r\n        minSize=\"22%\"\r\n        maxSize=\"45%\"\r\n        collapsible\r\n        collapsedSize=\"56px\"\r\n        onResize={(size) => setCollapsed(size.inPixels < 100)}\r\n      >\r\n        <nav aria-label=\"Workspace\" className=\"flex h-full flex-col gap-1 p-2\">\r\n          {nav.map((item) => (\r\n            <button\r\n              key={item.label}\r\n              type=\"button\"\r\n              onClick={() => setActive(item.label)}\r\n              aria-current={active === item.label ? \"page\" : undefined}\r\n              aria-label={collapsed ? item.label : undefined}\r\n              className={cn(\r\n                \"text-muted-foreground hover:bg-muted hover:text-foreground flex h-9 cursor-pointer items-center gap-2.5 rounded-md px-2.5 text-sm transition-colors\",\r\n                active === item.label && \"bg-muted text-foreground\",\r\n                collapsed && \"justify-center px-0\",\r\n              )}\r\n            >\r\n              <item.icon className=\"size-4 shrink-0\" />\r\n              {!collapsed && <span className=\"truncate\">{item.label}</span>}\r\n            </button>\r\n          ))}\r\n        </nav>\r\n      </ResizablePanel>\r\n      <ResizableHandle withHandle />\r\n      <ResizablePanel defaultSize=\"68%\">\r\n        <div className=\"flex h-full flex-col\">\r\n          <div className=\"flex items-center gap-2 border-b border-border p-2\">\r\n            <Button\r\n              variant=\"ghost\"\r\n              size=\"icon-sm\"\r\n              onClick={toggle}\r\n              aria-label={collapsed ? \"Expand sidebar\" : \"Collapse sidebar\"}\r\n              className=\"text-muted-foreground cursor-pointer\"\r\n            >\r\n              {collapsed ? <PanelLeftOpenIcon /> : <PanelLeftCloseIcon />}\r\n            </Button>\r\n            <span className=\"text-foreground text-sm font-medium\">{active}</span>\r\n          </div>\r\n          <div className=\"text-muted-foreground flex flex-1 items-center justify-center p-6 text-sm\">\r\n            Drag the handle or use the button to collapse the sidebar.\r\n          </div>\r\n        </div>\r\n      </ResizablePanel>\r\n    </ResizablePanelGroup>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/resizable/resizable-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

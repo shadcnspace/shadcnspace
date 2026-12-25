@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-14",
+  "title": "Badge 14 - Live Status Dots",
+  "description": "Status badges with pulsing dots for live and deploying states, shown in a deployments list.",
+  "dependencies": [],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-14.tsx",
+      "content": "import { Badge } from \"@/components/ui/badge\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst statuses = [\r\n  { label: \"Live\", dot: \"bg-teal-400\", text: \"text-teal-400\", pulse: true },\r\n  { label: \"Deploying\", dot: \"bg-amber-300\", text: \"text-amber-300\", pulse: true },\r\n  { label: \"Queued\", dot: \"bg-sky-400\", text: \"text-sky-400\", pulse: false },\r\n  { label: \"Failed\", dot: \"bg-orange-400\", text: \"text-orange-400\", pulse: false },\r\n  { label: \"Paused\", dot: \"bg-muted-foreground\", text: \"text-muted-foreground\", pulse: false },\r\n];\r\n\r\nconst deployments = [\r\n  { name: \"marketing-site\", branch: \"main\", status: 0, time: \"2m ago\" },\r\n  { name: \"dashboard\", branch: \"feat/billing\", status: 1, time: \"now\" },\r\n  { name: \"mobile-api\", branch: \"main\", status: 2, time: \"5m ago\" },\r\n  { name: \"docs\", branch: \"fix/search\", status: 3, time: \"12m ago\" },\r\n];\r\n\r\nfunction StatusBadge({ index }: { index: number }) {\r\n  const status = statuses[index];\r\n  return (\r\n    <Badge variant=\"outline\" className=\"h-6 gap-1.5 rounded-full px-2.5 font-medium\">\r\n      <span className=\"relative flex size-2\">\r\n        {status.pulse && (\r\n          <span\r\n            className={cn(\r\n              \"absolute inline-flex size-full animate-ping rounded-full opacity-60 motion-reduce:hidden\",\r\n              status.dot,\r\n            )}\r\n          />\r\n        )}\r\n        <span className={cn(\"relative inline-flex size-2 rounded-full\", status.dot)} />\r\n      </span>\r\n      <span className={status.text}>{status.label}</span>\r\n    </Badge>\r\n  );\r\n}\r\n\r\nexport default function Badge14() {\r\n  return (\r\n    <div className=\"flex w-full max-w-lg flex-col gap-6\">\r\n      <div className=\"flex flex-wrap gap-2\">\r\n        {statuses.map((status, index) => (\r\n          <StatusBadge key={status.label} index={index} />\r\n        ))}\r\n      </div>\r\n\r\n      <ul className=\"bg-background divide-y divide-border rounded-xl border border-border\">\r\n        {deployments.map((item) => (\r\n          <li key={item.name} className=\"flex items-center justify-between gap-3 px-4 py-3\">\r\n            <div className=\"flex min-w-0 flex-col\">\r\n              <span className=\"text-foreground truncate text-sm font-medium\">{item.name}</span>\r\n              <span className=\"text-muted-foreground truncate font-mono text-xs\">{item.branch}</span>\r\n            </div>\r\n            <div className=\"flex items-center gap-3\">\r\n              <span className=\"text-muted-foreground hidden text-xs sm:inline\">{item.time}</span>\r\n              <StatusBadge index={item.status} />\r\n            </div>\r\n          </li>\r\n        ))}\r\n      </ul>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-14.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "separator-12",
+  "title": "Separator 12 - Chat Day Dividers",
+  "description": "A message feed with day separators and a highlighted new messages divider.",
+  "dependencies": [],
+  "registryDependencies": [
+    "avatar",
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/separator/separator-12.tsx",
+      "content": "import { Fragment } from \"react\";\r\nimport { Avatar, AvatarFallback } from \"@/components/ui/avatar\";\r\nimport { Separator } from \"@/components/ui/separator\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst feed = [\r\n  { day: \"Yesterday\", author: \"Maya\", initials: \"MC\", tint: \"bg-orange-400/15 text-orange-400\", text: \"Pushed the new onboarding screens for review.\", time: \"4:12 PM\" },\r\n  { day: \"Yesterday\", author: \"Liam\", initials: \"LP\", tint: \"bg-blue-500/15 text-blue-500\", text: \"Looks great. Left two comments on the empty state.\", time: \"5:40 PM\" },\r\n  { day: \"Today\", author: \"Sofia\", initials: \"SR\", tint: \"bg-teal-400/15 text-teal-400\", text: \"API for invites is live on staging.\", time: \"9:05 AM\", unread: true },\r\n  { day: \"Today\", author: \"Maya\", initials: \"MC\", tint: \"bg-orange-400/15 text-orange-400\", text: \"Testing it now, thanks!\", time: \"9:18 AM\" },\r\n];\r\n\r\nfunction DaySeparator({ label, accent = false }: { label: string; accent?: boolean }) {\r\n  return (\r\n    <div className=\"flex items-center gap-3 py-1\" role=\"separator\" aria-label={label}>\r\n      <Separator className={cn(\"flex-1\", accent && \"bg-blue-500\")} />\r\n      <span\r\n        className={cn(\r\n          \"rounded-full border px-2.5 py-0.5 text-xs font-medium\",\r\n          accent ? \"border-blue-500 text-blue-500\" : \"border-border text-muted-foreground\",\r\n        )}\r\n      >\r\n        {label}\r\n      </span>\r\n      <Separator className={cn(\"flex-1\", accent && \"bg-blue-500\")} />\r\n    </div>\r\n  );\r\n}\r\n\r\nexport default function Separator12() {\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-md flex-col gap-3 rounded-xl border border-border p-4\">\r\n      {feed.map((message, index) => {\r\n        const showDay = index === 0 || feed[index - 1].day !== message.day;\r\n        return (\r\n          <Fragment key={message.time}>\r\n            {showDay && <DaySeparator label={message.day} />}\r\n            {message.unread && <DaySeparator label=\"New messages\" accent />}\r\n            <div className=\"flex items-start gap-3\">\r\n              <Avatar className=\"size-8\">\r\n                <AvatarFallback className={cn(\"text-xs font-medium\", message.tint)}>\r\n                  {message.initials}\r\n                </AvatarFallback>\r\n              </Avatar>\r\n              <div className=\"flex flex-col gap-0.5\">\r\n                <div className=\"flex items-baseline gap-2\">\r\n                  <span className=\"text-foreground text-sm font-medium\">{message.author}</span>\r\n                  <span className=\"text-muted-foreground text-xs\">{message.time}</span>\r\n                </div>\r\n                <p className=\"text-foreground/90 text-sm\">{message.text}</p>\r\n              </div>\r\n            </div>\r\n          </Fragment>\r\n        );\r\n      })}\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/separator/separator-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

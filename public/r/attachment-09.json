@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-09",
+  "title": "Attachment 09 - With Trigger",
+  "description": "File attachment whose whole surface opens a preview dialog via AttachmentTrigger, with a remove action that stays independently clickable above it",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment",
+    "dialog"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-09.tsx",
+      "content": "import { Presentation, X } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n  AttachmentTrigger,\r\n} from \"@/components/ui/attachment\";\r\nimport {\r\n  Dialog,\r\n  DialogContent,\r\n  DialogDescription,\r\n  DialogHeader,\r\n  DialogTitle,\r\n  DialogTrigger,\r\n} from \"@/components/ui/dialog\";\r\n\r\nconst FILE_NAME = \"presentation-deck.pdf\";\r\n\r\nconst AttachmentWithTrigger = () => {\r\n  return (\r\n    <Attachment className=\"w-full max-w-xs\">\r\n      <AttachmentMedia className=\"bg-blue-500/15 text-blue-500\">\r\n        <Presentation />\r\n      </AttachmentMedia>\r\n      <AttachmentContent>\r\n        <AttachmentTitle>{FILE_NAME}</AttachmentTitle>\r\n        <AttachmentDescription>Click to preview, 3.1 MB</AttachmentDescription>\r\n      </AttachmentContent>\r\n      <AttachmentActions>\r\n        <AttachmentAction\r\n          aria-label={`Remove ${FILE_NAME}`}\r\n          className=\"cursor-pointer\"\r\n        >\r\n          <X />\r\n        </AttachmentAction>\r\n      </AttachmentActions>\r\n\r\n      <Dialog>\r\n        <DialogTrigger\r\n          render={\r\n            <AttachmentTrigger\r\n              aria-label={`Preview ${FILE_NAME}`}\r\n              className=\"cursor-pointer\"\r\n            />\r\n          }\r\n        />\r\n        <DialogContent className=\"**:data-[slot=dialog-close]:cursor-pointer\">\r\n          <DialogHeader>\r\n            <DialogTitle>{FILE_NAME}</DialogTitle>\r\n            <DialogDescription>PDF, 3.1 MB</DialogDescription>\r\n          </DialogHeader>\r\n          <div className=\"bg-muted dark:bg-muted/40 flex items-center justify-center rounded-lg p-10\">\r\n            <Presentation className=\"text-blue-500 size-12\" />\r\n          </div>\r\n        </DialogContent>\r\n      </Dialog>\r\n    </Attachment>\r\n  );\r\n};\r\n\r\nexport default AttachmentWithTrigger;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

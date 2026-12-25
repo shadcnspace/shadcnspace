@@ -20,6 +20,11 @@ import {
   Workflow,
   Clock,
   FolderTree,
+  Sparkles,
+  Paperclip,
+  MessageCircle,
+  Palette,
+  Smile,
 } from "lucide-react";
 import React from "react";
 
@@ -926,6 +931,81 @@ export const componentsMap: ComponentsMap = {
     isNew: true,
     component: React.lazy(
       () => import("@/app/(site)/docs/component-info/tree-view"),
+    ),
+  },
+  animation: {
+    title: "Animation",
+    headingTitle: "Shadcn Animation",
+    url: "/components/animation",
+    icon: Sparkles,
+    blockName: "animation",
+    columns: 1,
+    description:
+      "Discover interactive animation components built with React, Motion, and Tailwind CSS. Physics-inspired effects like draggable page curls that respond to mouse and touch.",
+    image: "https://images.shadcnspace.com/assets/components/animation.webp",
+    isNew: true,
+    component: React.lazy(
+      () => import("@/app/(site)/docs/component-info/animation"),
+    ),
+  },
+  attachment: {
+    title: "Attachment",
+    headingTitle: "Shadcn Attachment",
+    url: "/components/attachment",
+    icon: Paperclip,
+    blockName: "attachment",
+    columns: 3,
+    description:
+      "Explore ready-to-use Shadcn Attachment components for files, images, and code, with color-tinted file icons, inline data previews, image cards, and remove actions for pending chat uploads, built with React, Radix UI, Base UI, and Tailwind CSS.",
+    image: "https://images.shadcnspace.com/assets/components/attachment.webp",
+    isNew: true,
+    component: React.lazy(
+      () => import("@/app/(site)/docs/component-info/attachment"),
+    ),
+  },
+  bubble: {
+    title: "Bubble",
+    headingTitle: "Shadcn Bubble",
+    url: "/components/bubble",
+    icon: MessageCircle,
+    blockName: "bubble",
+    columns: 2,
+    description:
+      "Explore ready-to-use Shadcn Bubble components for chat messages, with color variants, start/end alignment, reactions, and grouped conversation bubbles, built with React, Radix UI, Base UI, and Tailwind CSS.",
+    image: "https://images.shadcnspace.com/assets/components/bubble.webp",
+    isNew: true,
+    component: React.lazy(
+      () => import("@/app/(site)/docs/component-info/bubble"),
+    ),
+  },
+  "color-picker": {
+    title: "Color Picker",
+    headingTitle: "Shadcn Color Picker",
+    url: "/components/color-picker",
+    icon: Palette,
+    blockName: "color-picker",
+    columns: 2,
+    description:
+      "Explore 13+ Shadcn Color Picker components built with React, Tailwind CSS, and shadcn/ui. Pick colors with a saturation area, hue and opacity sliders, swatches, Tailwind palettes, gradients, and a contrast checker.",
+    image: "https://images.shadcnspace.com/assets/components/color-picker.webp",
+    isNew: true,
+    component: React.lazy(
+      () => import("@/app/(site)/docs/component-info/color-picker"),
+    ),
+  },
+  dots: {
+    title: "Dots",
+    headingTitle: "Shadcn Dots",
+    url: "/components/dots",
+    icon: Smile,
+    blockName: "dots",
+    columns: 3,
+    description:
+      "Explore 12+ Shadcn Dots components: playful animated dot avatars with different body and eye shapes that blink and look around, built with React, Tailwind CSS, and Motion.",
+    image: "https://images.shadcnspace.com/assets/components/dots.webp",
+    isNew: true,
+    component: React.lazy(
+      () => import("@/app/(site)/docs/component-info/dots"),
     ),
   },
   form: {

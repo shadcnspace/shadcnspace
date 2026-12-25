@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-06",
+  "title": "Attachment 06 - Error",
+  "description": "File attachment in the error state, with an alert icon, a failure message, and a retry action, using the primitive's built-in destructive styling",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-06.tsx",
+      "content": "import { RotateCw, TriangleAlert } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n} from \"@/components/ui/attachment\";\r\n\r\nconst FILE_NAME = \"financial-model.xlsx\";\r\n\r\nconst ErrorAttachment = () => {\r\n  return (\r\n    <Attachment state=\"error\" className=\"w-full max-w-xs\">\r\n      <AttachmentMedia>\r\n        <TriangleAlert />\r\n      </AttachmentMedia>\r\n      <AttachmentContent>\r\n        <AttachmentTitle>{FILE_NAME}</AttachmentTitle>\r\n        <AttachmentDescription>Upload failed, try again</AttachmentDescription>\r\n      </AttachmentContent>\r\n      <AttachmentActions>\r\n        <AttachmentAction\r\n          aria-label={`Retry uploading ${FILE_NAME}`}\r\n          className=\"cursor-pointer\"\r\n        >\r\n          <RotateCw />\r\n        </AttachmentAction>\r\n      </AttachmentActions>\r\n    </Attachment>\r\n  );\r\n};\r\n\r\nexport default ErrorAttachment;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

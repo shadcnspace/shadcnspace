@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-mask-05",
+  "title": "Input Mask 05 - Date of Birth",
+  "description": "A DD / MM / YYYY mask that checks for real dates, future dates, and a minimum age.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-mask/input-mask-05.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { CalendarIcon } from \"lucide-react\";\r\nimport { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst formatDate = (value: string) => {\r\n  const digits = value.replace(/\\D/g, \"\").slice(0, 8);\r\n  const parts = [digits.slice(0, 2), digits.slice(2, 4), digits.slice(4, 8)].filter(Boolean);\r\n  return parts.join(\" / \");\r\n};\r\n\r\nconst check = (value: string) => {\r\n  const digits = value.replace(/\\D/g, \"\");\r\n  if (digits.length < 8) return { state: \"incomplete\" as const };\r\n  const day = Number(digits.slice(0, 2));\r\n  const month = Number(digits.slice(2, 4));\r\n  const year = Number(digits.slice(4, 8));\r\n  const date = new Date(year, month - 1, day);\r\n  const real =\r\n    date.getFullYear() === year && date.getMonth() === month - 1 && date.getDate() === day;\r\n  if (!real) return { state: \"invalid\" as const, message: \"That date does not exist.\" };\r\n  const today = new Date();\r\n  if (date > today) return { state: \"invalid\" as const, message: \"Date of birth cannot be in the future.\" };\r\n  let age = today.getFullYear() - year;\r\n  if (today < new Date(today.getFullYear(), month - 1, day)) age -= 1;\r\n  if (age < 18) return { state: \"invalid\" as const, message: \"You need to be 18 or older.\" };\r\n  return { state: \"valid\" as const, message: `${age} years old` };\r\n};\r\n\r\nexport default function InputMask05() {\r\n  const [value, setValue] = useState(\"\");\r\n  const result = check(value);\r\n  const invalid = result.state === \"invalid\";\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col gap-2\">\r\n      <Label htmlFor=\"input-mask-05\">Date of birth</Label>\r\n      <div className=\"relative\">\r\n        <CalendarIcon className=\"text-muted-foreground absolute top-1/2 left-3 size-4 -translate-y-1/2\" />\r\n        <Input\r\n          id=\"input-mask-05\"\r\n          inputMode=\"numeric\"\r\n          autoComplete=\"bday\"\r\n          placeholder=\"DD / MM / YYYY\"\r\n          value={value}\r\n          onChange={(event) => setValue(formatDate(event.target.value))}\r\n          aria-invalid={invalid}\r\n          aria-describedby=\"input-mask-05-hint\"\r\n          className=\"bg-background pl-9 tabular-nums\"\r\n        />\r\n      </div>\r\n      <p\r\n        id=\"input-mask-05-hint\"\r\n        className={cn(\r\n          \"text-xs\",\r\n          invalid ? \"text-destructive\" : result.state === \"valid\" ? \"text-teal-400\" : \"text-muted-foreground\",\r\n        )}\r\n      >\r\n        {result.state === \"incomplete\" ? \"Day, month, then year.\" : result.message}\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-mask/input-mask-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

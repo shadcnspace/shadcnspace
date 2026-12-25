@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-06",
+  "title": "Bubble 06 - Show More",
+  "description": "Long bubble content truncated to a character preview, expanding to the full message behind a Collapsible Show more and Show less trigger",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "bubble",
+    "button",
+    "collapsible"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-06.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { ChevronDownIcon } from \"lucide-react\";\r\nimport { Bubble, BubbleContent } from \"@/components/ui/bubble\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport {\r\n  Collapsible,\r\n  CollapsibleTrigger,\r\n} from \"@/components/ui/collapsible\";\r\n\r\nconst text = `I went through the onboarding flow end to end and found three issues worth fixing before launch.\r\n\r\nThe email step doesn't validate format until submit, so a typo only surfaces after the user hits continue.\r\n\r\nThe progress bar also resets on refresh, which makes people think they lost their place even when the data was saved.\r\n\r\nThe one I'd prioritize is the confirmation screen. There's no way back if something looks wrong, so a mistyped detail there means starting the whole flow over.`;\r\n\r\nconst previewLength = 180;\r\n\r\nconst BubbleCollapsible = () => {\r\n  const [open, setOpen] = useState(false);\r\n  const isLong = text.length > previewLength;\r\n  const preview = `${text.slice(0, previewLength)}...`;\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-8 py-12\">\r\n      <Bubble variant=\"muted\">\r\n        <BubbleContent>What did you find in the review?</BubbleContent>\r\n      </Bubble>\r\n\r\n      <Bubble variant=\"muted\" align=\"end\">\r\n        <BubbleContent className=\"whitespace-pre-line\">\r\n          <Collapsible open={open} onOpenChange={setOpen}>\r\n            <div>{open || !isLong ? text : preview}</div>\r\n            {isLong ? (\r\n              <CollapsibleTrigger\r\n                render={\r\n                  <Button\r\n                    variant=\"link\"\r\n                    className=\"gap-1 p-0 text-muted-foreground\"\r\n                  >\r\n                    {open ? \"Show less\" : \"Show more\"}\r\n                    <ChevronDownIcon\r\n                      data-icon=\"inline-end\"\r\n                      className=\"transition-transform group-data-panel-open/button:rotate-180\"\r\n                    />\r\n                  </Button>\r\n                }\r\n              />\r\n            ) : null}\r\n          </Collapsible>\r\n        </BubbleContent>\r\n      </Bubble>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleCollapsible;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

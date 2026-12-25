@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "accordion-09",
+  "title": "Accordion 09 - Searchable FAQ",
+  "description": "An FAQ accordion with a search field that filters questions, highlights matches, and opens every result.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "accordion",
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/accordion/accordion-09.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { SearchIcon } from \"lucide-react\";\r\nimport {\r\n  Accordion,\r\n  AccordionContent,\r\n  AccordionItem,\r\n  AccordionTrigger,\r\n} from \"@/components/ui/accordion\";\r\nimport {\r\n  InputGroup,\r\n  InputGroupAddon,\r\n  InputGroupInput,\r\n} from \"@/components/ui/input-group\";\r\n\r\nconst faqs = [\r\n  {\r\n    value: \"refund\",\r\n    question: \"Can I get a refund?\",\r\n    answer: \"Yes. Ask within 14 days of any payment and we refund it in full, no questions asked.\",\r\n  },\r\n  {\r\n    value: \"seats\",\r\n    question: \"How are seats counted?\",\r\n    answer: \"A seat is any member who signed in during the billing period. Guests and viewers are free.\",\r\n  },\r\n  {\r\n    value: \"export\",\r\n    question: \"Can I export my data?\",\r\n    answer: \"Export any project as CSV or JSON from project settings. Full workspace exports run in the background.\",\r\n  },\r\n  {\r\n    value: \"sso\",\r\n    question: \"Do you support SSO?\",\r\n    answer: \"SAML and OIDC single sign on are included on the Business plan, with SCIM provisioning.\",\r\n  },\r\n  {\r\n    value: \"limits\",\r\n    question: \"What happens when I hit a limit?\",\r\n    answer: \"Nothing breaks. We email the workspace owner and give you seven days to upgrade or clean up.\",\r\n  },\r\n];\r\n\r\nfunction Highlight({ text, query }: { text: string; query: string }) {\r\n  if (!query) return <>{text}</>;\r\n  const index = text.toLowerCase().indexOf(query.toLowerCase());\r\n  if (index === -1) return <>{text}</>;\r\n  return (\r\n    <>\r\n      {text.slice(0, index)}\r\n      <mark className=\"bg-amber-300/40 text-foreground rounded-sm\">\r\n        {text.slice(index, index + query.length)}\r\n      </mark>\r\n      {text.slice(index + query.length)}\r\n    </>\r\n  );\r\n}\r\n\r\nexport default function Accordion09() {\r\n  const [query, setQuery] = useState(\"\");\r\n  const term = query.trim();\r\n\r\n  const results = faqs.filter((faq) =>\r\n    `${faq.question} ${faq.answer}`.toLowerCase().includes(term.toLowerCase()),\r\n  );\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-lg flex-col gap-4\">\r\n      <InputGroup>\r\n        <InputGroupAddon>\r\n          <SearchIcon />\r\n        </InputGroupAddon>\r\n        <InputGroupInput\r\n          type=\"search\"\r\n          value={query}\r\n          onChange={(event) => setQuery(event.target.value)}\r\n          placeholder=\"Search questions\"\r\n          aria-label=\"Search questions\"\r\n        />\r\n        <InputGroupAddon align=\"inline-end\">\r\n          <span className=\"text-muted-foreground text-xs tabular-nums\" aria-live=\"polite\">\r\n            {results.length} found\r\n          </span>\r\n        </InputGroupAddon>\r\n      </InputGroup>\r\n\r\n      {results.length > 0 ? (\r\n        <Accordion\r\n          key={term}\r\n          defaultValue={term ? results.map((faq) => faq.value) : [\"refund\"]}\r\n          multiple\r\n          className=\"bg-background rounded-xl border border-border px-4\"\r\n        >\r\n          {results.map((faq) => (\r\n            <AccordionItem key={faq.value} value={faq.value}>\r\n              <AccordionTrigger className=\"cursor-pointer py-3.5 hover:no-underline\">\r\n                <Highlight text={faq.question} query={term} />\r\n              </AccordionTrigger>\r\n              <AccordionContent className=\"text-muted-foreground pb-3.5\">\r\n                <Highlight text={faq.answer} query={term} />\r\n              </AccordionContent>\r\n            </AccordionItem>\r\n          ))}\r\n        </Accordion>\r\n      ) : (\r\n        <div className=\"text-muted-foreground rounded-xl border border-dashed border-border p-6 text-center text-sm\">\r\n          No questions match {term}. Try another word.\r\n        </div>\r\n      )}\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/accordion/accordion-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

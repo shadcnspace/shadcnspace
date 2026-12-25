@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "checkbox-16",
+  "title": "Checkbox 16 - Checkbox with avatar and group",
+  "description": "Checkbox component",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "checkbox",
+    "avatar",
+    "field",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/checkbox/checkbox-16.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { Trash2 } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { Avatar, AvatarFallback, AvatarImage } from \"@/components/ui/avatar\";\r\nimport { Checkbox } from \"@/components/ui/checkbox\";\r\nimport {\r\n  Field,\r\n  FieldGroup,\r\n  FieldLabel,\r\n  FieldTitle,\r\n} from \"@/components/ui/field\";\r\n\r\nconst initialUsers = [\r\n  {\r\n    id: \"user-1\",\r\n    name: \"Emma Wilson\",\r\n    avatar: \"https://images.shadcnspace.com/assets/profiles/user-1.jpg\",\r\n    initials: \"EW\",\r\n    defaultChecked: true,\r\n  },\r\n  {\r\n    id: \"user-2\",\r\n    name: \"James Miller\",\r\n    avatar: \"https://images.shadcnspace.com/assets/profiles/user-2.jpg\",\r\n    initials: \"JM\",\r\n    defaultChecked: false,\r\n  },\r\n  {\r\n    id: \"user-3\",\r\n    name: \"Sophia Davis\",\r\n    avatar: \"https://images.shadcnspace.com/assets/profiles/user-3.jpg\",\r\n    initials: \"SD\",\r\n    defaultChecked: true,\r\n  },\r\n];\r\n\r\nexport function Pattern() {\r\n  const [users, setUsers] = useState(initialUsers);\r\n  const [checkedUsers, setCheckedUsers] = useState<Record<string, boolean>>(\r\n    () =>\r\n      initialUsers.reduce(\r\n        (acc, user) => {\r\n          acc[user.id] = user.defaultChecked;\r\n          return acc;\r\n        },\r\n        {} as Record<string, boolean>,\r\n      ),\r\n  );\r\n\r\n  const handleCheckedChange = (id: string, checked: boolean) => {\r\n    setCheckedUsers((prev) => ({\r\n      ...prev,\r\n      [id]: checked,\r\n    }));\r\n  };\r\n\r\n  const handleDeleteSelected = () => {\r\n    setUsers((prev) => prev.filter((user) => !checkedUsers[user.id]));\r\n  };\r\n\r\n  const selectedCount = users.filter((user) => checkedUsers[user.id]).length;\r\n\r\n  return (\r\n    <div className=\"flex flex-col gap-3 w-full max-w-xs\">\r\n      <div className=\"flex items-center justify-between pb-1\">\r\n        <span className=\"text-xs font-semibold text-muted-foreground uppercase tracking-wider\">\r\n          Members ({users.length})\r\n        </span>\r\n        <Button\r\n          variant=\"ghost\"\r\n          size=\"sm\"\r\n          onClick={handleDeleteSelected}\r\n          disabled={selectedCount === 0}\r\n          className=\"h-8 text-destructive hover:text-destructive hover:bg-destructive/10 gap-2 px-2.5 cursor-pointer\"\r\n        >\r\n          <Trash2 className=\"size-3.5\" />\r\n          <span className=\"text-xs\">Delete Selected</span>\r\n        </Button>\r\n      </div>\r\n\r\n      {users.length === 0 ? (\r\n        <div className=\"text-center py-6 text-sm text-muted-foreground border border-dashed rounded-lg\">\r\n          No members remaining\r\n        </div>\r\n      ) : (\r\n        <FieldGroup className=\"w-full gap-4\">\r\n          {users.map((user) => (\r\n            <FieldLabel key={user.id} className=\"relative p-0 cursor-pointer\">\r\n              <Field orientation=\"horizontal\">\r\n                <FieldTitle className=\"flex items-center gap-2\">\r\n                  <Avatar>\r\n                    <AvatarImage src={user.avatar} alt={user.name} />\r\n                    <AvatarFallback>{user.initials}</AvatarFallback>\r\n                  </Avatar>\r\n                  <div className=\"flex flex-col items-start\">\r\n                    <span className=\"text-sm font-medium\">{user.name}</span>\r\n                  </div>\r\n                </FieldTitle>\r\n                <Checkbox\r\n                  checked={checkedUsers[user.id] || false}\r\n                  onCheckedChange={(checked) =>\r\n                    handleCheckedChange(user.id, !!checked)\r\n                  }\r\n                />\r\n              </Field>\r\n            </FieldLabel>\r\n          ))}\r\n        </FieldGroup>\r\n      )}\r\n    </div>\r\n  );\r\n}\r\n\r\nexport default Pattern;",
+      "type": "registry:component",
+      "target": "components/shadcn-space/checkbox/checkbox-16.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

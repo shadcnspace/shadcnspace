@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-04",
+  "title": "Attachment 04 - Idle",
+  "description": "File attachment in the idle state, with the primitive's built-in dashed border, a ready-to-upload message, and an upload action",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-04.tsx",
+      "content": "import { File, Upload } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n} from \"@/components/ui/attachment\";\r\n\r\nconst FILE_NAME = \"selected-file.pdf\";\r\n\r\nconst IdleAttachment = () => {\r\n  return (\r\n    <Attachment state=\"idle\" className=\"w-full max-w-xs\">\r\n      <AttachmentMedia className=\"bg-sky-400/15 text-sky-400\">\r\n        <File />\r\n      </AttachmentMedia>\r\n      <AttachmentContent>\r\n        <AttachmentTitle>{FILE_NAME}</AttachmentTitle>\r\n        <AttachmentDescription>Ready to upload</AttachmentDescription>\r\n      </AttachmentContent>\r\n      <AttachmentActions>\r\n        <AttachmentAction\r\n          aria-label={`Upload ${FILE_NAME}`}\r\n          className=\"cursor-pointer\"\r\n        >\r\n          <Upload />\r\n        </AttachmentAction>\r\n      </AttachmentActions>\r\n    </Attachment>\r\n  );\r\n};\r\n\r\nexport default IdleAttachment;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

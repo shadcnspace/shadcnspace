@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "separator-09",
+  "title": "Separator 09 - Animated Pulse Release",
+  "description": "Static dashed horizontal separator with a one-time pulse that releases from the center outward and fades when scrolled into view, animated using motion/react",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "separator"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/separator/separator-09.tsx",
+      "content": "\"use client\";\r\n\r\nimport { motion } from \"motion/react\";\r\nimport { Separator } from \"@/components/ui/separator\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nexport interface AnimatedPulseSeparatorProps {\r\n  /**\r\n   * Duration of the pulse release animation, in seconds\r\n   * @default 1.6\r\n   */\r\n  duration?: number;\r\n  /**\r\n   * Play the pulse once when it scrolls into view, or every time it re-enters\r\n   * @default true\r\n   */\r\n  once?: boolean;\r\n  /**\r\n   * Additional classes for the outer wrapper\r\n   */\r\n  className?: string;\r\n}\r\n\r\nexport function AnimatedPulseSeparator({\r\n  duration = 1.6,\r\n  once = true,\r\n  className,\r\n}: AnimatedPulseSeparatorProps) {\r\n  return (\r\n    <div className={cn(\"relative\", className)}>\r\n      <Separator className=\"border-border border-b border-dashed bg-transparent\" />\r\n      <motion.div\r\n        className=\"absolute inset-0 origin-center border-b border-primary\"\r\n        initial={{ scaleX: 0, opacity: 0.8 }}\r\n        whileInView={{ scaleX: 1, opacity: 0 }}\r\n        viewport={{ once, amount: 1 }}\r\n        transition={{ duration, ease: \"easeOut\" }}\r\n      />\r\n    </div>\r\n  );\r\n}\r\n\r\nconst AnimatedPulseDemo = () => {\r\n  return (\r\n    <div className=\"w-full max-w-sm\">\r\n      <AnimatedPulseSeparator />\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default AnimatedPulseDemo;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/separator/separator-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

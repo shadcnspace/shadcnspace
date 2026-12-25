@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kbd-08",
+  "title": "KBD 08 - Menu with OS Shortcuts",
+  "description": "An action menu with shortcut hints that switch between macOS symbols and Windows key names.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "kbd"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/kbd/kbd-08.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { CopyIcon, FilePlusIcon, SearchIcon, SettingsIcon, TrashIcon } from \"lucide-react\";\r\nimport { Kbd, KbdGroup } from \"@/components/ui/kbd\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\ntype Os = \"mac\" | \"windows\";\r\n\r\nconst symbols: Record<Os, Record<string, string>> = {\r\n  mac: { mod: \"⌘\", shift: \"⇧\", alt: \"⌥\", del: \"⌫\" },\r\n  windows: { mod: \"Ctrl\", shift: \"Shift\", alt: \"Alt\", del: \"Del\" },\r\n};\r\n\r\nconst actions = [\r\n  { label: \"New file\", icon: FilePlusIcon, keys: [\"mod\", \"N\"] },\r\n  { label: \"Search files\", icon: SearchIcon, keys: [\"mod\", \"P\"] },\r\n  { label: \"Duplicate\", icon: CopyIcon, keys: [\"mod\", \"shift\", \"D\"] },\r\n  { label: \"Preferences\", icon: SettingsIcon, keys: [\"mod\", \"alt\", \",\"] },\r\n  { label: \"Delete\", icon: TrashIcon, keys: [\"mod\", \"del\"] },\r\n];\r\n\r\nexport default function Kbd08() {\r\n  const [os, setOs] = useState<Os>(\"mac\");\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-xs flex-col gap-3\">\r\n      <div\r\n        role=\"radiogroup\"\r\n        aria-label=\"Keyboard layout\"\r\n        className=\"bg-muted grid grid-cols-2 gap-1 self-end rounded-md p-0.5\"\r\n      >\r\n        {([\"mac\", \"windows\"] as const).map((value) => (\r\n          <button\r\n            key={value}\r\n            type=\"button\"\r\n            role=\"radio\"\r\n            aria-checked={os === value}\r\n            onClick={() => setOs(value)}\r\n            className=\"text-muted-foreground aria-checked:bg-background aria-checked:text-foreground hover:text-foreground cursor-pointer rounded px-2.5 py-1 text-xs font-medium transition-colors\"\r\n          >\r\n            {value === \"mac\" ? \"macOS\" : \"Windows\"}\r\n          </button>\r\n        ))}\r\n      </div>\r\n\r\n      <ul role=\"menu\" aria-label=\"File actions\" className=\"bg-background rounded-xl border border-border p-1\">\r\n        {actions.map((action) => (\r\n          <li\r\n            key={action.label}\r\n            role=\"menuitem\"\r\n            tabIndex={0}\r\n            className={cn(\r\n              \"hover:bg-muted focus-visible:bg-muted flex cursor-pointer items-center gap-2.5 rounded-md px-2 py-1.5 text-sm outline-none\",\r\n              action.label === \"Delete\" ? \"text-orange-400\" : \"text-foreground\",\r\n            )}\r\n          >\r\n            <action.icon className=\"text-muted-foreground size-4\" />\r\n            <span className=\"flex-1\">{action.label}</span>\r\n            <KbdGroup>\r\n              {action.keys.map((key) => (\r\n                <Kbd key={key}>{symbols[os][key] ?? key}</Kbd>\r\n              ))}\r\n            </KbdGroup>\r\n          </li>\r\n        ))}\r\n      </ul>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/kbd/kbd-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

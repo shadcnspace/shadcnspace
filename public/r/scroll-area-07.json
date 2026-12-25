@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "scroll-area-07",
+  "title": "Scroll Area 07 - Sticky Header Table",
+  "description": "An invoice table that scrolls in both directions with a sticky header row.",
+  "dependencies": [],
+  "registryDependencies": [
+    "badge",
+    "scroll-area"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/scroll-area/scroll-area-07.tsx",
+      "content": "import { Badge } from \"@/components/ui/badge\";\r\nimport { ScrollArea, ScrollBar } from \"@/components/ui/scroll-area\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst statusTone: Record<string, string> = {\r\n  Paid: \"bg-teal-400/15 text-teal-400\",\r\n  Pending: \"bg-amber-300/20 text-amber-300\",\r\n  Overdue: \"bg-orange-400/15 text-orange-400\",\r\n};\r\n\r\nconst invoices = Array.from({ length: 14 }, (_, index) => {\r\n  const statuses = [\"Paid\", \"Pending\", \"Paid\", \"Overdue\", \"Paid\"];\r\n  const clients = [\"Acme Inc\", \"Orbit Labs\", \"Northwind\", \"Globex\", \"Initech\", \"Umbrella\"];\r\n  return {\r\n    id: `INV-${String(2041 + index)}`,\r\n    client: clients[index % clients.length],\r\n    issued: `${(index % 28) + 1} Oct 2026`,\r\n    due: `${(index % 28) + 1} Nov 2026`,\r\n    method: index % 2 ? \"Bank transfer\" : \"Card\",\r\n    amount: (480 + index * 137.5).toLocaleString(undefined, { style: \"currency\", currency: \"USD\" }),\r\n    status: statuses[index % statuses.length],\r\n  };\r\n});\r\n\r\nconst columns = [\"Invoice\", \"Client\", \"Issued\", \"Due\", \"Method\", \"Status\", \"Amount\"];\r\n\r\nexport default function ScrollArea07() {\r\n  return (\r\n    <ScrollArea className=\"bg-background h-80 w-full max-w-xl rounded-xl border border-border\">\r\n      <table className=\"w-max min-w-full text-sm\">\r\n        <thead className=\"bg-muted sticky top-0 z-10\">\r\n          <tr>\r\n            {columns.map((column) => (\r\n              <th\r\n                key={column}\r\n                scope=\"col\"\r\n                className={cn(\r\n                  \"text-muted-foreground px-4 py-2.5 text-left text-xs font-medium whitespace-nowrap\",\r\n                  column === \"Amount\" && \"text-right\",\r\n                )}\r\n              >\r\n                {column}\r\n              </th>\r\n            ))}\r\n          </tr>\r\n        </thead>\r\n        <tbody className=\"divide-y divide-border\">\r\n          {invoices.map((invoice) => (\r\n            <tr key={invoice.id} className=\"hover:bg-muted/40\">\r\n              <td className=\"text-foreground px-4 py-2.5 font-mono text-xs whitespace-nowrap\">{invoice.id}</td>\r\n              <td className=\"text-foreground px-4 py-2.5 whitespace-nowrap\">{invoice.client}</td>\r\n              <td className=\"text-muted-foreground px-4 py-2.5 whitespace-nowrap\">{invoice.issued}</td>\r\n              <td className=\"text-muted-foreground px-4 py-2.5 whitespace-nowrap\">{invoice.due}</td>\r\n              <td className=\"text-muted-foreground px-4 py-2.5 whitespace-nowrap\">{invoice.method}</td>\r\n              <td className=\"px-4 py-2.5\">\r\n                <Badge className={cn(\"font-medium\", statusTone[invoice.status])}>{invoice.status}</Badge>\r\n              </td>\r\n              <td className=\"text-foreground px-4 py-2.5 text-right font-medium whitespace-nowrap tabular-nums\">\r\n                {invoice.amount}\r\n              </td>\r\n            </tr>\r\n          ))}\r\n        </tbody>\r\n      </table>\r\n      <ScrollBar orientation=\"horizontal\" />\r\n    </ScrollArea>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/scroll-area/scroll-area-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

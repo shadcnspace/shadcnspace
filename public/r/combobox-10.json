@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox-10",
+  "title": "Combobox 10 - Phone Country Code",
+  "description": "A phone number input with a searchable country code combobox showing flags and dial codes.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "command",
+    "input",
+    "label",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/combobox/combobox-10.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { ChevronDownIcon } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport {\r\n  Command,\r\n  CommandEmpty,\r\n  CommandGroup,\r\n  CommandInput,\r\n  CommandItem,\r\n  CommandList,\r\n} from \"@/components/ui/command\";\r\nimport { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\nimport {\r\n  Popover,\r\n  PopoverContent,\r\n  PopoverTrigger,\r\n} from \"@/components/ui/popover\";\r\n\r\nconst countries = [\r\n  { code: \"US\", name: \"United States\", dial: \"+1\", flag: \"🇺🇸\" },\r\n  { code: \"GB\", name: \"United Kingdom\", dial: \"+44\", flag: \"🇬🇧\" },\r\n  { code: \"IN\", name: \"India\", dial: \"+91\", flag: \"🇮🇳\" },\r\n  { code: \"DE\", name: \"Germany\", dial: \"+49\", flag: \"🇩🇪\" },\r\n  { code: \"FR\", name: \"France\", dial: \"+33\", flag: \"🇫🇷\" },\r\n  { code: \"JP\", name: \"Japan\", dial: \"+81\", flag: \"🇯🇵\" },\r\n  { code: \"AU\", name: \"Australia\", dial: \"+61\", flag: \"🇦🇺\" },\r\n  { code: \"BR\", name: \"Brazil\", dial: \"+55\", flag: \"🇧🇷\" },\r\n  { code: \"CA\", name: \"Canada\", dial: \"+1\", flag: \"🇨🇦\" },\r\n  { code: \"AE\", name: \"United Arab Emirates\", dial: \"+971\", flag: \"🇦🇪\" },\r\n];\r\n\r\nexport default function Combobox10() {\r\n  const [open, setOpen] = useState(false);\r\n  const [code, setCode] = useState(\"US\");\r\n  const [phone, setPhone] = useState(\"\");\r\n  const country = countries.find((item) => item.code === code) ?? countries[0];\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-xs flex-col gap-2\">\r\n      <Label htmlFor=\"combobox-10-phone\">Phone number</Label>\r\n      <div className=\"flex\">\r\n        <Popover open={open} onOpenChange={setOpen}>\r\n          <PopoverTrigger\r\n            render={\r\n              <Button\r\n                variant=\"outline\"\r\n                role=\"combobox\"\r\n                aria-expanded={open}\r\n                aria-label={`Country code, ${country.name}`}\r\n                className=\"cursor-pointer gap-1.5 rounded-r-none border-r-0 px-2.5 focus-visible:z-10\"\r\n              />\r\n            }\r\n          >\r\n            <span aria-hidden>{country.flag}</span>\r\n            <span className=\"tabular-nums\">{country.dial}</span>\r\n            <ChevronDownIcon className=\"text-muted-foreground size-3.5\" />\r\n          </PopoverTrigger>\r\n          <PopoverContent align=\"start\" className=\"w-72 p-0\">\r\n            <Command>\r\n              <CommandInput placeholder=\"Search country\" />\r\n              <CommandList>\r\n                <CommandEmpty>No country found.</CommandEmpty>\r\n                <CommandGroup>\r\n                  {countries.map((item) => (\r\n                    <CommandItem\r\n                      key={item.code}\r\n                      value={`${item.name} ${item.dial}`}\r\n                      data-checked={item.code === code}\r\n                      onSelect={() => {\r\n                        setCode(item.code);\r\n                        setOpen(false);\r\n                      }}\r\n                    >\r\n                      <span aria-hidden>{item.flag}</span>\r\n                      <span className=\"flex-1 truncate\">{item.name}</span>\r\n                      <span className=\"text-muted-foreground tabular-nums\">\r\n                        {item.dial}\r\n                      </span>\r\n                    </CommandItem>\r\n                  ))}\r\n                </CommandGroup>\r\n              </CommandList>\r\n            </Command>\r\n          </PopoverContent>\r\n        </Popover>\r\n        <Input\r\n          id=\"combobox-10-phone\"\r\n          type=\"tel\"\r\n          inputMode=\"tel\"\r\n          autoComplete=\"tel-national\"\r\n          placeholder=\"555 012 3456\"\r\n          value={phone}\r\n          onChange={(event) => setPhone(event.target.value.replace(/[^\\d\\s()-]/g, \"\"))}\r\n          className=\"rounded-l-none\"\r\n        />\r\n      </div>\r\n      <p className=\"text-muted-foreground text-xs\">\r\n        We text a code to {country.dial} {phone || \"your number\"}.\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/combobox/combobox-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

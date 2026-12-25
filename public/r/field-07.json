@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "field-07",
+  "title": "Field 07 - Payment Details",
+  "description": "A card payment form with formatted card number, expiry, and CVC fields plus a save card option.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button",
+    "checkbox",
+    "field",
+    "input",
+    "input-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/field/field-07.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { CreditCardIcon, LockIcon } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { Checkbox } from \"@/components/ui/checkbox\";\r\nimport {\r\n  Field,\r\n  FieldDescription,\r\n  FieldGroup,\r\n  FieldLabel,\r\n  FieldLegend,\r\n  FieldSet,\r\n} from \"@/components/ui/field\";\r\nimport { Input } from \"@/components/ui/input\";\r\nimport {\r\n  InputGroup,\r\n  InputGroupAddon,\r\n  InputGroupInput,\r\n} from \"@/components/ui/input-group\";\r\n\r\nconst formatCard = (value: string) =>\r\n  value\r\n    .replace(/\\D/g, \"\")\r\n    .slice(0, 16)\r\n    .replace(/(\\d{4})(?=\\d)/g, \"$1 \");\r\n\r\nconst formatExpiry = (value: string) => {\r\n  const digits = value.replace(/\\D/g, \"\").slice(0, 4);\r\n  return digits.length > 2 ? `${digits.slice(0, 2)} / ${digits.slice(2)}` : digits;\r\n};\r\n\r\nexport default function Field07() {\r\n  const [card, setCard] = useState(\"4242 4242 4242 4242\");\r\n  const [expiry, setExpiry] = useState(\"\");\r\n  const [cvc, setCvc] = useState(\"\");\r\n\r\n  return (\r\n    <form\r\n      onSubmit={(event) => event.preventDefault()}\r\n      className=\"bg-background w-full max-w-md rounded-xl border border-border p-6\"\r\n    >\r\n      <FieldSet>\r\n        <FieldLegend>Payment details</FieldLegend>\r\n        <FieldDescription>Your card is charged when the trial ends.</FieldDescription>\r\n        <FieldGroup>\r\n          <Field>\r\n            <FieldLabel htmlFor=\"field-07-name\">Name on card</FieldLabel>\r\n            <Input id=\"field-07-name\" autoComplete=\"cc-name\" placeholder=\"Alex Morgan\" />\r\n          </Field>\r\n\r\n          <Field>\r\n            <FieldLabel htmlFor=\"field-07-card\">Card number</FieldLabel>\r\n            <InputGroup>\r\n              <InputGroupAddon>\r\n                <CreditCardIcon />\r\n              </InputGroupAddon>\r\n              <InputGroupInput\r\n                id=\"field-07-card\"\r\n                inputMode=\"numeric\"\r\n                autoComplete=\"cc-number\"\r\n                placeholder=\"1234 1234 1234 1234\"\r\n                value={card}\r\n                onChange={(event) => setCard(formatCard(event.target.value))}\r\n                className=\"tabular-nums\"\r\n              />\r\n            </InputGroup>\r\n          </Field>\r\n\r\n          <div className=\"grid grid-cols-2 gap-4\">\r\n            <Field>\r\n              <FieldLabel htmlFor=\"field-07-expiry\">Expiry</FieldLabel>\r\n              <Input\r\n                id=\"field-07-expiry\"\r\n                inputMode=\"numeric\"\r\n                autoComplete=\"cc-exp\"\r\n                placeholder=\"MM / YY\"\r\n                value={expiry}\r\n                onChange={(event) => setExpiry(formatExpiry(event.target.value))}\r\n                className=\"tabular-nums\"\r\n              />\r\n            </Field>\r\n            <Field>\r\n              <FieldLabel htmlFor=\"field-07-cvc\">CVC</FieldLabel>\r\n              <Input\r\n                id=\"field-07-cvc\"\r\n                inputMode=\"numeric\"\r\n                autoComplete=\"cc-csc\"\r\n                placeholder=\"123\"\r\n                value={cvc}\r\n                onChange={(event) =>\r\n                  setCvc(event.target.value.replace(/\\D/g, \"\").slice(0, 4))\r\n                }\r\n                className=\"tabular-nums\"\r\n              />\r\n            </Field>\r\n          </div>\r\n\r\n          <Field orientation=\"horizontal\">\r\n            <Checkbox id=\"field-07-save\" defaultChecked />\r\n            <FieldLabel htmlFor=\"field-07-save\" className=\"font-normal\">\r\n              Save this card for future payments\r\n            </FieldLabel>\r\n          </Field>\r\n\r\n          <Button type=\"submit\" className=\"w-full cursor-pointer\">\r\n            <LockIcon />\r\n            Pay $48.00\r\n          </Button>\r\n        </FieldGroup>\r\n      </FieldSet>\r\n    </form>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/field/field-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

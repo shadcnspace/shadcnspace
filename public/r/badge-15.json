@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-15",
+  "title": "Badge 15 - Trend Change",
+  "description": "Metric cards with up, down, and flat trend badges that know when a lower number is better.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-15.tsx",
+      "content": "import { ArrowDownRightIcon, ArrowUpRightIcon, MinusIcon } from \"lucide-react\";\r\nimport { Badge } from \"@/components/ui/badge\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst metrics = [\r\n  { label: \"Revenue\", value: \"$48,210\", change: 12.4 },\r\n  { label: \"Active users\", value: \"8,904\", change: 3.1 },\r\n  { label: \"Churn rate\", value: \"2.4%\", change: -0.6, inverse: true },\r\n  { label: \"Avg. session\", value: \"4m 12s\", change: 0 },\r\n];\r\n\r\nfunction TrendBadge({ change, inverse = false }: { change: number; inverse?: boolean }) {\r\n  const good = inverse ? change < 0 : change > 0;\r\n  const flat = change === 0;\r\n  const Icon = flat ? MinusIcon : change > 0 ? ArrowUpRightIcon : ArrowDownRightIcon;\r\n\r\n  return (\r\n    <Badge\r\n      className={cn(\r\n        \"h-5 gap-0.5 rounded-md px-1.5 font-medium tabular-nums\",\r\n        flat && \"bg-muted text-muted-foreground\",\r\n        !flat && good && \"bg-teal-400/15 text-teal-400\",\r\n        !flat && !good && \"bg-orange-400/15 text-orange-400\",\r\n      )}\r\n    >\r\n      <Icon className=\"size-3\" aria-hidden />\r\n      {flat ? \"0%\" : `${change > 0 ? \"+\" : \"\"}${change}%`}\r\n      <span className=\"sr-only\">{flat ? \"no change\" : good ? \"improved\" : \"worse\"}</span>\r\n    </Badge>\r\n  );\r\n}\r\n\r\nexport default function Badge15() {\r\n  return (\r\n    <div className=\"grid w-full max-w-lg grid-cols-2 gap-3\">\r\n      {metrics.map((metric) => (\r\n        <div\r\n          key={metric.label}\r\n          className=\"bg-background flex flex-col gap-2 rounded-xl border border-border p-4\"\r\n        >\r\n          <span className=\"text-muted-foreground text-xs\">{metric.label}</span>\r\n          <div className=\"flex flex-wrap items-center justify-between gap-2\">\r\n            <span className=\"text-foreground text-xl font-semibold tabular-nums\">\r\n              {metric.value}\r\n            </span>\r\n            <TrendBadge change={metric.change} inverse={metric.inverse} />\r\n          </div>\r\n          <span className=\"text-muted-foreground text-xs\">vs last 30 days</span>\r\n        </div>\r\n      ))}\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-15.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

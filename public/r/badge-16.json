@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "badge-16",
+  "title": "Badge 16 - Icon Count Indicator",
+  "description": "Icon buttons with count badges that cap at 99+, a dot indicator, and click to clear.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "badge",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/badge/badge-16.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { BellIcon, MailIcon, MessageCircleIcon, ShoppingCartIcon } from \"lucide-react\";\r\nimport { Badge } from \"@/components/ui/badge\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst MAX_COUNT = 99;\r\n\r\nconst items = [\r\n  { key: \"inbox\", label: \"Inbox\", icon: MailIcon, count: 3, tint: \"bg-blue-500\" },\r\n  { key: \"chat\", label: \"Messages\", icon: MessageCircleIcon, count: 128, tint: \"bg-orange-400\" },\r\n  { key: \"cart\", label: \"Cart\", icon: ShoppingCartIcon, count: 2, tint: \"bg-teal-400\" },\r\n  { key: \"alerts\", label: \"Alerts\", icon: BellIcon, count: 0, tint: \"bg-sky-400\", dot: true },\r\n];\r\n\r\nexport default function Badge16() {\r\n  const [counts, setCounts] = useState<Record<string, number>>(\r\n    Object.fromEntries(items.map((item) => [item.key, item.count])),\r\n  );\r\n\r\n  return (\r\n    <div className=\"flex flex-col items-center gap-4\">\r\n      <div className=\"flex items-center gap-4\">\r\n        {items.map((item) => {\r\n          const count = counts[item.key];\r\n          const label = count > MAX_COUNT ? `${MAX_COUNT}+` : String(count);\r\n          return (\r\n            <Button\r\n              key={item.key}\r\n              variant=\"outline\"\r\n              size=\"icon-lg\"\r\n              onClick={() => setCounts((current) => ({ ...current, [item.key]: 0 }))}\r\n              aria-label={count ? `${item.label}, ${count} unread` : item.label}\r\n              className=\"relative cursor-pointer overflow-visible\"\r\n            >\r\n              <item.icon />\r\n              {item.dot ? (\r\n                <span\r\n                  className={cn(\r\n                    \"border-background absolute -top-0.5 -right-0.5 size-2.5 rounded-full border-2\",\r\n                    item.tint,\r\n                  )}\r\n                />\r\n              ) : (\r\n                count > 0 && (\r\n                  <Badge\r\n                    className={cn(\r\n                      \"border-background absolute -top-2 -right-2 h-5 min-w-5 rounded-full border-2 px-1 text-xs text-white tabular-nums\",\r\n                      item.tint,\r\n                    )}\r\n                  >\r\n                    {label}\r\n                  </Badge>\r\n                )\r\n              )}\r\n            </Button>\r\n          );\r\n        })}\r\n      </div>\r\n      <button\r\n        type=\"button\"\r\n        onClick={() =>\r\n          setCounts(Object.fromEntries(items.map((item) => [item.key, item.count])))\r\n        }\r\n        className=\"text-muted-foreground hover:text-foreground cursor-pointer text-xs underline-offset-4 hover:underline\"\r\n      >\r\n        Reset counts\r\n      </button>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/badge/badge-16.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

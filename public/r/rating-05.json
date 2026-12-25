@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "rating-05",
+  "title": "Rating 05 - Review Summary",
+  "description": "A review summary with an average score, partial star fill, and a five row breakdown.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/rating/rating-05.tsx",
+      "content": "import { StarIcon } from \"lucide-react\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst breakdown = [\r\n  { stars: 5, count: 812 },\r\n  { stars: 4, count: 264 },\r\n  { stars: 3, count: 71 },\r\n  { stars: 2, count: 22 },\r\n  { stars: 1, count: 18 },\r\n];\r\n\r\nconst total = breakdown.reduce((sum, row) => sum + row.count, 0);\r\nconst average =\r\n  breakdown.reduce((sum, row) => sum + row.stars * row.count, 0) / total;\r\n\r\nexport default function Rating05() {\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-md flex-col gap-6 rounded-xl border border-border p-6 sm:flex-row sm:items-center\">\r\n      <div className=\"flex flex-col items-center gap-1 sm:w-32 sm:shrink-0\">\r\n        <span className=\"text-foreground text-4xl font-semibold tabular-nums\">\r\n          {average.toFixed(1)}\r\n        </span>\r\n        <div className=\"flex gap-0.5\" role=\"img\" aria-label={`${average.toFixed(1)} out of 5 stars`}>\r\n          {Array.from({ length: 5 }, (_, index) => {\r\n            const fill = Math.min(1, Math.max(0, average - index));\r\n            return (\r\n              <span key={index} className=\"relative size-4\">\r\n                <StarIcon className=\"text-muted-foreground/30 absolute inset-0 size-4 fill-current\" />\r\n                <span className=\"absolute inset-0 overflow-hidden\" style={{ width: `${fill * 100}%` }}>\r\n                  <StarIcon className=\"size-4 fill-amber-300 text-amber-300\" />\r\n                </span>\r\n              </span>\r\n            );\r\n          })}\r\n        </div>\r\n        <span className=\"text-muted-foreground text-xs tabular-nums\">\r\n          {total.toLocaleString()} reviews\r\n        </span>\r\n      </div>\r\n\r\n      <ul className=\"flex flex-1 flex-col gap-2\">\r\n        {breakdown.map((row) => {\r\n          const percent = Math.round((row.count / total) * 100);\r\n          return (\r\n            <li key={row.stars} className=\"flex items-center gap-3 text-xs\">\r\n              <span className=\"text-muted-foreground flex w-6 items-center gap-0.5 tabular-nums\">\r\n                {row.stars}\r\n                <StarIcon className=\"size-3 fill-current\" aria-hidden />\r\n              </span>\r\n              <div\r\n                className=\"bg-muted h-2 flex-1 overflow-hidden rounded-full\"\r\n                role=\"progressbar\"\r\n                aria-valuenow={percent}\r\n                aria-valuemin={0}\r\n                aria-valuemax={100}\r\n                aria-label={`${row.stars} star reviews`}\r\n              >\r\n                <div\r\n                  className={cn(\"h-full rounded-full\", row.stars >= 4 ? \"bg-amber-300\" : \"bg-muted-foreground/40\")}\r\n                  style={{ width: `${percent}%` }}\r\n                />\r\n              </div>\r\n              <span className=\"text-muted-foreground w-8 text-right tabular-nums\">{percent}%</span>\r\n            </li>\r\n          );\r\n        })}\r\n      </ul>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/rating/rating-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

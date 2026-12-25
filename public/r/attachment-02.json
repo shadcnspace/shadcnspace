@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-02",
+  "title": "Attachment 02 - Image Card",
+  "description": "Image attachment card with a wide photo preview on top, file name and dimensions below, and a remove action over the image",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-02.tsx",
+      "content": "import { X } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n} from \"@/components/ui/attachment\";\r\n\r\nconst ImageAttachmentCard = () => {\r\n  return (\r\n    <Attachment\r\n      orientation=\"vertical\"\r\n      className=\"w-56 has-data-[slot=attachment-content]:w-56\"\r\n    >\r\n      <AttachmentMedia variant=\"image\" className=\"aspect-video\">\r\n        <img\r\n          src=\"https://images.shadcnspace.com/assets/gallery/technology.webp\"\r\n          alt=\"Floating AI chip above a grassy hill under a clear sky\"\r\n        />\r\n      </AttachmentMedia>\r\n      <AttachmentContent>\r\n        <AttachmentTitle>cover-art.jpg</AttachmentTitle>\r\n        <AttachmentDescription>920 KB, 1600x900</AttachmentDescription>\r\n      </AttachmentContent>\r\n      <AttachmentActions>\r\n        <AttachmentAction\r\n          aria-label=\"Remove cover-art.jpg\"\r\n          className=\"bg-background/70 hover:bg-background backdrop-blur-sm cursor-pointer\"\r\n        >\r\n          <X />\r\n        </AttachmentAction>\r\n      </AttachmentActions>\r\n    </Attachment>\r\n  );\r\n};\r\n\r\nexport default ImageAttachmentCard;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

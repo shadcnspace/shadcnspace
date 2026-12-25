@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-05",
+  "title": "Bubble 05 - Reactions",
+  "description": "BubbleReactions anchored bottom-start, bottom-end with an overflow count, and top-start, plus a real quick-action button on a destructive message",
+  "dependencies": [],
+  "registryDependencies": [
+    "bubble",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-05.tsx",
+      "content": "import { Bubble, BubbleContent, BubbleReactions } from \"@/components/ui/bubble\";\r\nimport { Button } from \"@/components/ui/button\";\r\n\r\nconst SENT_BUBBLE_CLASS =\r\n  \"*:data-[slot=bubble-content]:bg-blue-500! *:data-[slot=bubble-content]:text-white!\";\r\n\r\nconst BubbleReactionsDemo = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-8\">\r\n      <Bubble variant=\"secondary\" align=\"start\">\r\n        <BubbleContent>\r\n          I never write tests, ship first, ask questions later.\r\n        </BubbleContent>\r\n        <BubbleReactions\r\n          align=\"start\"\r\n          role=\"img\"\r\n          aria-label=\"Reactions: laughing, fire\"\r\n        >\r\n          <span>😂</span>\r\n          <span>🔥</span>\r\n        </BubbleReactions>\r\n      </Bubble>\r\n\r\n      <Bubble variant=\"secondary\" align=\"start\">\r\n        <BubbleContent>\r\n          Living dangerously. Let me know when it breaks.\r\n        </BubbleContent>\r\n        <BubbleReactions\r\n          role=\"img\"\r\n          aria-label=\"Reactions: eyes, popcorn, and 3 more\"\r\n        >\r\n          <span>👀</span>\r\n          <span>🍿</span>\r\n          <span>+3</span>\r\n        </BubbleReactions>\r\n      </Bubble>\r\n\r\n      <Bubble align=\"end\" className={SENT_BUBBLE_CLASS}>\r\n        <BubbleContent>\r\n          Relax, it&apos;s been running clean for a week now.\r\n        </BubbleContent>\r\n        <BubbleReactions\r\n          side=\"top\"\r\n          align=\"start\"\r\n          role=\"img\"\r\n          aria-label=\"Reaction: party popper\"\r\n        >\r\n          <span>🎉</span>\r\n        </BubbleReactions>\r\n      </Bubble>\r\n\r\n      <Bubble variant=\"destructive\" align=\"start\">\r\n        <BubbleContent>This will wipe the cache, are you sure?</BubbleContent>\r\n        <BubbleReactions align=\"start\">\r\n          <Button size=\"xs\" variant=\"secondary\" className=\"cursor-pointer\">\r\n            Go ahead\r\n          </Button>\r\n        </BubbleReactions>\r\n      </Bubble>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleReactionsDemo;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

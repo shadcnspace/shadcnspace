@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-08",
+  "title": "Bubble 08 - Popover",
+  "description": "Destructive bubble with an info icon inside BubbleReactions, using Popover to surface the underlying error details on demand",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "bubble",
+    "button",
+    "popover"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-08.tsx",
+      "content": "import { InfoIcon } from \"lucide-react\";\r\nimport { Bubble, BubbleContent, BubbleReactions } from \"@/components/ui/bubble\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport {\r\n  Popover,\r\n  PopoverContent,\r\n  PopoverDescription,\r\n  PopoverHeader,\r\n  PopoverTitle,\r\n  PopoverTrigger,\r\n} from \"@/components/ui/popover\";\r\n\r\nconst SENT_BUBBLE_CLASS =\r\n  \"*:data-[slot=bubble-content]:bg-blue-500! *:data-[slot=bubble-content]:text-white!\";\r\n\r\nconst BubblePopoverDemo = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-4 py-12\">\r\n      <Bubble align=\"end\" className={SENT_BUBBLE_CLASS}>\r\n        <BubbleContent>Deploy the staging build.</BubbleContent>\r\n      </Bubble>\r\n      <Bubble variant=\"destructive\">\r\n        <BubbleContent>Deployment failed.</BubbleContent>\r\n        <BubbleReactions>\r\n          <Popover>\r\n            <PopoverTrigger\r\n              render={\r\n                <Button\r\n                  variant=\"ghost\"\r\n                  size=\"icon-xs\"\r\n                  aria-label=\"Show error details\"\r\n                  className=\"aria-expanded:text-destructive cursor-pointer\"\r\n                >\r\n                  <InfoIcon />\r\n                </Button>\r\n              }\r\n            />\r\n            <PopoverContent>\r\n              <PopoverHeader>\r\n                <PopoverTitle className=\"text-sm\">\r\n                  Command failed with exit code 1\r\n                </PopoverTitle>\r\n                <PopoverDescription className=\"text-sm\">\r\n                  Cannot find module &apos;next.config.mjs&apos;\r\n                </PopoverDescription>\r\n              </PopoverHeader>\r\n            </PopoverContent>\r\n          </Popover>\r\n        </BubbleReactions>\r\n      </Bubble>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubblePopoverDemo;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

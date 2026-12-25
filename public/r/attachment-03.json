@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-03",
+  "title": "Attachment 03 - Spreadsheet",
+  "description": "Spreadsheet file attachment with sheet count and file size, a remove action, and a mini table preview inside the card",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-03.tsx",
+      "content": "import { FileSpreadsheet, X } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n} from \"@/components/ui/attachment\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst PREVIEW_ROWS = [\r\n  [\"w-3/5\", \"w-2/5\", \"w-1/2\", \"w-2/5\"],\r\n  [\"w-4/5\", \"w-3/5\", \"w-2/5\", \"w-1/2\"],\r\n  [\"w-3/5\", \"w-1/2\", \"w-3/5\", \"w-1/3\"],\r\n];\r\n\r\nconst SpreadsheetAttachment = () => {\r\n  return (\r\n    <Attachment className=\"w-full max-w-xs\">\r\n      <AttachmentMedia className=\"bg-teal-400/15 text-teal-400\">\r\n        <FileSpreadsheet />\r\n      </AttachmentMedia>\r\n      <AttachmentContent>\r\n        <AttachmentTitle>Budget-FY26.xlsx</AttachmentTitle>\r\n        <AttachmentDescription>3 sheets, 312 KB</AttachmentDescription>\r\n      </AttachmentContent>\r\n      <AttachmentActions>\r\n        <AttachmentAction\r\n          aria-label=\"Remove Budget-FY26.xlsx\"\r\n          className=\"cursor-pointer\"\r\n        >\r\n          <X />\r\n        </AttachmentAction>\r\n      </AttachmentActions>\r\n\r\n      <div\r\n        aria-hidden\r\n        className=\"bg-border grid w-full grid-cols-4 gap-px overflow-hidden rounded-lg border\"\r\n      >\r\n        {PREVIEW_ROWS.map((row, rowIndex) =>\r\n          row.map((width, columnIndex) => (\r\n            <div\r\n              key={`${rowIndex}-${columnIndex}`}\r\n              className={cn(\r\n                \"flex h-5 items-center px-1.5\",\r\n                rowIndex === 0 ? \"bg-teal-400/15\" : \"bg-card\",\r\n              )}\r\n            >\r\n              <span\r\n                className={cn(\r\n                  \"h-1 rounded-full\",\r\n                  width,\r\n                  rowIndex === 0 ? \"bg-teal-400\" : \"bg-muted-foreground/25\",\r\n                )}\r\n              />\r\n            </div>\r\n          )),\r\n        )}\r\n      </div>\r\n    </Attachment>\r\n  );\r\n};\r\n\r\nexport default SpreadsheetAttachment;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

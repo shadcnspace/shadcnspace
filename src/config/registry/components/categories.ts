@@ -544,4 +544,44 @@ export const categories = {
     metaDescription:
       "Explore {count}+ Shadcn Tree View components for React and Next.js. Animated site map, task, workflow, organization, mind map and file explorer trees.",
   },
+  animation: {
+    name: "animation",
+    title: "Animation",
+    metaKeyword: "shadcn animation",
+    metaTitle: "Shadcn Animation Components - Base UI & Radix UI",
+    metaDescription:
+      "Explore Shadcn animation components for React. Interactive, physics-inspired motion effects like draggable page curls, built with Motion and Tailwind CSS.",
+  },
+  attachment: {
+    name: "attachment",
+    title: "Attachment",
+    metaKeyword: "shadcn attachment",
+    metaTitle: "Shadcn Attachment Components - Base UI & Radix UI",
+    metaDescription:
+      "Explore Shadcn Attachment components for files, images, and code with color-tinted file icons, inline data previews, image cards, and remove actions for pending chat uploads. Built with React, Tailwind CSS, Base UI, and Radix UI.",
+  },
+  bubble: {
+    name: "bubble",
+    title: "Bubble",
+    metaKeyword: "shadcn bubble",
+    metaTitle: "Shadcn Bubble Components - Base UI & Radix UI",
+    metaDescription:
+      "Explore Shadcn Bubble components for chat messages, with color and tinted variants, start/end alignment, reactions, and grouped conversation bubbles. Built with React, Tailwind CSS, Base UI, and Radix UI.",
+  },
+  "color-picker": {
+    name: "color-picker",
+    title: "Color Picker",
+    metaKeyword: "shadcn color picker",
+    metaTitle: "Shadcn Color Picker Components for React & Next.js",
+    metaDescription:
+      "Explore Shadcn Color Picker components for React and Next.js. Pick colors with a saturation area, hue and opacity sliders, swatches, Tailwind palettes, gradients, and a contrast checker.",
+  },
+  dots: {
+    name: "dots",
+    title: "Dots",
+    metaKeyword: "shadcn dots",
+    metaTitle: "Shadcn Dots Components - Base UI & Radix UI",
+    metaDescription:
+      "Explore Shadcn Dots components: playful animated dot avatars with different body and eye shapes that blink and look around. Built with React, Tailwind CSS, and Motion.",
+  },
 } as const;

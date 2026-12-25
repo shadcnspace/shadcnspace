@@ -10052,4 +10052,2540 @@ export const components = [
     createdAt: "2026-12-23",
     isNew: true,
   },
+  {
+    name: "accordion-08",
+    title: "Accordion 08 - Onboarding Checklist",
+    description:
+      "A setup checklist accordion with a progress bar, done states, and a mark as done action that opens the next step.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["accordion","button","progress"],
+    files: [
+      {
+        path: "src/components/shadcn-space/accordion/accordion-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/accordion/accordion-08.tsx",
+      },
+    ],
+    category: categories["accordion"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "accordion-09",
+    title: "Accordion 09 - Searchable FAQ",
+    description:
+      "An FAQ accordion with a search field that filters questions, highlights matches, and opens every result.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["accordion","input-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/accordion/accordion-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/accordion/accordion-09.tsx",
+      },
+    ],
+    category: categories["accordion"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "accordion-10",
+    title: "Accordion 10 - Role Permissions",
+    description:
+      "A permissions accordion with a switch per action and an enabled count badge on each section.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["accordion","badge","switch"],
+    files: [
+      {
+        path: "src/components/shadcn-space/accordion/accordion-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/accordion/accordion-10.tsx",
+      },
+    ],
+    category: categories["accordion"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animated-beam-05",
+    title: "Animated Beam 05 - Fan Out",
+    description:
+      "Beams leave one cloud source and land on four devices, each tile flashing on arrival.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/animated-beam/animated-beam-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-beam/animated-beam-05.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animated-beam/animated-beam-05.css",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-beam/animated-beam-05.css",
+      },
+    ],
+    category: categories["animated-beam"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animated-beam-06",
+    title: "Animated Beam 06 - Deploy Pipeline",
+    description:
+      "A commit, build, test, and deploy pipeline where the pulse moves stage by stage and lights each step.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/animated-beam/animated-beam-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-beam/animated-beam-06.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animated-beam/animated-beam-06.css",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-beam/animated-beam-06.css",
+      },
+    ],
+    category: categories["animated-beam"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animated-beam-07",
+    title: "Animated Beam 07 - Request and Response",
+    description:
+      "A client and server pair with a request beam out and a response beam back on curved paths.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/animated-beam/animated-beam-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-beam/animated-beam-07.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animated-beam/animated-beam-07.css",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-beam/animated-beam-07.css",
+      },
+    ],
+    category: categories["animated-beam"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animated-list-04",
+    title: "Animated List 04 - Live Transactions",
+    description:
+      "A live transaction feed where new payments, costs, and refunds spring in at the top.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/animated-list/animated-list-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-list/animated-list-04.tsx",
+      },
+    ],
+    category: categories["animated-list"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animated-list-05",
+    title: "Animated List 05 - Assistant Chat",
+    description:
+      "A chat that plays back a conversation with typing dots and spring animated message bubbles.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/animated-list/animated-list-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-list/animated-list-05.tsx",
+      },
+    ],
+    category: categories["animated-list"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animated-list-06",
+    title: "Animated List 06 - Animated Todo",
+    description:
+      "A todo list with animated add, complete, reorder, and delete transitions.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: ["button","input"],
+    files: [
+      {
+        path: "src/components/shadcn-space/animated-list/animated-list-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animated-list/animated-list-06.tsx",
+      },
+    ],
+    category: categories["animated-list"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "animation-01",
+    title: "Animation 01 - Book Page Curl",
+    description:
+      "A single book with a realistic page-curl: drag the cover with mouse or touch and it peels from the bottom corner along a live fold line, flipping open to reveal the first page.",
+    type: "registry:component",
+    registryDependencies: [],
+    dependencies: ["motion"],
+    files: [
+      {
+        path: "src/components/shadcn-space/animation/animation-01.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animation/animation-01.tsx",
+      },
+    ],
+    category: categories["animation"],
+    isAnimate: true,
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "apple-dock-01",
+    title: "Apple Dock 01 - Tooltips and Open Apps",
+    description:
+      "A magnifying dock with hover labels and running indicators you toggle by clicking an app.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/apple-dock/apple-dock-01.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/apple-dock/apple-dock-01.tsx",
+      },
+    ],
+    category: categories["apple-dock"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "apple-dock-02",
+    title: "Apple Dock 02 - Vertical Side Dock",
+    description:
+      "A vertical side dock that magnifies along the Y axis, with side labels and an active page.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/apple-dock/apple-dock-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/apple-dock/apple-dock-02.tsx",
+      },
+    ],
+    category: categories["apple-dock"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "apple-dock-03",
+    title: "Apple Dock 03 - Launch Bounce and Badges",
+    description:
+      "A dock with notification badges, a group divider, and a bounce when you launch an app.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/apple-dock/apple-dock-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/apple-dock/apple-dock-03.tsx",
+      },
+    ],
+    category: categories["apple-dock"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-01",
+    title: "Attachment 01 - Code File",
+    description:
+      "Code file attachment with a tinted icon tile and a remove action, suited to a pending attachment in a chat composer",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-01.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-01.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-02",
+    title: "Attachment 02 - Image Card",
+    description:
+      "Image attachment card with a wide photo preview on top, file name and dimensions below, and a remove action over the image",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-02.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-03",
+    title: "Attachment 03 - Spreadsheet",
+    description:
+      "Spreadsheet file attachment with sheet count and file size, a remove action, and a mini table preview inside the card",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-03.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-04",
+    title: "Attachment 04 - Idle",
+    description:
+      "File attachment in the idle state, with the primitive's built-in dashed border, a ready-to-upload message, and an upload action",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-04.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-05",
+    title: "Attachment 05 - Uploading",
+    description:
+      "File attachment in the uploading state, with a spinner in place of the file icon, a shimmering title, and a cancel action",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment", "spinner"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-05.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-06",
+    title: "Attachment 06 - Error",
+    description:
+      "File attachment in the error state, with an alert icon, a failure message, and a retry action, using the primitive's built-in destructive styling",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-06.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-07",
+    title: "Attachment 07 - Uploaded",
+    description:
+      "File attachment in the done state, with a checkmark icon, the final file size, and a remove action",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-07.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-08",
+    title: "Attachment 08 - Group",
+    description:
+      "Horizontally scrolling row of mixed attachments, an image thumbnail alongside spreadsheet, document, and archive file cards, each with a remove action",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-08.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "attachment-09",
+    title: "Attachment 09 - With Trigger",
+    description:
+      "File attachment whose whole surface opens a preview dialog via AttachmentTrigger, with a remove action that stays independently clickable above it",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["attachment", "dialog"],
+    files: [
+      {
+        path: "src/components/shadcn-space/attachment/attachment-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/attachment/attachment-09.tsx",
+      },
+    ],
+    category: categories["attachment"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "badge-14",
+    title: "Badge 14 - Live Status Dots",
+    description:
+      "Status badges with pulsing dots for live and deploying states, shown in a deployments list.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["badge"],
+    files: [
+      {
+        path: "src/components/shadcn-space/badge/badge-14.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/badge/badge-14.tsx",
+      },
+    ],
+    category: categories["badge"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "badge-15",
+    title: "Badge 15 - Trend Change",
+    description:
+      "Metric cards with up, down, and flat trend badges that know when a lower number is better.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge"],
+    files: [
+      {
+        path: "src/components/shadcn-space/badge/badge-15.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/badge/badge-15.tsx",
+      },
+    ],
+    category: categories["badge"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "badge-16",
+    title: "Badge 16 - Icon Count Indicator",
+    description:
+      "Icon buttons with count badges that cap at 99+, a dot indicator, and click to clear.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge","button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/badge/badge-16.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/badge/badge-16.tsx",
+      },
+    ],
+    category: categories["badge"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "breadcrumb-07",
+    title: "Breadcrumb 07 - Team and Project Switcher",
+    description:
+      "A breadcrumb where the team and project segments open dropdown menus to switch context.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["breadcrumb","dropdown-menu"],
+    files: [
+      {
+        path: "src/components/shadcn-space/breadcrumb/breadcrumb-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/breadcrumb/breadcrumb-07.tsx",
+      },
+    ],
+    category: categories["breadcrumb"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "breadcrumb-08",
+    title: "Breadcrumb 08 - File Path with Copy",
+    description:
+      "A monospace file path breadcrumb with folder and file icons and a copy path button.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["breadcrumb","button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/breadcrumb/breadcrumb-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/breadcrumb/breadcrumb-08.tsx",
+      },
+    ],
+    category: categories["breadcrumb"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "breadcrumb-09",
+    title: "Breadcrumb 09 - Checkout Steps",
+    description:
+      "A checkout step breadcrumb with completed, current, and upcoming states plus back and continue buttons.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["breadcrumb","button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/breadcrumb/breadcrumb-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/breadcrumb/breadcrumb-09.tsx",
+      },
+    ],
+    category: categories["breadcrumb"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-01",
+    title: "Bubble 01 - Variants",
+    description:
+      "All seven Bubble color variants stacked for comparison: default, secondary, muted, tinted, outline, ghost, and destructive",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["bubble"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-01.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-01.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-02",
+    title: "Bubble 02 - Alignment",
+    description:
+      "Two-sided chat exchange showing align start for received messages and align end for sent replies",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["bubble"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-02.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-03",
+    title: "Bubble 03 - Bubble Group",
+    description:
+      "A back-and-forth exchange where a burst of three consecutive sent messages is wrapped in BubbleGroup, with a reaction on the last one",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["bubble"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-03.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-04",
+    title: "Bubble 04 - Links & Buttons",
+    description:
+      "Interactive bubbles rendered as a real button and a real link via BubbleContent's render prop, for quick actions and reference links in a chat",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["bubble"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-04.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-05",
+    title: "Bubble 05 - Reactions",
+    description:
+      "BubbleReactions anchored bottom-start, bottom-end with an overflow count, and top-start, plus a real quick-action button on a destructive message",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["bubble", "button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-05.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-06",
+    title: "Bubble 06 - Show More",
+    description:
+      "Long bubble content truncated to a character preview, expanding to the full message behind a Collapsible Show more and Show less trigger",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["bubble", "button", "collapsible"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-06.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-07",
+    title: "Bubble 07 - Tooltip",
+    description:
+      "Sent message with a read-receipt icon inside BubbleReactions, using Tooltip to reveal when the message was seen",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["bubble", "button", "tooltip"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-07.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "bubble-08",
+    title: "Bubble 08 - Popover",
+    description:
+      "Destructive bubble with an info icon inside BubbleReactions, using Popover to surface the underlying error details on demand",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["bubble", "button", "popover"],
+    files: [
+      {
+        path: "src/components/shadcn-space/bubble/bubble-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/bubble/bubble-08.tsx",
+      },
+    ],
+    category: categories["bubble"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "button-44",
+    title: "Button 44 - Paper Dart Send",
+    description:
+      "A send button whose sheet folds into a paper dart and flies off with speed lines before showing Sent.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/button/button-44.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/button/button-44.tsx",
+      },
+    ],
+    category: categories["button"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "button-45",
+    title: "Button 45 - Download Progress",
+    description:
+      "A download button that fills with progress, can be cancelled, and confirms when saved.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/button/button-45.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/button/button-45.tsx",
+      },
+    ],
+    category: categories["button"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "button-46",
+    title: "Button 46 - Trash Can Delete",
+    description:
+      "A delete button whose trash can lid swings open like a door, swallows each letter of the label, then shuts and leaves a round icon button.",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/button/button-46.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/button/button-46.tsx",
+      },
+    ],
+    category: categories["button"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "card-23",
+    title: "Card 23 - Ecommerce Product Rating Card",
+    description:
+      "An Ecommerce product card with size selection, wishlist, and add to cart functionality.",
+    type: "registry:component",
+    registryDependencies: ["card", "button"],
+    dependencies: ["lucide-react"],
+    files: [
+      {
+        path: "src/components/shadcn-space/card/card-23.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/card/card-23.tsx",
+      },
+    ],
+    category: categories["card"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "card-24",
+    title: "Card 24 - Music Player",
+    description:
+      "A swipeable, auto-cycling music player card stack with spinning vinyl cover art, ambient gradients, a live equalizer and progress bar, playback controls with real audio that changes with each card, and favorites.",
+    type: "registry:component",
+    registryDependencies: ["card", "badge", "button"],
+    dependencies: ["lucide-react", "motion"],
+    files: [
+      {
+        path: "src/components/shadcn-space/card/card-24.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/card/card-24.tsx",
+      },
+    ],
+    category: categories["card"],
+    isAnimate: true,
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "card-25",
+    title: "Card 25 - Notification",
+    description:
+      "A live notification stack where new alerts drop in from the top and compress older ones into a pile, fanning out into a full list on hover with swipe-to-dismiss, unread counts, and clear all.",
+    type: "registry:component",
+    registryDependencies: ["card", "badge", "button"],
+    dependencies: ["lucide-react", "motion"],
+    files: [
+      {
+        path: "src/components/shadcn-space/card/card-25.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/card/card-25.tsx",
+      },
+    ],
+    category: categories["card"],
+    isAnimate: true,
+
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "card-26",
+    title: "Card 26 - Rotating Card Ring",
+    description:
+      "A ring of image cards that slowly rotates along an arc, with hover lift and a pause control.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/card/card-26.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/card/card-26.tsx",
+      },
+    ],
+    category: categories["card"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "card-27",
+    title: "Card 27 - Swipe Card Stack",
+    description:
+      "A draggable card stack you swipe left or right, with like and pass stamps and button controls.",
+    type: "registry:component",
+    dependencies: ["lucide-react","motion"],
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/card/card-27.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/card/card-27.tsx",
+      },
+    ],
+    category: categories["card"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "card-28",
+    title: "Card 28 - Expanding Panels Gallery",
+    description:
+      "Image panels that expand on hover or focus to reveal the title, with vertical labels when collapsed.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/card/card-28.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/card/card-28.tsx",
+      },
+    ],
+    category: categories["card"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "checkbox-16",
+    title: "Checkbox 16 - Checkbox with avatar and group",
+    description: "Checkbox component",
+    type: "registry:component",
+    registryDependencies: ["checkbox", "avatar", "field", "button"],
+    dependencies: ["lucide-react"],
+    files: [
+      {
+        path: "src/components/shadcn-space/checkbox/checkbox-16.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/checkbox/checkbox-16.tsx",
+      },
+    ],
+    category: categories["checkbox"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-01",
+    title: "Color Picker 01 - Full Picker",
+    description:
+      "Color picker card with a saturation area, eyedropper, hue and opacity sliders, HEX, RGB, HSL, HSB and OKLCH inputs, and saved swatches",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-01.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-01.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-02",
+    title: "Color Picker 02 - Minimal Picker",
+    description:
+      "Compact color picker with a preview swatch, eyedropper, hue and opacity sliders, and a color format input",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-02.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-03",
+    title: "Color Picker 03 - Swatch Grid",
+    description:
+      "Swatch color picker with a large preview, a preset color grid, and a custom hex input",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "label", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-03.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-04",
+    title: "Color Picker 04 - Brand Swatches",
+    description:
+      "Brand color picker built from the Tailwind CSS palette with a family grid, shade strip, and class name preview",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-04.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/tailwind-palette.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/tailwind-palette.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-05",
+    title: "Color Picker 05 - Gray Swatches",
+    description:
+      "Gray scale picker that switches between Slate, Gray, Zinc, Neutral, and Stone with every shade from 50 to 950",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select", "toggle-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-05.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/tailwind-palette.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/tailwind-palette.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-06",
+    title: "Color Picker 06 - Saved Swatches Small",
+    description:
+      "Small saved swatches row with a popover to add new colors and a saved color limit",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "popover", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-06.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-07",
+    title: "Color Picker 07 - Saved Swatches Medium",
+    description:
+      "Medium saved swatches with names, hex labels, remove buttons, and a hex input to add colors",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "popover", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-07.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-08",
+    title: "Color Picker 08 - Hue Slider",
+    description:
+      "Standalone hue slider across the full color spectrum with a live swatch preview and degree value",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-08.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-09",
+    title: "Color Picker 09 - Transparency Slider",
+    description:
+      "Standalone opacity slider over a checkered background with a live swatch preview and rgba output",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-09.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-10",
+    title: "Color Picker 10 - Palette Picker",
+    description:
+      "Full Tailwind CSS palette grid with an opacity slider and a class name output like blue-500/60",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "scroll-area", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-10.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/tailwind-palette.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/tailwind-palette.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-11",
+    title: "Color Picker 11 - Input Field",
+    description:
+      "Form field with a swatch trigger that opens a full color picker popover next to an editable hex input",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "label", "popover", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-11.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-11.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-12",
+    title: "Color Picker 12 - Gradient Picker",
+    description:
+      "Linear gradient builder with two color stops, a swap action, an angle slider, and copy to CSS",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "select", "slider"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-12.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-12.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "color-picker-13",
+    title: "Color Picker 13 - Contrast Checker",
+    description:
+      "WCAG contrast checker with text and background color pickers, a live preview, ratio, and AA and AAA results",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge", "button", "input", "popover", "select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/color-picker/color-picker-13.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-picker-13.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/color-primitives.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/color-picker/color-primitives.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/color-picker/lib/color-utils.ts",
+        type: "registry:lib",
+        target: "components/shadcn-space/color-picker/lib/color-utils.ts",
+      },
+    ],
+    category: categories["color-picker"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "combobox-08",
+    title: "Combobox 08 - Assignee Picker",
+    description:
+      "A searchable assignee combobox with initials avatars, roles, and an unassigned option.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["avatar","button","command","popover"],
+    files: [
+      {
+        path: "src/components/shadcn-space/combobox/combobox-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/combobox/combobox-08.tsx",
+      },
+    ],
+    category: categories["combobox"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "combobox-09",
+    title: "Combobox 09 - Tag Multi Select",
+    description:
+      "A multi select tag combobox with colored dots, a selection limit, and removable badges.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge","button","command","popover"],
+    files: [
+      {
+        path: "src/components/shadcn-space/combobox/combobox-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/combobox/combobox-09.tsx",
+      },
+    ],
+    category: categories["combobox"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "combobox-10",
+    title: "Combobox 10 - Phone Country Code",
+    description:
+      "A phone number input with a searchable country code combobox showing flags and dial codes.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button","command","input","label","popover"],
+    files: [
+      {
+        path: "src/components/shadcn-space/combobox/combobox-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/combobox/combobox-10.tsx",
+      },
+    ],
+    category: categories["combobox"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-01",
+    title: "Dots 01 - Flower",
+    description:
+      "Flower shaped dot with chevron eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-01.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-01.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-02",
+    title: "Dots 02 - Eared Blob",
+    description:
+      "Blob with little ears and round eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-02.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-03",
+    title: "Dots 03 - Scalloped",
+    description:
+      "Scalloped dot with caret eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-03.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-04",
+    title: "Dots 04 - Teardrop",
+    description:
+      "Teardrop dot with tall oval eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-04.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-05",
+    title: "Dots 05 - Diamond",
+    description:
+      "Rounded diamond dot with tiny eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-05.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-06",
+    title: "Dots 06 - Triangle",
+    description:
+      "Rounded triangle dot with plus sign eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-06.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-07",
+    title: "Dots 07 - Clover",
+    description:
+      "Four lobed clover dot with smiling eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-07.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-08",
+    title: "Dots 08 - Squircle",
+    description:
+      "Rounded square dot with wide set tiny eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-08.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-09",
+    title: "Dots 09 - Hexagon",
+    description:
+      "Rounded hexagon dot with chevron eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-09.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-10",
+    title: "Dots 10 - Circle",
+    description:
+      "Round dot with dash eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-10.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-11",
+    title: "Dots 11 - Cloud",
+    description:
+      "Cloud dot with tall oval eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-11.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-11.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "dots-12",
+    title: "Dots 12 - Pebble",
+    description:
+      "Pebble shaped dot with round eyes that blink and look around",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/dots/dots-12.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/dots/dots-12.tsx",
+      },
+    ],
+    category: categories["dots"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "field-05",
+    title: "Field 05 - Public Profile Form",
+    description:
+      "A profile form with avatar actions, username availability check, and a bio character counter.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["avatar","button","field","input","input-group","textarea"],
+    files: [
+      {
+        path: "src/components/shadcn-space/field/field-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/field/field-05.tsx",
+      },
+    ],
+    category: categories["field"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "field-06",
+    title: "Field 06 - Password Strength",
+    description:
+      "A password field with a show toggle, four step strength meter, and live requirement checklist.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["field","input-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/field/field-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/field/field-06.tsx",
+      },
+    ],
+    category: categories["field"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "field-07",
+    title: "Field 07 - Payment Details",
+    description:
+      "A card payment form with formatted card number, expiry, and CVC fields plus a save card option.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button","checkbox","field","input","input-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/field/field-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/field/field-07.tsx",
+      },
+    ],
+    category: categories["field"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "file-upload-08",
+    title: "File Upload 08 - Crop & Preview Editor",
+    description: "File Upload component",
+    type: "registry:component",
+    registryDependencies: ["button", "card", "slider"],
+    dependencies: ["lucide-react", "react-dropzone"],
+    files: [
+      {
+        path: "src/components/shadcn-space/file-upload/file-upload-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/file-upload/file-upload-08.tsx",
+      },
+    ],
+    category: categories["file-upload"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-group-03",
+    title: "Input Group 03 - URL Slug with Copy",
+    description:
+      "A URL input with a fixed domain prefix, slug cleanup, and a copy to clipboard button.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["input-group","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-group/input-group-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-group/input-group-03.tsx",
+      },
+    ],
+    category: categories["input-group"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-group-04",
+    title: "Input Group 04 - Search with Shortcut",
+    description:
+      "A search input with a keyboard shortcut hint that turns into a clear button while typing.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["input-group","kbd"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-group/input-group-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-group/input-group-04.tsx",
+      },
+    ],
+    category: categories["input-group"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-group-05",
+    title: "Input Group 05 - Amount Stepper",
+    description:
+      "A currency amount input with plus and minus steppers, limits, and quick preset buttons.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["input-group","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-group/input-group-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-group/input-group-05.tsx",
+      },
+    ],
+    category: categories["input-group"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-mask-04",
+    title: "Input Mask 04 - Phone Number",
+    description:
+      "A US phone number mask with a country prefix and a digits remaining hint.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-mask/input-mask-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-mask/input-mask-04.tsx",
+      },
+    ],
+    category: categories["input-mask"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-mask-05",
+    title: "Input Mask 05 - Date of Birth",
+    description:
+      "A DD / MM / YYYY mask that checks for real dates, future dates, and a minimum age.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-mask/input-mask-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-mask/input-mask-05.tsx",
+      },
+    ],
+    category: categories["input-mask"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-mask-06",
+    title: "Input Mask 06 - IBAN",
+    description:
+      "An IBAN mask that groups characters, detects the country, and validates the checksum.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-mask/input-mask-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-mask/input-mask-06.tsx",
+      },
+    ],
+    category: categories["input-mask"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-otp-10",
+    title: "Input OTP 11 - Email Verification with Resend",
+    description:
+      "An email verification card with six separate OTP boxes and a resend countdown timer.",
+    type: "registry:component",
+    dependencies: ["lucide-react","input-otp"],
+    registryDependencies: ["input-otp","button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-otp/input-otp-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-otp/input-otp-10.tsx",
+      },
+    ],
+    category: categories["input-otp"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-otp-11",
+    title: "Input OTP 12 - Auto Verify Status",
+    description:
+      "An OTP input that verifies on completion and shows checking, success, and error states.",
+    type: "registry:component",
+    dependencies: ["lucide-react","input-otp"],
+    registryDependencies: ["input-otp","spinner"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-otp/input-otp-11.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-otp/input-otp-11.tsx",
+      },
+    ],
+    category: categories["input-otp"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "input-otp-12",
+    title: "Input OTP 13 - Masked PIN",
+    description:
+      "A four digit PIN input with masked dots, a show and hide toggle, and an unlock button.",
+    type: "registry:component",
+    dependencies: ["lucide-react","input-otp"],
+    registryDependencies: ["input-otp","button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/input-otp/input-otp-12.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/input-otp/input-otp-12.tsx",
+      },
+    ],
+    category: categories["input-otp"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "kbd-06",
+    title: "KBD 06 - Shortcut Cheat Sheet",
+    description:
+      "A grouped keyboard shortcut reference with key combos and then sequences.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["kbd"],
+    files: [
+      {
+        path: "src/components/shadcn-space/kbd/kbd-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/kbd/kbd-06.tsx",
+      },
+    ],
+    category: categories["kbd"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "kbd-07",
+    title: "KBD 07 - Live Key Press Viewer",
+    description:
+      "A live viewer that lights up held modifier keys and shows the combination you press.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["kbd"],
+    files: [
+      {
+        path: "src/components/shadcn-space/kbd/kbd-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/kbd/kbd-07.tsx",
+      },
+    ],
+    category: categories["kbd"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "kbd-08",
+    title: "KBD 08 - Menu with OS Shortcuts",
+    description:
+      "An action menu with shortcut hints that switch between macOS symbols and Windows key names.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["kbd"],
+    files: [
+      {
+        path: "src/components/shadcn-space/kbd/kbd-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/kbd/kbd-08.tsx",
+      },
+    ],
+    category: categories["kbd"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "label-07",
+    title: "Label 07 - Required and Optional",
+    description:
+      "Labels that mark a required field with an accessible asterisk and an optional field with a hint.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/label/label-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/label/label-07.tsx",
+      },
+    ],
+    category: categories["label"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "label-08",
+    title: "Label 08 - With Character Counter",
+    description:
+      "A label row with a remaining character count and a progress bar under the input.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/label/label-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/label/label-08.tsx",
+      },
+    ],
+    category: categories["label"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "label-09",
+    title: "Label 09 - With Inline Link",
+    description:
+      "A sign in form where the password label carries a forgot password link on the right.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/label/label-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/label/label-09.tsx",
+      },
+    ],
+    category: categories["label"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "marquee-06",
+    title: "Marquee 06 - Integrations Rows",
+    description:
+      "Two opposite scrolling rows of integration tiles with faded edges.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/marquee/marquee-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/marquee/marquee-06.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animations/marquee.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animations/marquee.tsx",
+      },
+    ],
+    category: categories["marquee"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "marquee-07",
+    title: "Marquee 07 - Announcement Ticker",
+    description:
+      "A slim announcement bar with a label and linked updates that pause on hover.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/marquee/marquee-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/marquee/marquee-07.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animations/marquee.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animations/marquee.tsx",
+      },
+    ],
+    category: categories["marquee"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "marquee-08",
+    title: "Marquee 08 - Tag Cloud Rows",
+    description:
+      "Three rows of tag pills scrolling at different speeds and directions.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/marquee/marquee-08.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/marquee/marquee-08.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animations/marquee.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animations/marquee.tsx",
+      },
+    ],
+    category: categories["marquee"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "orbiting-circles-01",
+    title: "Orbiting Circles 01 - Spotlight",
+    description:
+      "Feature icons orbit a center panel that auto-cycles, glowing the orbiting node currently in the spotlight",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    files: [
+      {
+        path: "src/components/shadcn-space/orbiting-circles/orbiting-circles-01.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/orbiting-circles/orbiting-circles-01.tsx",
+      },
+    ],
+    category: categories["orbiting-circles"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "orbiting-circles-02",
+    title: "Orbiting Circles 02 - Stack Reveal",
+    description:
+      "Icons sit stacked at the center of two dashed circles, revealing an overflow badge, then spread onto their rings and spin in opposite directions on hover",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    files: [
+      {
+        path: "src/components/shadcn-space/orbiting-circles/orbiting-circles-02.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/orbiting-circles/orbiting-circles-02.tsx",
+      },
+    ],
+    category: categories["orbiting-circles"],
+
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "questionnaire-02",
+    title: "Questionnaire 02 - Workspace Onboarding",
+    description:
+      "An onboarding survey with single and multiple choice steps, a text answer, and a summary.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button","questionnaire"],
+    files: [
+      {
+        path: "src/components/shadcn-space/questionnaire/questionnaire-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/questionnaire/questionnaire-02.tsx",
+      },
+    ],
+    category: categories["questionnaire"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "questionnaire-03",
+    title: "Questionnaire 03 - NPS Survey",
+    description:
+      "A 0 to 10 recommendation survey with a follow up question and promoter result.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button","questionnaire"],
+    files: [
+      {
+        path: "src/components/shadcn-space/questionnaire/questionnaire-03.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/questionnaire/questionnaire-03.tsx",
+      },
+    ],
+    category: categories["questionnaire"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "questionnaire-04",
+    title: "Questionnaire 04 - Plan Finder Quiz",
+    description:
+      "A three question quiz that tallies answers and recommends the best matching plan.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge","button","questionnaire"],
+    files: [
+      {
+        path: "src/components/shadcn-space/questionnaire/questionnaire-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/questionnaire/questionnaire-04.tsx",
+      },
+    ],
+    category: categories["questionnaire"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "radio-group-09",
+    title: "Radio Group 09 - Delivery Method Cards",
+    description:
+      "Radio cards for choosing a delivery method, each with an icon, delivery estimate, and price.",
+    type: "registry:component",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["radio-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/radio-group/radio-group-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/radio-group/radio-group-09.tsx",
+      },
+    ],
+    category: categories["radio-group"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "radio-group-10",
+    title: "Radio Group 10 - Billing Period Segmented",
+    description:
+      "A segmented radio group for monthly or yearly billing with a savings badge and live price.",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: ["radio-group","badge"],
+    files: [
+      {
+        path: "src/components/shadcn-space/radio-group/radio-group-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/radio-group/radio-group-10.tsx",
+      },
+    ],
+    category: categories["radio-group"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "radio-group-11",
+    title: "Radio Group 11 - Product Color and Size",
+    description:
+      "Product variant pickers with color swatch radios and size radios that show low stock and sold out sizes.",
+    type: "registry:component",
+    dependencies: ["motion"],
+    registryDependencies: ["radio-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/radio-group/radio-group-11.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/radio-group/radio-group-11.tsx",
+      },
+    ],
+    category: categories["radio-group"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "rating-05",
+    title: "Rating 05 - Review Summary",
+    description:
+      "A review summary with an average score, partial star fill, and a five row breakdown.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: [],
+    files: [
+      {
+        path: "src/components/shadcn-space/rating/rating-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/rating/rating-05.tsx",
+      },
+    ],
+    category: categories["rating"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "rating-06",
+    title: "Rating 06 - Helpful Feedback",
+    description:
+      "A thumbs up and down page feedback widget with reason chips and an optional comment.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button","textarea"],
+    files: [
+      {
+        path: "src/components/shadcn-space/rating/rating-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/rating/rating-06.tsx",
+      },
+    ],
+    category: categories["rating"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "rating-07",
+    title: "Rating 07 - Multi Criteria Rating",
+    description:
+      "An order review card with separate star ratings per criterion and a live overall score.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button"],
+    files: [
+      {
+        path: "src/components/shadcn-space/rating/rating-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/rating/rating-07.tsx",
+      },
+    ],
+    category: categories["rating"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "resizable-05",
+    title: "Resizable 05 - Collapsible Sidebar",
+    description:
+      "A resizable layout whose sidebar collapses to icons by dragging or with a toggle button.",
+    type: "registry:component",
+    dependencies: ["lucide-react","react-resizable-panels"],
+    registryDependencies: ["button","resizable"],
+    files: [
+      {
+        path: "src/components/shadcn-space/resizable/resizable-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/resizable/resizable-05.tsx",
+      },
+    ],
+    category: categories["resizable"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "resizable-06",
+    title: "Resizable 06 - Editor and Preview",
+    description:
+      "A code editor and live preview split with a percentage readout for each side.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["resizable"],
+    files: [
+      {
+        path: "src/components/shadcn-space/resizable/resizable-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/resizable/resizable-06.tsx",
+      },
+    ],
+    category: categories["resizable"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "resizable-07",
+    title: "Resizable 07 - Three Pane Mail",
+    description:
+      "A three pane mail layout with folders, message list, and reading pane, each with size limits.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["avatar","resizable"],
+    files: [
+      {
+        path: "src/components/shadcn-space/resizable/resizable-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/resizable/resizable-07.tsx",
+      },
+    ],
+    category: categories["resizable"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "scroll-area-04",
+    title: "Scroll Area 04 - Animated Notification Feed",
+    description:
+      "A notification feed with staggered motion entrance animations, hover micro-interactions, and a scroll-linked progress bar, built with ScrollArea and motion/react.",
+    type: "registry:component",
+    registryDependencies: ["scroll-area"],
+    dependencies: ["motion", "lucide-react"],
+    files: [
+      {
+        path: "src/components/shadcn-space/scroll-area/scroll-area-04.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/scroll-area/scroll-area-04.tsx",
+      },
+    ],
+    category: categories["scroll-area"],
+    isAnimate: true,
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "scroll-area-05",
+    title: "Scroll Area 05 - Horizontal Filter Chips",
+    description:
+      "A horizontally scrolling row of filter chips that filters the list below it.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["scroll-area"],
+    files: [
+      {
+        path: "src/components/shadcn-space/scroll-area/scroll-area-05.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/scroll-area/scroll-area-05.tsx",
+      },
+    ],
+    category: categories["scroll-area"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "scroll-area-06",
+    title: "Scroll Area 06 - Read to Accept Terms",
+    description:
+      "A terms panel that tracks reading progress and enables Accept once you scroll to the end.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["button","scroll-area"],
+    files: [
+      {
+        path: "src/components/shadcn-space/scroll-area/scroll-area-06.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/scroll-area/scroll-area-06.tsx",
+      },
+    ],
+    category: categories["scroll-area"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "scroll-area-07",
+    title: "Scroll Area 07 - Sticky Header Table",
+    description:
+      "An invoice table that scrolls in both directions with a sticky header row.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["badge","scroll-area"],
+    files: [
+      {
+        path: "src/components/shadcn-space/scroll-area/scroll-area-07.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/scroll-area/scroll-area-07.tsx",
+      },
+    ],
+    category: categories["scroll-area"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "select-13",
+    title: "Select 13 - Currency Amount Select",
+    description:
+      "A currency select attached to an amount input, with symbol badges and currency names.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["select","input","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/select/select-13.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/select/select-13.tsx",
+      },
+    ],
+    category: categories["select"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "select-14",
+    title: "Select 14 - Inline Sentence Select",
+    description:
+      "Ghost select triggers placed inside a sentence for natural language notification settings.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["select"],
+    files: [
+      {
+        path: "src/components/shadcn-space/select/select-14.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/select/select-14.tsx",
+      },
+    ],
+    category: categories["select"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "select-15",
+    title: "Select 15 - Grouped Model Select",
+    description:
+      "A grouped select for choosing a model, with icons, two line descriptions, and status badges.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["select","badge","label"],
+    files: [
+      {
+        path: "src/components/shadcn-space/select/select-15.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/select/select-15.tsx",
+      },
+    ],
+    category: categories["select"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "separator-09",
+    title: "Separator 09 - Animated Pulse Release",
+    description:
+      "Static dashed horizontal separator with a one-time pulse that releases from the center outward and fades when scrolled into view, animated using motion/react",
+    type: "registry:component",
+    registryDependencies: ["separator"],
+    dependencies: ["motion"],
+    files: [
+      {
+        path: "src/components/shadcn-space/separator/separator-09.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/separator/separator-09.tsx",
+      },
+    ],
+    category: categories["separator"],
+    isAnimate: true,
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "separator-10",
+    title: "Separator 10 - Stats Row",
+    description:
+      "A stats row divided by vertical separators between each metric.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["separator"],
+    files: [
+      {
+        path: "src/components/shadcn-space/separator/separator-10.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/separator/separator-10.tsx",
+      },
+    ],
+    category: categories["separator"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "separator-11",
+    title: "Separator 11 - Or Continue With",
+    description:
+      "A sign in card with social buttons and an or continue with email separator.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["button","input","label","separator"],
+    files: [
+      {
+        path: "src/components/shadcn-space/separator/separator-11.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/separator/separator-11.tsx",
+      },
+    ],
+    category: categories["separator"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "separator-12",
+    title: "Separator 12 - Chat Day Dividers",
+    description:
+      "A message feed with day separators and a highlighted new messages divider.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["avatar","separator"],
+    files: [
+      {
+        path: "src/components/shadcn-space/separator/separator-12.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/separator/separator-12.tsx",
+      },
+    ],
+    category: categories["separator"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "tabs-20",
+    title: "Tabs 20 - Chart Time Range",
+    description:
+      "Segmented tabs that switch an SVG area chart between 1D, 1W, 1M, and 1Y with live change.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["tabs"],
+    files: [
+      {
+        path: "src/components/shadcn-space/tabs/tabs-20.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/tabs/tabs-20.tsx",
+      },
+    ],
+    category: categories["tabs"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "tabs-21",
+    title: "Tabs 21 - Preview and Code",
+    description:
+      "Docs style Preview and Code tabs with a file name header and a copy button.",
+    type: "registry:component",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button","tabs"],
+    files: [
+      {
+        path: "src/components/shadcn-space/tabs/tabs-21.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/tabs/tabs-21.tsx",
+      },
+    ],
+    category: categories["tabs"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
+  {
+    name: "tabs-22",
+    title: "Tabs 22 - Metric Card Tabs",
+    description:
+      "Large metric cards act as tab triggers and swap the monthly bar chart below.",
+    type: "registry:component",
+    dependencies: [],
+    registryDependencies: ["tabs"],
+    files: [
+      {
+        path: "src/components/shadcn-space/tabs/tabs-22.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/tabs/tabs-22.tsx",
+      },
+    ],
+    category: categories["tabs"],
+    createdAt: "2026-12-25",
+    isNew: true,
+  },
 ];

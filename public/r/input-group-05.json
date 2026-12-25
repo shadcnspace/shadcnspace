@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-group-05",
+  "title": "Input Group 05 - Amount Stepper",
+  "description": "A currency amount input with plus and minus steppers, limits, and quick preset buttons.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input-group",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-group/input-group-05.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { MinusIcon, PlusIcon } from \"lucide-react\";\r\nimport { Label } from \"@/components/ui/label\";\r\nimport {\r\n  InputGroup,\r\n  InputGroupAddon,\r\n  InputGroupButton,\r\n  InputGroupInput,\r\n  InputGroupText,\r\n} from \"@/components/ui/input-group\";\r\n\r\nconst MIN = 5;\r\nconst MAX = 500;\r\nconst STEP = 5;\r\nconst presets = [10, 25, 50, 100];\r\n\r\nexport default function InputGroup05() {\r\n  const [amount, setAmount] = useState(25);\r\n\r\n  const set = (value: number) =>\r\n    setAmount(Math.min(MAX, Math.max(MIN, Number.isFinite(value) ? value : MIN)));\r\n\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-xs flex-col gap-3 rounded-xl border border-border p-5\">\r\n      <Label htmlFor=\"input-group-05-amount\">Monthly budget</Label>\r\n      <InputGroup className=\"h-11\">\r\n        <InputGroupAddon>\r\n          <InputGroupButton\r\n            size=\"icon-sm\"\r\n            variant=\"outline\"\r\n            onClick={() => set(amount - STEP)}\r\n            disabled={amount <= MIN}\r\n            aria-label=\"Decrease by 5\"\r\n            className=\"cursor-pointer\"\r\n          >\r\n            <MinusIcon />\r\n          </InputGroupButton>\r\n        </InputGroupAddon>\r\n        <InputGroupText className=\"text-foreground pl-2 text-base\">$</InputGroupText>\r\n        <InputGroupInput\r\n          id=\"input-group-05-amount\"\r\n          inputMode=\"numeric\"\r\n          value={amount}\r\n          onChange={(event) => set(Number(event.target.value.replace(/\\D/g, \"\")))}\r\n          className=\"px-1 text-base font-semibold tabular-nums\"\r\n        />\r\n        <InputGroupAddon align=\"inline-end\">\r\n          <InputGroupText>USD</InputGroupText>\r\n          <InputGroupButton\r\n            size=\"icon-sm\"\r\n            variant=\"outline\"\r\n            onClick={() => set(amount + STEP)}\r\n            disabled={amount >= MAX}\r\n            aria-label=\"Increase by 5\"\r\n            className=\"cursor-pointer\"\r\n          >\r\n            <PlusIcon />\r\n          </InputGroupButton>\r\n        </InputGroupAddon>\r\n      </InputGroup>\r\n      <div className=\"grid grid-cols-4 gap-2\">\r\n        {presets.map((preset) => (\r\n          <button\r\n            key={preset}\r\n            type=\"button\"\r\n            onClick={() => set(preset)}\r\n            aria-pressed={amount === preset}\r\n            className=\"border-border text-muted-foreground hover:bg-muted hover:text-foreground aria-pressed:border-blue-500 aria-pressed:text-blue-500 h-8 cursor-pointer rounded-md border text-xs font-medium tabular-nums transition-colors\"\r\n          >\r\n            ${preset}\r\n          </button>\r\n        ))}\r\n      </div>\r\n      <p className=\"text-muted-foreground text-xs\">\r\n        Between ${MIN} and ${MAX}. We pause spend when you reach it.\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-group/input-group-05.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

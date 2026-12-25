@@ -490,4 +490,92 @@ export const categories = {
     metaDescription:
       "Explore shadcn UI dashboard header component for top navigation in dashboards. Includes menus, actions, and user controls with a clean, customizable layout.",
   },
+  biolink: {
+    name: "biolink",
+    title: "Biolink",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/marketing/biolink.webp",
+    isHome: false,
+    metaKeywords: "shadcn biolink",
+    metaTitle: "Shadcn Biolink",
+    metaDescription:
+      "Explore shadcn UI biolink blocks to display biolink. Preview layouts and copy ready-to-use blocks for marketing pages.",
+  },
+  chatApplication: {
+    name: "chat-application",
+    title: "Chat Application",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/chat-application/chat-application-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn chat application",
+    metaTitle: "Shadcn Chat Application Blocks",
+    metaDescription:
+      "Explore Shadcn chat application blocks for conversations, contact lists, messaging panels, and user interactions. Build intuitive chat experiences with clean and customizable layouts.",
+  },
+  cookieConcent: {
+    name: "cookie-consent",
+    title: "Cookie Consent",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/marketing/cookie-consent.webp",
+    isHome: false,
+    metaKeywords: "shadcn cookie consent",
+    metaTitle: "Shadcn Cookie Consent Blocks",
+    metaDescription:
+      "Explore Shadcn UI cookie consent blocks built with React, Tailwind CSS, and shadcn/ui. Add GDPR-ready cookie banners to modern websites.",
+  },
+  datatable: {
+    name: "datatable",
+    title: "Datatable / Tanstack Table",
+    icon: "mdi:view-grid-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/dashboard/datatable-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn datatable tanstack table",
+    metaTitle: "Shadcn datatable/Tanstack Table Components for Admin Dashboards",
+    metaDescription:
+      "Explore Shadcn UI datatable/tanstack table components with sorting, filtering, pagination, and row actions. Built for SaaS dashboards, CRMs, and admin panels.",
+  },
+  download: {
+    name: "download",
+    title: "Download",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/marketing/download-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn download",
+    metaTitle: "Shadcn Download Blocks for Apps, SaaS & Software",
+    metaDescription:
+      "Explore Shadcn UI download blocks built with React, Tailwind CSS, and shadcn/ui. Add app downloads, software installs, and lead generation sections fast."
+  },
+  kanbanApplication: {
+    name: "kanban-application",
+    title: "Kanban Application",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/kanban-application/kanban-application-blocks.webp",
+    isHome: false,
+    metaKeywords: "shadcn kanban application",
+    metaTitle: "Shadcn Kanban Application Blocks",
+    metaDescription:
+      "Discover Kanban application blocks designed for visual task management with flexible workflows, organized columns, task details, and collaborative planning.",
+  },
+  receipt: {
+    name: "receipt",
+    title: "Receipt",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/ecommerce/receipt.webp",
+    isHome: false,
+    metaKeywords: "Shadcn Ecommerce Receipt",
+    metaTitle: "Shadcn Ecommerce Receipt Blocks",
+    metaDescription:
+      "Explore Shadcn UI receipt blocks for order confirmations, itemized products, totals, shipping details, tracking, and post-purchase actions.",
+  },
+  waitlist: {
+    name: "waitlist",
+    title: "Waitlist",
+    icon: "mdi:view-dashboard-outline",
+    image: "https://images.shadcnspace.com/assets/blocks-images/marketing/waitlist.webp",
+    isHome: false,
+    metaKeywords: "Shadcn Waitlist",
+    metaTitle: "Shadcn Waitlist Blocks",
+    metaDescription:
+      "Browse Shadcn waitlist blocks to collect early access signups, beta users, and product launch registrations with high-converting layouts.",
+  },
 } as const;

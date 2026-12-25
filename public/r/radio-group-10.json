@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "radio-group-10",
+  "title": "Radio Group 10 - Billing Period Segmented",
+  "description": "A segmented radio group for monthly or yearly billing with a savings badge and live price.",
+  "dependencies": [
+    "motion"
+  ],
+  "registryDependencies": [
+    "radio-group",
+    "badge"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/radio-group/radio-group-10.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useId, useState } from \"react\";\r\nimport { motion, useReducedMotion } from \"motion/react\";\r\nimport { Badge } from \"@/components/ui/badge\";\r\nimport { RadioGroup, RadioGroupItem } from \"@/components/ui/radio-group\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst periods = [\r\n  { value: \"monthly\", label: \"Monthly\", price: 24 },\r\n  { value: \"yearly\", label: \"Yearly\", price: 19, save: \"Save 20%\" },\r\n];\r\n\r\nexport default function RadioGroup10() {\r\n  const id = useId();\r\n  const reduce = useReducedMotion();\r\n  const [value, setValue] = useState(\"yearly\");\r\n  const active = periods.find((period) => period.value === value) ?? periods[0];\r\n\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-sm flex-col gap-5 rounded-xl border border-border p-5\">\r\n      <div className=\"flex flex-col gap-1\">\r\n        <p className=\"text-foreground text-sm font-medium\">Billing period</p>\r\n        <p className=\"text-muted-foreground text-xs\">\r\n          Switch any time from your workspace settings.\r\n        </p>\r\n      </div>\r\n\r\n      <RadioGroup\r\n        value={value}\r\n        onValueChange={(next) => setValue(next as string)}\r\n        aria-label=\"Billing period\"\r\n        className=\"bg-muted grid grid-cols-2 gap-1 rounded-lg p-1\"\r\n      >\r\n        {periods.map((period) => (\r\n          <label\r\n            key={period.value}\r\n            className={cn(\r\n              \"text-muted-foreground relative flex h-9 cursor-pointer items-center justify-center gap-2 rounded-md text-sm font-medium transition-colors\",\r\n              \"hover:text-foreground has-aria-checked:text-foreground\",\r\n              \"has-focus-visible:ring-ring/50 has-focus-visible:ring-3\",\r\n            )}\r\n          >\r\n            <RadioGroupItem value={period.value} className=\"absolute inset-0 z-10 size-full cursor-pointer rounded-none border-0 opacity-0 after:hidden\" />\r\n            {value === period.value && (\r\n              <motion.span\r\n                layoutId={`${id}-period-pill`}\r\n                transition={reduce ? { duration: 0 } : { type: \"spring\", stiffness: 500, damping: 34 }}\r\n                className=\"bg-background absolute inset-0 rounded-md\"\r\n              />\r\n            )}\r\n            <span className=\"relative flex items-center gap-2\">\r\n              {period.label}\r\n              {period.save && (\r\n                <Badge className=\"bg-teal-400/15 text-teal-400 h-5 px-1.5 text-xs\">\r\n                  {period.save}\r\n                </Badge>\r\n              )}\r\n            </span>\r\n          </label>\r\n        ))}\r\n      </RadioGroup>\r\n\r\n      <div className=\"flex items-end gap-1\">\r\n        <span className=\"text-foreground text-3xl font-semibold tabular-nums\">\r\n          ${active.price}\r\n        </span>\r\n        <span className=\"text-muted-foreground pb-1 text-sm\">\r\n          per seat / month\r\n        </span>\r\n      </div>\r\n      <p className=\"text-muted-foreground text-xs\">\r\n        {value === \"yearly\"\r\n          ? `Billed $${active.price * 12} per seat once a year.`\r\n          : \"Billed every month. Cancel whenever you like.\"}\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/radio-group/radio-group-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

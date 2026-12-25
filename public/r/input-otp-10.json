@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-otp-10",
+  "title": "Input OTP 11 - Email Verification with Resend",
+  "description": "An email verification card with six separate OTP boxes and a resend countdown timer.",
+  "dependencies": [
+    "lucide-react",
+    "input-otp"
+  ],
+  "registryDependencies": [
+    "input-otp",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-otp/input-otp-10.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useEffect, useState } from \"react\";\r\nimport { MailIcon } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport {\r\n  InputOTP,\r\n  InputOTPGroup,\r\n  InputOTPSlot,\r\n} from \"@/components/ui/input-otp\";\r\n\r\nconst RESEND_SECONDS = 30;\r\n\r\nexport default function InputOtp10() {\r\n  const [code, setCode] = useState(\"\");\r\n  const [seconds, setSeconds] = useState(RESEND_SECONDS);\r\n\r\n  useEffect(() => {\r\n    if (seconds === 0) return;\r\n    const timer = setTimeout(() => setSeconds((value) => value - 1), 1000);\r\n    return () => clearTimeout(timer);\r\n  }, [seconds]);\r\n\r\n  const resend = () => {\r\n    setCode(\"\");\r\n    setSeconds(RESEND_SECONDS);\r\n  };\r\n\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-sm flex-col items-center gap-5 rounded-xl border border-border p-6 text-center\">\r\n      <span className=\"bg-blue-500/10 text-blue-500 flex size-11 items-center justify-center rounded-full\">\r\n        <MailIcon className=\"size-5\" />\r\n      </span>\r\n      <div className=\"flex flex-col gap-1\">\r\n        <h3 className=\"text-foreground text-base font-semibold\">Check your inbox</h3>\r\n        <p className=\"text-muted-foreground text-sm\">\r\n          We sent a 6 digit code to{\" \"}\r\n          <span className=\"text-foreground font-medium\">alex@acme.co</span>\r\n        </p>\r\n      </div>\r\n\r\n      <InputOTP\r\n        maxLength={6}\r\n        value={code}\r\n        onChange={setCode}\r\n        aria-label=\"Verification code\"\r\n      >\r\n        <InputOTPGroup className=\"gap-2\">\r\n          {Array.from({ length: 6 }, (_, index) => (\r\n            <InputOTPSlot\r\n              key={index}\r\n              index={index}\r\n              className=\"size-11 rounded-lg border text-base font-medium first:rounded-lg last:rounded-lg\"\r\n            />\r\n          ))}\r\n        </InputOTPGroup>\r\n      </InputOTP>\r\n\r\n      <Button className=\"w-full cursor-pointer\" disabled={code.length < 6}>\r\n        Verify email\r\n      </Button>\r\n\r\n      <p className=\"text-muted-foreground text-sm\" aria-live=\"polite\">\r\n        {seconds > 0 ? (\r\n          <>\r\n            Resend code in{\" \"}\r\n            <span className=\"text-foreground font-medium tabular-nums\">\r\n              0:{String(seconds).padStart(2, \"0\")}\r\n            </span>\r\n          </>\r\n        ) : (\r\n          <>\r\n            Did not get it?{\" \"}\r\n            <button\r\n              type=\"button\"\r\n              onClick={resend}\r\n              className=\"text-foreground cursor-pointer font-medium underline-offset-4 hover:underline\"\r\n            >\r\n              Resend code\r\n            </button>\r\n          </>\r\n        )}\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-otp/input-otp-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-group-04",
+  "title": "Input Group 04 - Search with Shortcut",
+  "description": "A search input with a keyboard shortcut hint that turns into a clear button while typing.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input-group",
+    "kbd"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-group/input-group-04.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useEffect, useRef, useState } from \"react\";\r\nimport { SearchIcon, XIcon } from \"lucide-react\";\r\nimport { Kbd, KbdGroup } from \"@/components/ui/kbd\";\r\nimport {\r\n  InputGroup,\r\n  InputGroupAddon,\r\n  InputGroupButton,\r\n  InputGroupInput,\r\n} from \"@/components/ui/input-group\";\r\n\r\nconst pages = [\"Dashboard\", \"Billing\", \"Members\", \"Integrations\", \"API keys\", \"Audit log\"];\r\n\r\nexport default function InputGroup04() {\r\n  const inputRef = useRef<HTMLInputElement>(null);\r\n  const [query, setQuery] = useState(\"\");\r\n\r\n  useEffect(() => {\r\n    const onKeyDown = (event: KeyboardEvent) => {\r\n      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === \"k\") {\r\n        event.preventDefault();\r\n        inputRef.current?.focus();\r\n      }\r\n    };\r\n    window.addEventListener(\"keydown\", onKeyDown);\r\n    return () => window.removeEventListener(\"keydown\", onKeyDown);\r\n  }, []);\r\n\r\n  const results = pages.filter((page) =>\r\n    page.toLowerCase().includes(query.trim().toLowerCase()),\r\n  );\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col gap-3\">\r\n      <InputGroup>\r\n        <InputGroupAddon>\r\n          <SearchIcon />\r\n        </InputGroupAddon>\r\n        <InputGroupInput\r\n          ref={inputRef}\r\n          type=\"search\"\r\n          value={query}\r\n          onChange={(event) => setQuery(event.target.value)}\r\n          onKeyDown={(event) => event.key === \"Escape\" && setQuery(\"\")}\r\n          placeholder=\"Search settings\"\r\n          aria-label=\"Search settings\"\r\n        />\r\n        <InputGroupAddon align=\"inline-end\">\r\n          {query ? (\r\n            <InputGroupButton\r\n              size=\"icon-xs\"\r\n              onClick={() => {\r\n                setQuery(\"\");\r\n                inputRef.current?.focus();\r\n              }}\r\n              aria-label=\"Clear search\"\r\n              className=\"cursor-pointer\"\r\n            >\r\n              <XIcon />\r\n            </InputGroupButton>\r\n          ) : (\r\n            <KbdGroup>\r\n              <Kbd>⌘</Kbd>\r\n              <Kbd>K</Kbd>\r\n            </KbdGroup>\r\n          )}\r\n        </InputGroupAddon>\r\n      </InputGroup>\r\n\r\n      <ul className=\"bg-background flex flex-col rounded-lg border border-border p-1\" aria-live=\"polite\">\r\n        {results.length > 0 ? (\r\n          results.map((page) => (\r\n            <li key={page} className=\"text-foreground hover:bg-muted rounded-md px-2.5 py-1.5 text-sm\">\r\n              {page}\r\n            </li>\r\n          ))\r\n        ) : (\r\n          <li className=\"text-muted-foreground px-2.5 py-1.5 text-sm\">No results for {query}</li>\r\n        )}\r\n      </ul>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-group/input-group-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

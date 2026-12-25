@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "label-08",
+  "title": "Label 08 - With Character Counter",
+  "description": "A label row with a remaining character count and a progress bar under the input.",
+  "dependencies": [],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/label/label-08.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst LIMIT = 60;\r\n\r\nexport default function Label08() {\r\n  const [title, setTitle] = useState(\"Shipping the new onboarding flow\");\r\n  const remaining = LIMIT - title.length;\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col gap-2\">\r\n      <div className=\"flex items-center justify-between\">\r\n        <Label htmlFor=\"label-08-title\">Page title</Label>\r\n        <span\r\n          id=\"label-08-count\"\r\n          className={cn(\r\n            \"text-xs tabular-nums\",\r\n            remaining <= 10 ? \"text-orange-400\" : \"text-muted-foreground\",\r\n          )}\r\n        >\r\n          {remaining} left\r\n        </span>\r\n      </div>\r\n      <Input\r\n        id=\"label-08-title\"\r\n        value={title}\r\n        maxLength={LIMIT}\r\n        onChange={(event) => setTitle(event.target.value)}\r\n        aria-describedby=\"label-08-count\"\r\n      />\r\n      <div className=\"bg-muted h-1 overflow-hidden rounded-full\">\r\n        <div\r\n          className={cn(\r\n            \"h-full rounded-full transition-all\",\r\n            remaining <= 10 ? \"bg-orange-400\" : \"bg-blue-500\",\r\n          )}\r\n          style={{ width: `${(title.length / LIMIT) * 100}%` }}\r\n        />\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/label/label-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
