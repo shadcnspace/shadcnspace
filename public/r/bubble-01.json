@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-01",
+  "title": "Bubble 01 - Variants",
+  "description": "All seven Bubble color variants stacked for comparison: default, secondary, muted, tinted, outline, ghost, and destructive",
+  "dependencies": [],
+  "registryDependencies": [
+    "bubble"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-01.tsx",
+      "content": "import { Bubble, BubbleContent, BubbleReactions } from \"@/components/ui/bubble\";\r\n\r\nconst MESSAGES = [\r\n  { variant: \"default\", text: \"This bubble uses the default variant.\" },\r\n  { variant: \"secondary\", text: \"Switching to secondary looks like this.\" },\r\n  {\r\n    variant: \"muted\",\r\n    text: \"Muted lowers the emphasis, handy for quieter, less important messages.\",\r\n  },\r\n  {\r\n    variant: \"tinted\",\r\n    text: \"Tinted washes the bubble in a soft primary color.\",\r\n  },\r\n  { variant: \"outline\", text: \"Outline keeps just a border, no fill.\" },\r\n  { variant: \"ghost\", text: \"Ghost drops the frame entirely for plain text.\" },\r\n  {\r\n    variant: \"destructive\",\r\n    text: \"Destructive flags a failed message like this one.\",\r\n  },\r\n] as const;\r\n\r\nconst BubbleVariants = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-6\">\r\n      {MESSAGES.map(({ variant, text }, index) => (\r\n        <Bubble\r\n          key={variant}\r\n          variant={variant}\r\n          align={index % 2 === 0 ? \"start\" : \"end\"}\r\n        >\r\n          <BubbleContent>{text}</BubbleContent>\r\n          {variant === \"muted\" && (\r\n            <BubbleReactions role=\"img\" aria-label=\"Reaction: party popper\">\r\n              <span>🎉</span>\r\n            </BubbleReactions>\r\n          )}\r\n        </Bubble>\r\n      ))}\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleVariants;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-01.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "select-13",
+  "title": "Select 13 - Currency Amount Select",
+  "description": "A currency select attached to an amount input, with symbol badges and currency names.",
+  "dependencies": [],
+  "registryDependencies": [
+    "select",
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/select/select-13.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\nimport {\r\n  Select,\r\n  SelectContent,\r\n  SelectItem,\r\n  SelectTrigger,\r\n  SelectValue,\r\n} from \"@/components/ui/select\";\r\n\r\nconst currencies = [\r\n  { value: \"USD\", symbol: \"$\", name: \"US Dollar\" },\r\n  { value: \"EUR\", symbol: \"€\", name: \"Euro\" },\r\n  { value: \"GBP\", symbol: \"£\", name: \"British Pound\" },\r\n  { value: \"INR\", symbol: \"₹\", name: \"Indian Rupee\" },\r\n  { value: \"JPY\", symbol: \"¥\", name: \"Japanese Yen\" },\r\n];\r\n\r\nexport default function Select13() {\r\n  const [currency, setCurrency] = useState(\"USD\");\r\n  const [amount, setAmount] = useState(\"1,250.00\");\r\n  const active = currencies.find((item) => item.value === currency) ?? currencies[0];\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-xs flex-col gap-2\">\r\n      <Label htmlFor=\"select-13-amount\">Invoice amount</Label>\r\n      <div className=\"flex\">\r\n        <Select value={currency} onValueChange={(next) => next && setCurrency(next)}>\r\n          <SelectTrigger\r\n            aria-label=\"Currency\"\r\n            className=\"w-24 rounded-r-none border-r-0 focus-visible:z-10\"\r\n          >\r\n            <SelectValue>\r\n              <span className=\"bg-muted text-foreground flex size-5 items-center justify-center rounded text-xs font-medium\">\r\n                {active.symbol}\r\n              </span>\r\n              {active.value}\r\n            </SelectValue>\r\n          </SelectTrigger>\r\n          <SelectContent alignItemWithTrigger={false} align=\"start\" className=\"w-60\">\r\n            {currencies.map((item) => (\r\n              <SelectItem key={item.value} value={item.value}>\r\n                <span className=\"bg-muted text-foreground flex size-5 items-center justify-center rounded text-xs font-medium\">\r\n                  {item.symbol}\r\n                </span>\r\n                <span className=\"font-medium\">{item.value}</span>\r\n                <span className=\"text-muted-foreground\">{item.name}</span>\r\n              </SelectItem>\r\n            ))}\r\n          </SelectContent>\r\n        </Select>\r\n        <Input\r\n          id=\"select-13-amount\"\r\n          inputMode=\"decimal\"\r\n          value={amount}\r\n          onChange={(event) => setAmount(event.target.value)}\r\n          className=\"rounded-l-none tabular-nums\"\r\n        />\r\n      </div>\r\n      <p className=\"text-muted-foreground text-xs\">\r\n        Your client is charged in {active.name}.\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/select/select-13.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

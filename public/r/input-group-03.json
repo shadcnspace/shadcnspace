@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-group-03",
+  "title": "Input Group 03 - URL Slug with Copy",
+  "description": "A URL input with a fixed domain prefix, slug cleanup, and a copy to clipboard button.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input-group",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-group/input-group-03.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useEffect, useState } from \"react\";\r\nimport { CheckIcon, CopyIcon, GlobeIcon } from \"lucide-react\";\r\nimport { Label } from \"@/components/ui/label\";\r\nimport {\r\n  InputGroup,\r\n  InputGroupAddon,\r\n  InputGroupButton,\r\n  InputGroupInput,\r\n  InputGroupText,\r\n} from \"@/components/ui/input-group\";\r\n\r\nexport default function InputGroup03() {\r\n  const [slug, setSlug] = useState(\"launch-week\");\r\n  const [copied, setCopied] = useState(false);\r\n  const url = `https://acme.co/blog/${slug}`;\r\n\r\n  useEffect(() => {\r\n    if (!copied) return;\r\n    const timer = setTimeout(() => setCopied(false), 1500);\r\n    return () => clearTimeout(timer);\r\n  }, [copied]);\r\n\r\n  const copy = async () => {\r\n    try {\r\n      await navigator.clipboard.writeText(url);\r\n      setCopied(true);\r\n    } catch {\r\n      setCopied(false);\r\n    }\r\n  };\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-md flex-col gap-2\">\r\n      <Label htmlFor=\"input-group-03-slug\">Post URL</Label>\r\n      <InputGroup>\r\n        <InputGroupAddon>\r\n          <GlobeIcon />\r\n          <InputGroupText>acme.co/blog/</InputGroupText>\r\n        </InputGroupAddon>\r\n        <InputGroupInput\r\n          id=\"input-group-03-slug\"\r\n          value={slug}\r\n          onChange={(event) =>\r\n            setSlug(event.target.value.toLowerCase().replace(/[^a-z0-9-]/g, \"-\"))\r\n          }\r\n          className=\"pl-0\"\r\n        />\r\n        <InputGroupAddon align=\"inline-end\">\r\n          <InputGroupButton\r\n            size=\"icon-xs\"\r\n            onClick={copy}\r\n            aria-label={copied ? \"Copied\" : \"Copy URL\"}\r\n            className=\"cursor-pointer\"\r\n          >\r\n            {copied ? <CheckIcon className=\"text-teal-400\" /> : <CopyIcon />}\r\n          </InputGroupButton>\r\n        </InputGroupAddon>\r\n      </InputGroup>\r\n      <p className=\"text-muted-foreground text-xs\" aria-live=\"polite\">\r\n        {copied ? \"Link copied to clipboard.\" : \"Lowercase letters, numbers, and dashes.\"}\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-group/input-group-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

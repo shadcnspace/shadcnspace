@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-08",
+  "title": "Attachment 08 - Group",
+  "description": "Horizontally scrolling row of mixed attachments, an image thumbnail alongside spreadsheet, document, and archive file cards, each with a remove action",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-08.tsx",
+      "content": "import { FileArchive, FileSpreadsheet, FileText, X } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentGroup,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n} from \"@/components/ui/attachment\";\r\n\r\nconst FILES = [\r\n  {\r\n    name: \"hero-image.png\",\r\n    description: \"3.2 MB\",\r\n    media: (\r\n      <AttachmentMedia variant=\"image\">\r\n        <img\r\n          src=\"https://images.shadcnspace.com/assets/gallery/destinations-3.webp\"\r\n          alt=\"\"\r\n        />\r\n      </AttachmentMedia>\r\n    ),\r\n  },\r\n  {\r\n    name: \"budget-summary.xlsx\",\r\n    description: \"640 KB\",\r\n    media: (\r\n      <AttachmentMedia className=\"bg-teal-400/15 text-teal-400\">\r\n        <FileSpreadsheet />\r\n      </AttachmentMedia>\r\n    ),\r\n  },\r\n  {\r\n    name: \"meeting-notes.docx\",\r\n    description: \"128 KB\",\r\n    media: (\r\n      <AttachmentMedia className=\"bg-blue-500/15 text-blue-500\">\r\n        <FileText />\r\n      </AttachmentMedia>\r\n    ),\r\n  },\r\n  {\r\n    name: \"brand-assets.zip\",\r\n    description: \"18.6 MB\",\r\n    media: (\r\n      <AttachmentMedia className=\"bg-orange-400/15 text-orange-400\">\r\n        <FileArchive />\r\n      </AttachmentMedia>\r\n    ),\r\n  },\r\n];\r\n\r\nconst AttachmentGroupDemo = () => {\r\n  return (\r\n    <AttachmentGroup\r\n      role=\"group\"\r\n      aria-label=\"Attached files\"\r\n      className=\"w-full max-w-xl\"\r\n    >\r\n      {FILES.map((file) => (\r\n        <Attachment key={file.name}>\r\n          {file.media}\r\n          <AttachmentContent>\r\n            <AttachmentTitle>{file.name}</AttachmentTitle>\r\n            <AttachmentDescription>{file.description}</AttachmentDescription>\r\n          </AttachmentContent>\r\n          <AttachmentActions>\r\n            <AttachmentAction\r\n              aria-label={`Remove ${file.name}`}\r\n              className=\"cursor-pointer\"\r\n            >\r\n              <X />\r\n            </AttachmentAction>\r\n          </AttachmentActions>\r\n        </Attachment>\r\n      ))}\r\n    </AttachmentGroup>\r\n  );\r\n};\r\n\r\nexport default AttachmentGroupDemo;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-08.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

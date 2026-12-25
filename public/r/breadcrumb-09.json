@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "breadcrumb-09",
+  "title": "Breadcrumb 09 - Checkout Steps",
+  "description": "A checkout step breadcrumb with completed, current, and upcoming states plus back and continue buttons.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "breadcrumb",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/breadcrumb/breadcrumb-09.tsx",
+      "content": "\"use client\";\r\n\r\nimport { Fragment, useState } from \"react\";\r\nimport { CheckIcon, ChevronRightIcon } from \"lucide-react\";\r\nimport {\r\n  Breadcrumb,\r\n  BreadcrumbItem,\r\n  BreadcrumbList,\r\n  BreadcrumbSeparator,\r\n} from \"@/components/ui/breadcrumb\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst steps = [\"Cart\", \"Shipping\", \"Payment\", \"Review\"];\r\n\r\nexport default function Breadcrumb09() {\r\n  const [current, setCurrent] = useState(2);\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-lg flex-col gap-6\">\r\n      <Breadcrumb aria-label=\"Checkout steps\">\r\n        <BreadcrumbList className=\"gap-2 sm:gap-2\">\r\n          {steps.map((step, index) => {\r\n            const done = index < current;\r\n            const active = index === current;\r\n            return (\r\n              <Fragment key={step}>\r\n                <BreadcrumbItem>\r\n                  <button\r\n                    type=\"button\"\r\n                    disabled={index > current}\r\n                    onClick={() => setCurrent(index)}\r\n                    aria-current={active ? \"step\" : undefined}\r\n                    className={cn(\r\n                      \"flex items-center gap-2 rounded-md text-sm transition-colors\",\r\n                      done && \"text-foreground hover:text-blue-500 cursor-pointer\",\r\n                      active && \"text-foreground font-medium\",\r\n                      index > current && \"text-muted-foreground cursor-not-allowed\",\r\n                    )}\r\n                  >\r\n                    <span\r\n                      className={cn(\r\n                        \"flex size-5 items-center justify-center rounded-full text-xs font-medium\",\r\n                        done && \"bg-teal-400 text-white\",\r\n                        active && \"bg-blue-500 text-white\",\r\n                        index > current && \"border-border border\",\r\n                      )}\r\n                    >\r\n                      {done ? <CheckIcon className=\"size-3\" /> : index + 1}\r\n                    </span>\r\n                    {step}\r\n                  </button>\r\n                </BreadcrumbItem>\r\n                {index < steps.length - 1 && (\r\n                  <BreadcrumbSeparator>\r\n                    <ChevronRightIcon />\r\n                  </BreadcrumbSeparator>\r\n                )}\r\n              </Fragment>\r\n            );\r\n          })}\r\n        </BreadcrumbList>\r\n      </Breadcrumb>\r\n\r\n      <div className=\"flex justify-between\">\r\n        <Button\r\n          variant=\"outline\"\r\n          disabled={current === 0}\r\n          onClick={() => setCurrent((value) => value - 1)}\r\n          className=\"cursor-pointer\"\r\n        >\r\n          Back\r\n        </Button>\r\n        <Button\r\n          disabled={current === steps.length - 1}\r\n          onClick={() => setCurrent((value) => value + 1)}\r\n          className=\"cursor-pointer\"\r\n        >\r\n          Continue to {steps[Math.min(current + 1, steps.length - 1)]}\r\n        </Button>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/breadcrumb/breadcrumb-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

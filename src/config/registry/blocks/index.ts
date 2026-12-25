@@ -2231,4 +2231,1142 @@ export const blocks: RegistryBlock[] = [
     categories: [categories.emptyState],
     masterCategory: MasterCatAdmin,
   },
+  {
+    name: "dashboard-header-01",
+    title: "Dashboard Header 01 - Simple Navigation Header",
+    description:
+      "Clean dashboard header with brand logo, navigation menu, notifications, language switcher, and user profile. Ideal for admin panels, SaaS platforms, internal tools, and business applications.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: [
+      "badge",
+      "sidebar",
+      "button",
+      "separator",
+      "avatar",
+      "dropdown-menu",
+      "navigation-menu",
+    ],
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-01/page.tsx",
+        type: "registry:page",
+        target: "app/dashboard-header-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-01/dropdown-language.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/dashboard-header-01/dropdown-language.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-01/dropdown-profile.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/dashboard-header-01/dropdown-profile.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-01/notification-dropdown.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/dashboard-header-01/notification-dropdown.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/dashboard-header-01/page"),
+    ),
+    created_at: "2026-12-23T00:00:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.dashboardHeader],
+    masterCategory: MasterCatAdmin,
+    figmaLink:
+      "https://www.figma.com/design/xN0ICHXEd4moz5sfE5no4r/shadcnspace-figma-uikit-free?node-id=3678-5031&t=nWxZRVHEH2CgRxan-0",
+  },
+  {
+    name: "dashboard-header-02",
+    title: "Dashboard Header 02 - Dashboard Page Header with Tabs & Actions",
+    description:
+      "A dashboard page header with breadcrumb, title, live status badge, last-updated time, a date range picker, data refresh, export to CSV, PDF, or PNG, share and layout actions, and sub-navigation tabs for Overview, Revenue, Customers, Products, and Reports.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge", "breadcrumb", "button", "dropdown-menu", "select", "separator", "sidebar", "tabs"],
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-02/page.tsx",
+        type: "registry:page",
+        target: "app/dashboard-header-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-02/dashboard-header-02.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/dashboard-header-02/dashboard-header-02.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/dashboard-header-02/data.ts",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/dashboard-header-02/data.ts",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/dashboard-header-02/page"),
+    ),
+    created_at: "2026-12-23T00:01:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.dashboardHeader],
+    masterCategory: MasterCatAdmin,
+    iframeHeight: "720px",
+  },
+  {
+    name: "empty-state-04",
+    title: "Empty State 04 - Upload First File",
+    description:
+      "A drag-and-drop upload empty state for file libraries and document pages. Highlights the drop zone on drag, validates file size, and shows each upload with a progress bar and remove action.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "card", "empty", "progress", "input"],
+    iframeHeight: "600px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/empty-state-04/page.tsx",
+        type: "registry:page",
+        target: "app/empty-state-04/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/empty-state-04/empty-state.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/empty-state-04/empty-state.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/empty-state-04/page"),
+    ),
+    created_at: "2026-12-23T00:02:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.emptyState],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "forms-02",
+    title: "Forms 02 - Two-Factor Authentication Setup",
+    description:
+      "A complete two-factor authentication setup flow: choose authenticator app or SMS, scan a QR code or copy the setup key, verify a 6-digit code with error handling, then save recovery codes with copy and download. Includes an enabled state with change method, regenerate codes, and a confirmation before turning 2FA off.",
+    type: "registry:block",
+    dependencies: ["lucide-react", "sonner"],
+    registryDependencies: ["alert-dialog", "badge", "button", "card", "checkbox", "field", "input", "input-otp", "label", "sonner", "radio-group"],
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/forms-02/page.tsx",
+        type: "registry:page",
+        target: "app/forms-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/forms-02/two-factor-setup.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/forms-02/two-factor-setup.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/forms-02/page"),
+    ),
+    created_at: "2026-12-23T00:03:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.forms],
+    masterCategory: MasterCatAdmin,
+    iframeHeight: "420px",
+  },
+  {
+    name: "hero-04",
+    title: "Hero 04 - Sun Cycle Resort Hero",
+    description: "A resort hero that moves through a day: one view crossfades from sunrise to stargazing while a sun and moon icon travels a dotted arc across the sky, with a floating glass navbar and ringing concierge bell, a dotted timeline of the day, a booking bar for dates and guests, and a room sheet that slides over the hero and drifts sideways on scroll, built with shadcn components and motion.",
+    type: "registry:block",
+    dependencies: ["lucide-react", "motion", "react-day-picker"],
+    registryDependencies: ["badge", "button", "calendar", "drawer", "popover", "sheet"],
+    iframeHeight: "900px",
+    files: [
+      { path: "src/components/shadcn-space/blocks/hero-04/index.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/index.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/hero.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/hero.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/day-sky.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/day-sky.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/sky-badge.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/sky-badge.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/rooms-panel.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/rooms-panel.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/time-bar.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/time-bar.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/navbar.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/navbar.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/booking-bar.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/booking-bar.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/icon-badge.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/icon-badge.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-04/data.ts", type: "registry:component", target: "components/shadcn-space/blocks/hero-04/data.ts" },
+      { path: "src/components/shadcn-space/blocks/hero-04/page.tsx", type: "registry:page", target: "app/hero-04/page.tsx" },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/hero-04/page"),
+    ),
+    created_at: "2026-12-23T00:04:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.hero],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "calendar-application-01",
+    title: "Calendar 07 - Room Booking Calendar",
+    description:
+      "A room booking calendar with a column for every room, an hourly day grid, status colors for booked, in use and cleaning, a live time indicator and day navigation. Click any slot or use Add booking to open a dialog that blocks overlapping bookings, and click a booking to edit or delete it.",
+    type: "registry:block",
+    dependencies: ["lucide-react", "date-fns"],
+    registryDependencies: ["button", "dialog", "field", "input", "native-select"],
+    iframeHeight: "760px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/calendar-application-01/page.tsx",
+        type: "registry:page",
+        target: "app/calendar-application-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/calendar-application-01/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/calendar-application-01/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/calendar-application-01/booking-dialog.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/calendar-application-01/booking-dialog.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/calendar-application-01/data.ts",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/calendar-application-01/data.ts",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/calendar-application-01/page"),
+    ),
+    created_at: "2026-12-23T00:05:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.calendarApplication],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "calendar-application-02",
+    title: "Calendar 08 - Drag to Book Appointments",
+    description:
+      "An appointment schedule for one provider with 30 minute slots. Drag over free time to book a slot with a live preview that turns red when it overlaps, then rename or cancel it from the side panel. Includes client avatars, a free slot count and day navigation.",
+    type: "registry:block",
+    dependencies: ["lucide-react", "date-fns"],
+    registryDependencies: ["avatar", "button", "input"],
+    iframeHeight: "700px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/calendar-application-02/page.tsx",
+        type: "registry:page",
+        target: "app/calendar-application-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/calendar-application-02/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/calendar-application-02/index.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/calendar-application-02/page"),
+    ),
+    created_at: "2026-12-23T00:06:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.calendarApplication],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "hero-05",
+    title: "Hero 05 - Santa Sleigh Christmas Hero",
+    description: "A cinematic Christmas hero with a navbar, a twilight winter scene with aurora and mist, layered realistic snowfall, and Santa's sleigh gliding from the top right into the centre in a sparkle trail, then sending a Merry Christmas greeting out of the sleigh letter by letter in sparkles, built with shadcn components, motion and canvas.",
+    type: "registry:block",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["button", "sheet"],
+    iframeHeight: "900px",
+    files: [
+      { path: "src/components/shadcn-space/blocks/hero-05/index.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-05/index.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-05/hero.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-05/hero.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-05/team.ts", type: "registry:component", target: "components/shadcn-space/blocks/hero-05/team.ts" },
+      { path: "src/components/shadcn-space/blocks/hero-05/navbar.tsx", type: "registry:component", target: "components/shadcn-space/blocks/hero-05/navbar.tsx" },
+      { path: "src/assets/logo/logo.tsx", type: "registry:component", target: "assets/logo/logo.tsx" },
+      { path: "src/components/shadcn-space/blocks/hero-05/page.tsx", type: "registry:page", target: "app/hero-05/page.tsx" },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/hero-05/page"),
+    ),
+    created_at: "2026-12-23T00:07:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.hero],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "timeline-01",
+    title: "Timeline 01 - Animated Milestones",
+    description:
+      "An alternating milestone timeline with date cards, photos, tags, and a team member highlight. The center line fills on scroll and cards slide in from each side.",
+    type: "registry:block",
+    dependencies: ["motion"],
+    registryDependencies: ["avatar", "badge"],
+    iframeHeight: "760px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/timeline-01/page.tsx",
+        type: "registry:page",
+        target: "app/timeline-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-01/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-01/index.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/timeline-01/page"),
+    ),
+    created_at: "2026-12-23T00:08:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.timeline],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "bento-grid-02",
+    title: "Bento Grid 02 - Automation Platform",
+    description:
+      "An automation-focused bento layout pairing a workflow canvas visual with feature highlights covering visual workflow building, AI intelligence, real-time execution, and tool integrations.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge"],
+    iframeHeight: "860px",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=19762-425",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/bento-grid-02/page.tsx",
+        type: "registry:page",
+        target: "app/bento-grid-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/bento-grid-02/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/bento-grid-02/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/bento-grid-02/bento-grid-header.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/bento-grid-02/bento-grid-header.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/bento-grid-02/feature-grid.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/bento-grid-02/feature-grid.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/bento-grid-02/workflow-tag-cloud.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/bento-grid-02/workflow-tag-cloud.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animations/marquee.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animations/marquee.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/bento-grid-02/page"),
+    ),
+    created_at: "2026-12-25T00:00:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.bentogrid],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "bio-link-01",
+    title: "Bio Link 01 - Founder Bio Link",
+    description:
+      "A clean founder-focused bio links layout with profile image, quick access buttons, social links, and CTA section, perfect for showcasing products and updates.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=11337-1088&m=dev",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["avatar", "card", "button"],
+    iframeHeight: "796px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/bio-link-01/page.tsx",
+        type: "registry:page",
+        target: "app/bio-link-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/bio-link-01/bio-link.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/bio-link-01/bio-link.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/bio-link-01/page"),
+    ),
+    created_at: "2026-12-25T00:01:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.biolink],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "blog-02",
+    title: "Blog 02 - Insights Feed",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=90-2112&p=f&t=gZRI8lldijH5DplO-0",
+    description:
+      "A dynamic blog layout highlighting featured insights alongside recent articles, designed to improve content discovery, boost readership, and position your brand as a reliable source.",
+    type: "registry:block",
+    dependencies: ["motion", "lucide-react"],
+    registryDependencies: ["card", "badge", "button"],
+    iframeHeight: "786px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/blog-02/page.tsx",
+        type: "registry:page",
+        target: "app/blog-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/blog-02/blog.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/blog-02/blog.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/blog-02/page"),
+    ),
+    created_at: "2026-12-25T00:02:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.blog],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "chat-application-01",
+    title: "Chat 01 - Modern Chat User Interface",
+    description:
+      "A full-featured chat application shell with a searchable conversation list, message thread view, media and attachment sidebar, and a message composer, ideal for building messaging and support applications.",
+    type: "registry:block",
+    dependencies: ["lucide-react", "date-fns", "lodash"],
+    registryDependencies: [
+      "card",
+      "sheet",
+      "separator",
+      "button",
+      "input",
+      "dropdown-menu",
+      "scroll-area",
+    ],
+    iframeHeight: "670px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/page.tsx",
+        type: "registry:page",
+        target: "app/chat-application-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/chat-application-01/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/chat-listing.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/chat-application-01/chat-listing.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/chat-content.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/chat-application-01/chat-content.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/chat-msgsent.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/chat-application-01/chat-msgsent.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/chatinside-sidebar.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/chat-application-01/chatinside-sidebar.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/data.ts",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/chat-application-01/data.ts",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/chat-application-01/types.ts",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/chat-application-01/types.ts",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/chat-application-01/page"),
+    ),
+    created_at: "2026-12-25T00:03:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.chatApplication],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "cookie-consent-01",
+    title: "Cookie Consent 01 - Footer Consent Bar",
+    description:
+      "A minimal floating cookie consent banner with clear messaging, preference controls, and quick accept or reject actions.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=17623-9567&t=NikW8pjH755NkCtE-1",
+    dependencies: ["motion", "lucide-react"],
+    registryDependencies: ["button"],
+    iframeHeight: "670px",
+    files: [
+      { path: "src/components/ui/toast.tsx", type: "registry:component", target: "components/ui/toast.tsx" },
+      {
+        path: "src/components/ui/toast.tsx",
+        type: "registry:component",
+        target: "components/ui/toast.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/cookie-consent-01/page.tsx",
+        type: "registry:page",
+        target: "app/cookie-consent-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/cookie-consent-01/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/cookie-consent-01/index.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/cookie-consent-01/page"),
+    ),
+    created_at: "2026-12-25T00:04:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.cookieConcent],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "datatable-01",
+    title: "Datatable 01 - Exportable Datatable",
+    description:
+      "A full-featured datatable/tanstack table with built-in one-click CSV export, letting users instantly download the current view as a spreadsheet — ideal for reporting dashboards and data-heavy admin panels.",
+    type: "registry:block",
+    figmaLink: "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=18212-76&t=Yim18phcVC58n457-1",
+    dependencies: ["@tanstack/react-table", "lucide-react"],
+    registryDependencies: ["button", "badge", "table"],
+    iframeHeight: "644px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/datatable-01/page.tsx",
+        type: "registry:page",
+        target: "app/datatable-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/datatable-01/datatable.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/datatable-01/datatable.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/datatable-01/page"),
+    ),
+    created_at: "2026-12-25T00:05:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.datatable],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "download-01",
+    title: "Download 01 - Multi-Platform Download Grid",
+    description:
+      "A structured platform showcase featuring dedicated download cards for every device, helping users quickly access applications and extensions.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=17109-5712&t=DVxvrHthVxPGVEeG-1",
+    dependencies: ["motion", "lucide-react"],
+    registryDependencies: ["badge", "button"],
+    iframeHeight: "1290px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/download-01/page.tsx",
+        type: "registry:page",
+        target: "app/download-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/download-01/download.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/download-01/download.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/download-01/page"),
+    ),
+    created_at: "2026-12-25T00:06:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.download],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "feature-03",
+    title: "Feature 03 - AI Product Feature Section",
+    description:
+      "A balanced layout combining engaging visuals and structured content to showcase scalable AI solutions, helping modern teams streamline workflows and drive smarter business decisions.",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=9166-9030&t=wCSOwLirNErdqOl0-0",
+    type: "registry:block",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["badge", "button", "input"],
+    iframeHeight: "1211px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/feature-03/page.tsx",
+        type: "registry:page",
+        target: "app/feature-03/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/feature-03/feature.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/feature-03/feature.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animations/marquee.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animations/marquee.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/feature-03/page"),
+    ),
+    created_at: "2026-12-25T00:07:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.feature],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "feature-04",
+    title: "Feature 04 - Bento Grid with Animated Waves",
+    description:
+      "A bento-style feature grid highlighting service benefits with icon cards, capped off by an animated gradient wave card for the standout highlight.",
+    type: "registry:block",
+    dependencies: ["motion", "lucide-react", "ogl"],
+    registryDependencies: ["badge"],
+    iframeHeight: "962px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/feature-04/page.tsx",
+        type: "registry:page",
+        target: "app/feature-04/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/feature-04/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/feature-04/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/animations/GradientWaves.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/animations/GradientWaves.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/feature-04/page"),
+    ),
+    created_at: "2026-12-25T00:08:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.feature],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "hero-06",
+    title: "Hero 06 - Real Estate Hero Section",
+    description:
+      "A full-bleed real estate hero section with a looping background video, a frosted-glass navbar with contact details, and a two-column headline layout.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=662-66322&t=PW2AZa4LNbuVorvl-1",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["button", "badge", "sheet", "separator"],
+    iframeHeight: "768px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/hero-06/page.tsx",
+        type: "registry:page",
+        target: "app/hero-06/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/hero-06/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/hero-06/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/hero-06/hero.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/hero-06/hero.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/hero-06/navbar.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/hero-06/navbar.tsx",
+      },
+      {
+        path: "src/assets/logo/logo.tsx",
+        type: "registry:component",
+        target: "assets/logo/logo.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/hero-06/page"),
+    ),
+    created_at: "2026-12-25T00:09:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.hero],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "kanban-application-01",
+    title: "Kanban 01 - Simple Task Board",
+    description:
+      "A complete drag-and-drop kanban board with To Do, In Progress, and Done columns, task creation, deletion, and reordering across columns.",
+    type: "registry:block",
+    dependencies: [
+      "lucide-react",
+      "@dnd-kit/core",
+      "@dnd-kit/sortable",
+      "@dnd-kit/utilities",
+    ],
+    registryDependencies: ["card", "input", "button"],
+    iframeHeight: "670px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/kanban-application-01/page.tsx",
+        type: "registry:page",
+        target: "app/kanban-application-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/kanban-application-01/index.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/kanban-application-01/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/kanban-application-01/kanban-column.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/kanban-application-01/kanban-column.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/kanban-application-01/task-card.tsx",
+        type: "registry:component",
+        target:
+          "components/shadcn-space/blocks/kanban-application-01/task-card.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/kanban-application-01/data.ts",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/kanban-application-01/data.ts",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/kanban-application-01/types.ts",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/kanban-application-01/types.ts",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/kanban-application-01/page"),
+    ),
+    created_at: "2026-12-25T00:10:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.kanbanApplication],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "receipt-01",
+    title: "Receipt 01 - Colorful Order Confirmation Receipt",
+    description:
+      "A detailed order confirmation layout with product cards, order status, payment summary, delivery and billing addresses, discounts, taxes, final total, and estimated arrival details for ecommerce purchases.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge", "card", "separator"],
+    iframeHeight: "1187px",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=21238-17891&m=dev",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/receipt-01/page.tsx",
+        type: "registry:page",
+        target: "app/receipt-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-01/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-01/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-01/receipt.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-01/receipt.tsx",
+      },
+      {
+        path: "src/assets/logo/logo.tsx",
+        type: "registry:component",
+        target: "assets/logo/logo.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/receipt-01/page"),
+    ),
+    created_at: "2026-12-25T00:11:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.receipt],
+    masterCategory: MasterCatEcommerce,
+  },
+  {
+    name: "receipt-02",
+    title: "Receipt 02 - Order Tracking Receipt",
+    description:
+      "A split-screen order confirmation receipt with parcel contents, shipping and billing details on one side, and a receipt overview with shipping journal and tracking actions on the other.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["breadcrumb", "button", "separator"],
+    iframeHeight: "900px",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=21238-17891&m=dev",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/receipt-02/page.tsx",
+        type: "registry:page",
+        target: "app/receipt-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-02/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-02/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-02/receipt.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-02/receipt.tsx",
+      },
+      {
+        path: "src/assets/logo/logo.tsx",
+        type: "registry:component",
+        target: "assets/logo/logo.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/receipt-02/page"),
+    ),
+    created_at: "2026-12-25T00:12:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.receipt],
+    masterCategory: MasterCatEcommerce,
+  },
+  {
+    name: "receipt-03",
+    title: "Receipt 03 - Compact Printable Receipt",
+    description:
+      "A compact receipt design with order summary, product details, subtotal, shipping, tax, total amount, shipping address, payment information, tracking number, and shipment tracking for quick reference.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["breadcrumb", "button", "separator"],
+    iframeHeight: "1273px",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=21238-17891&m=dev",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/receipt-03/page.tsx",
+        type: "registry:page",
+        target: "app/receipt-03/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-03/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-03/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-03/receipt.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-03/receipt.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-03/social-icons.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-03/social-icons.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/receipt-03/page"),
+    ),
+    created_at: "2026-12-25T00:13:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.receipt],
+    masterCategory: MasterCatEcommerce,
+  },
+  {
+    name: "receipt-04",
+    title: "Receipt 04 - Complete Order Status Receipt",
+    description:
+      "A full order summary with payment status, order journey, shipment tracking, billing and shipping details, itemized products, totals, and actions for tracking, reordering, returns, and customer support.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["badge", "button", "separator"],
+    iframeHeight: "1250px",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=21238-17891&m=dev",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/receipt-04/page.tsx",
+        type: "registry:page",
+        target: "app/receipt-04/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-04/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-04/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/receipt-04/receipt.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/receipt-04/receipt.tsx",
+      },
+      {
+        path: "src/assets/logo/logo.tsx",
+        type: "registry:component",
+        target: "assets/logo/logo.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/receipt-04/page"),
+    ),
+    created_at: "2026-12-25T00:14:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.receipt],
+    masterCategory: MasterCatEcommerce,
+  },
+  {
+    name: "sidebar-02",
+    title: "Sidebar 02 - Card Layout Admin Dashboard Sidebar",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=6614-27884&t=SMf4WOSYmVD8TLmT-0",
+    description:
+      "A responsive admin sidebar paired with a modern card-based dashboard layout. Features grouped navigation, icons, and collapsible menus, making it ideal for SaaS platforms, analytics dashboards, CRM systems, and enterprise applications.",
+    type: "registry:block",
+    dependencies: ["lucide-react"],
+    registryDependencies: [
+      "sidebar",
+      "scroll-area",
+      "collapsible",
+      "card",
+      "button",
+    ],
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/sidebar-02/page.tsx",
+        type: "registry:page",
+        target: "app/sidebar-02/page.tsx",
+      },
+      {
+        path: "src/assets/logo/logo.tsx",
+        type: "registry:component",
+        target: "assets/logo/logo.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/sidebar-02/app-sidebar.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/sidebar-02/app-sidebar.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/sidebar-02/nav-main.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/sidebar-02/nav-main.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/sidebar-02/page"),
+    ),
+    created_at: "2026-12-25T00:15:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.sidebars],
+    masterCategory: MasterCatAdmin,
+  },
+  {
+    name: "timeline-02",
+    title: "Timeline 02 - Vertical Progress Timeline",
+    description:
+      "A modern two-column timeline featuring alternating content blocks, visual storytelling elements, and chronological progression—designed to highlight growth and achievements.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=17128-6605&t=DVxvrHthVxPGVEeG-1",
+    dependencies: ["motion"],
+    registryDependencies: ["badge"],
+    iframeHeight: "600px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/timeline-02/page.tsx",
+        type: "registry:page",
+        target: "app/timeline-02/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-02/timeline/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-02/timeline/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-02/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-02/index.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/timeline-02/page"),
+    ),
+    created_at: "2026-12-25T00:16:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.timeline],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "timeline-03",
+    title: "Timeline 03 - Interactive Timeline",
+    description:
+      "An engaging timeline layout featuring key milestones, chronological progression, and supporting visuals, crafted to communicate company evolution effectively.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=17128-6605&t=DVxvrHthVxPGVEeG-1",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["badge", "button"],
+    iframeHeight: "612px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/timeline-03/page.tsx",
+        type: "registry:page",
+        target: "app/timeline-03/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-03/timeline/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-03/timeline/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-03/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-03/index.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/timeline-03/page"),
+    ),
+    created_at: "2026-12-25T00:17:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.timeline],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "timeline-04",
+    title: "Timeline 04 - Horizontal Journey Timeline",
+    description:
+      "A visually structured timeline layout highlighting key milestones, supporting content, and rich imagery, helping users explore progress year by year.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=17128-6605&t=DVxvrHthVxPGVEeG-1",
+    dependencies: ["lucide-react", "motion"],
+    registryDependencies: ["button"],
+    iframeHeight: "834px",
+    files: [
+      {
+        path: "src/components/shadcn-space/blocks/timeline-04/page.tsx",
+        type: "registry:page",
+        target: "app/timeline-04/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-04/timeline/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-04/timeline/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/timeline-04/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/timeline-04/index.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/timeline-04/page"),
+    ),
+    created_at: "2026-12-25T00:18:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.timeline],
+    masterCategory: MasterCatWebsite,
+  },
+  {
+    name: "waitlist-01",
+    title: "Waitlist 01 -  Get Early Access",
+    description:
+      "A split-screen waitlist section featuring a compelling product story, announcement badge, email signup form, social proof, and branded call-to-action. Designed to maximize early access registrations before launch.",
+    type: "registry:block",
+    figmaLink:
+      "https://www.figma.com/design/ULwX3CvyKShG8y7jtc9f8z/shadcnspace-figma-uikit-pro?node-id=21219-12070&m=dev",
+    dependencies: ["lucide-react"],
+    registryDependencies: ["button", "input", "badge", "avatar"],
+    iframeHeight: "800px",
+    files: [
+      { path: "src/components/shadcn-space/blocks/waitlist-01/animated-gradient-background.tsx", type: "registry:component", target: "components/shadcn-space/blocks/waitlist-01/animated-gradient-background.tsx" },
+      {
+        path: "src/components/shadcn-space/blocks/waitlist-01/page.tsx",
+        type: "registry:page",
+        target: "app/waitlist-01/page.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/waitlist-01/index.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/waitlist-01/index.tsx",
+      },
+      {
+        path: "src/components/shadcn-space/blocks/waitlist-01/waitlist.tsx",
+        type: "registry:component",
+        target: "components/shadcn-space/blocks/waitlist-01/waitlist.tsx",
+      },
+      {
+        path: "src/assets/logo/logo.tsx",
+        type: "registry:component",
+        target: "assets/logo/logo.tsx",
+      },
+    ],
+    component: React.lazy(
+      () => import("@/components/shadcn-space/blocks/waitlist-01/page"),
+    ),
+    created_at: "2026-12-25T00:19:00+05:30",
+    isPro: false,
+    isDraft: false,
+    categories: [categories.waitlist],
+    masterCategory: MasterCatWebsite,
+  },
 ];

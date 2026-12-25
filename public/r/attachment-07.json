@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "attachment-07",
+  "title": "Attachment 07 - Uploaded",
+  "description": "File attachment in the done state, with a checkmark icon, the final file size, and a remove action",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "attachment"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/attachment/attachment-07.tsx",
+      "content": "import { CheckCircle2, X } from \"lucide-react\";\r\nimport {\r\n  Attachment,\r\n  AttachmentAction,\r\n  AttachmentActions,\r\n  AttachmentContent,\r\n  AttachmentDescription,\r\n  AttachmentMedia,\r\n  AttachmentTitle,\r\n} from \"@/components/ui/attachment\";\r\n\r\nconst FILE_NAME = \"uploaded-report.pdf\";\r\n\r\nconst UploadedAttachment = () => {\r\n  return (\r\n    <Attachment state=\"done\" className=\"w-full max-w-xs\">\r\n      <AttachmentMedia className=\"bg-teal-400/15 text-teal-400\">\r\n        <CheckCircle2 />\r\n      </AttachmentMedia>\r\n      <AttachmentContent>\r\n        <AttachmentTitle>{FILE_NAME}</AttachmentTitle>\r\n        <AttachmentDescription>Uploaded, 1.8 MB</AttachmentDescription>\r\n      </AttachmentContent>\r\n      <AttachmentActions>\r\n        <AttachmentAction\r\n          aria-label={`Remove ${FILE_NAME}`}\r\n          className=\"cursor-pointer\"\r\n        >\r\n          <X />\r\n        </AttachmentAction>\r\n      </AttachmentActions>\r\n    </Attachment>\r\n  );\r\n};\r\n\r\nexport default UploadedAttachment;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/attachment/attachment-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

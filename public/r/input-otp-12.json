@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-otp-12",
+  "title": "Input OTP 13 - Masked PIN",
+  "description": "A four digit PIN input with masked dots, a show and hide toggle, and an unlock button.",
+  "dependencies": [
+    "lucide-react",
+    "input-otp"
+  ],
+  "registryDependencies": [
+    "input-otp",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-otp/input-otp-12.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useContext, useState } from \"react\";\r\nimport { OTPInputContext } from \"input-otp\";\r\nimport { EyeIcon, EyeOffIcon, LockKeyholeIcon } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { InputOTP, InputOTPGroup } from \"@/components/ui/input-otp\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nfunction PinSlot({ index, reveal }: { index: number; reveal: boolean }) {\r\n  const context = useContext(OTPInputContext);\r\n  const { char, isActive, hasFakeCaret } = context?.slots[index] ?? {};\r\n\r\n  return (\r\n    <div\r\n      className={cn(\r\n        \"border-input bg-background relative flex size-12 items-center justify-center rounded-xl border text-lg font-semibold transition-colors\",\r\n        isActive && \"border-ring ring-ring/50 ring-3\",\r\n        char && \"border-foreground/30\",\r\n      )}\r\n    >\r\n      {char ? (\r\n        reveal ? (\r\n          char\r\n        ) : (\r\n          <span className=\"bg-foreground size-2.5 rounded-full\" />\r\n        )\r\n      ) : null}\r\n      {hasFakeCaret && (\r\n        <span className=\"animate-caret-blink bg-foreground absolute h-5 w-px\" />\r\n      )}\r\n    </div>\r\n  );\r\n}\r\n\r\nexport default function InputOtp12() {\r\n  const [pin, setPin] = useState(\"\");\r\n  const [reveal, setReveal] = useState(false);\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-xs flex-col items-center gap-5\">\r\n      <div className=\"flex flex-col items-center gap-2 text-center\">\r\n        <span className=\"bg-amber-300/20 text-amber-300 flex size-10 items-center justify-center rounded-full\">\r\n          <LockKeyholeIcon className=\"size-4\" />\r\n        </span>\r\n        <p className=\"text-foreground text-sm font-medium\">Enter your PIN</p>\r\n      </div>\r\n\r\n      <div className=\"flex items-center gap-2\">\r\n        <InputOTP\r\n          maxLength={4}\r\n          value={pin}\r\n          onChange={setPin}\r\n          inputMode=\"numeric\"\r\n          pattern=\"^[0-9]*$\"\r\n          aria-label=\"PIN\"\r\n        >\r\n          <InputOTPGroup className=\"gap-2\">\r\n            {[0, 1, 2, 3].map((index) => (\r\n              <PinSlot key={index} index={index} reveal={reveal} />\r\n            ))}\r\n          </InputOTPGroup>\r\n        </InputOTP>\r\n        <Button\r\n          type=\"button\"\r\n          variant=\"ghost\"\r\n          size=\"icon\"\r\n          onClick={() => setReveal((value) => !value)}\r\n          aria-label={reveal ? \"Hide PIN\" : \"Show PIN\"}\r\n          aria-pressed={reveal}\r\n          className=\"text-muted-foreground cursor-pointer\"\r\n        >\r\n          {reveal ? <EyeOffIcon /> : <EyeIcon />}\r\n        </Button>\r\n      </div>\r\n\r\n      <Button className=\"w-full cursor-pointer\" disabled={pin.length < 4}>\r\n        Unlock\r\n      </Button>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-otp/input-otp-12.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

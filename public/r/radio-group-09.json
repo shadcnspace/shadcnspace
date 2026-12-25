@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "radio-group-09",
+  "title": "Radio Group 09 - Delivery Method Cards",
+  "description": "Radio cards for choosing a delivery method, each with an icon, delivery estimate, and price.",
+  "dependencies": [
+    "lucide-react",
+    "motion"
+  ],
+  "registryDependencies": [
+    "radio-group"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/radio-group/radio-group-09.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useId, useState } from \"react\";\r\nimport { motion, useReducedMotion } from \"motion/react\";\r\nimport { RocketIcon, TruckIcon, ZapIcon } from \"lucide-react\";\r\nimport { RadioGroup, RadioGroupItem } from \"@/components/ui/radio-group\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst options = [\r\n  {\r\n    value: \"standard\",\r\n    label: \"Standard\",\r\n    eta: \"4 to 6 business days\",\r\n    price: \"Free\",\r\n    icon: TruckIcon,\r\n    tint: \"bg-teal-400/15 text-teal-400\",\r\n  },\r\n  {\r\n    value: \"express\",\r\n    label: \"Express\",\r\n    eta: \"2 to 3 business days\",\r\n    price: \"$9.00\",\r\n    icon: ZapIcon,\r\n    tint: \"bg-amber-300/20 text-amber-300\",\r\n  },\r\n  {\r\n    value: \"overnight\",\r\n    label: \"Overnight\",\r\n    eta: \"Next business day\",\r\n    price: \"$24.00\",\r\n    icon: RocketIcon,\r\n    tint: \"bg-blue-500/15 text-blue-500\",\r\n  },\r\n];\r\n\r\nexport default function RadioGroup09() {\r\n  const id = useId();\r\n  const reduce = useReducedMotion();\r\n  const [value, setValue] = useState(\"express\");\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-xl flex-col gap-3\">\r\n      <p className=\"text-foreground text-sm font-medium\">Delivery method</p>\r\n      <RadioGroup\r\n        value={value}\r\n        onValueChange={(next) => setValue(next as string)}\r\n        aria-label=\"Delivery method\"\r\n        className=\"grid gap-3 sm:grid-cols-3\"\r\n      >\r\n        {options.map((option) => (\r\n          <label\r\n            key={option.value}\r\n            className={cn(\r\n              \"border-border bg-background relative flex cursor-pointer flex-col gap-4 rounded-xl border p-4 transition-colors\",\r\n              \"hover:bg-muted/40\",\r\n            )}\r\n          >\r\n            {/* Selected outline glides from card to card */}\r\n            {value === option.value && (\r\n              <motion.span\r\n                layoutId={`${id}-delivery-highlight`}\r\n                transition={reduce ? { duration: 0 } : { type: \"spring\", stiffness: 420, damping: 34 }}\r\n                className=\"pointer-events-none absolute -inset-px z-10 rounded-xl border-2 border-blue-500 bg-blue-500/5\"\r\n              />\r\n            )}\r\n            <div className=\"flex items-start justify-between\">\r\n              <span\r\n                className={cn(\r\n                  \"flex size-9 items-center justify-center rounded-lg\",\r\n                  option.tint,\r\n                )}\r\n              >\r\n                <option.icon className=\"size-4\" />\r\n              </span>\r\n              <RadioGroupItem value={option.value} aria-label={option.label} />\r\n            </div>\r\n            <div className=\"flex flex-col gap-0.5\">\r\n              <span className=\"text-foreground text-sm font-medium\">\r\n                {option.label}\r\n              </span>\r\n              <span className=\"text-muted-foreground text-xs\">{option.eta}</span>\r\n            </div>\r\n            <span className=\"text-foreground text-sm font-semibold tabular-nums\">\r\n              {option.price}\r\n            </span>\r\n          </label>\r\n        ))}\r\n      </RadioGroup>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/radio-group/radio-group-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

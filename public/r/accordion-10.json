@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "accordion-10",
+  "title": "Accordion 10 - Role Permissions",
+  "description": "A permissions accordion with a switch per action and an enabled count badge on each section.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "accordion",
+    "badge",
+    "switch"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/accordion/accordion-10.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { CreditCardIcon, FolderIcon, UsersIcon } from \"lucide-react\";\r\nimport {\r\n  Accordion,\r\n  AccordionContent,\r\n  AccordionItem,\r\n  AccordionTrigger,\r\n} from \"@/components/ui/accordion\";\r\nimport { Badge } from \"@/components/ui/badge\";\r\nimport { Switch } from \"@/components/ui/switch\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst modules = [\r\n  {\r\n    value: \"projects\",\r\n    label: \"Projects\",\r\n    icon: FolderIcon,\r\n    tint: \"bg-blue-500/15 text-blue-500\",\r\n    permissions: [\"View projects\", \"Create projects\", \"Archive projects\", \"Delete projects\"],\r\n  },\r\n  {\r\n    value: \"members\",\r\n    label: \"Members\",\r\n    icon: UsersIcon,\r\n    tint: \"bg-teal-400/15 text-teal-400\",\r\n    permissions: [\"View members\", \"Invite members\", \"Change roles\"],\r\n  },\r\n  {\r\n    value: \"billing\",\r\n    label: \"Billing\",\r\n    icon: CreditCardIcon,\r\n    tint: \"bg-orange-400/15 text-orange-400\",\r\n    permissions: [\"View invoices\", \"Update payment method\", \"Change plan\"],\r\n  },\r\n];\r\n\r\nexport default function Accordion10() {\r\n  const [granted, setGranted] = useState<string[]>([\r\n    \"View projects\",\r\n    \"Create projects\",\r\n    \"View members\",\r\n    \"Invite members\",\r\n    \"View invoices\",\r\n  ]);\r\n\r\n  const toggle = (permission: string, on: boolean) =>\r\n    setGranted((current) =>\r\n      on ? [...current, permission] : current.filter((item) => item !== permission),\r\n    );\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-lg flex-col gap-3\">\r\n      <div className=\"flex flex-col gap-0.5\">\r\n        <p className=\"text-foreground text-base font-semibold\">Editor role</p>\r\n        <p className=\"text-muted-foreground text-sm\">Choose what editors can do in each area.</p>\r\n      </div>\r\n      <Accordion\r\n        defaultValue={[\"projects\"]}\r\n        className=\"bg-background rounded-xl border border-border\"\r\n      >\r\n        {modules.map((module) => {\r\n          const count = module.permissions.filter((item) => granted.includes(item)).length;\r\n          return (\r\n            <AccordionItem key={module.value} value={module.value}>\r\n              <AccordionTrigger className=\"cursor-pointer items-center px-4 py-3 hover:no-underline\">\r\n                <span className=\"flex flex-1 items-center gap-3\">\r\n                  <span className={cn(\"flex size-8 items-center justify-center rounded-lg\", module.tint)}>\r\n                    <module.icon className=\"size-4\" />\r\n                  </span>\r\n                  <span className=\"text-sm font-medium\">{module.label}</span>\r\n                  <Badge variant=\"outline\" className=\"ml-auto mr-2 font-normal tabular-nums\">\r\n                    {count} of {module.permissions.length}\r\n                  </Badge>\r\n                </span>\r\n              </AccordionTrigger>\r\n              <AccordionContent className=\"px-4 pb-3\">\r\n                <ul className=\"flex flex-col gap-1 pl-11\">\r\n                  {module.permissions.map((permission) => {\r\n                    const id = `accordion-10-${permission.toLowerCase().replace(/\\s+/g, \"-\")}`;\r\n                    return (\r\n                      <li key={permission} className=\"flex items-center justify-between py-1.5\">\r\n                        <label htmlFor={id} className=\"text-foreground text-sm\">\r\n                          {permission}\r\n                        </label>\r\n                        <Switch\r\n                          id={id}\r\n                          checked={granted.includes(permission)}\r\n                          onCheckedChange={(on) => toggle(permission, on)}\r\n                        />\r\n                      </li>\r\n                    );\r\n                  })}\r\n                </ul>\r\n              </AccordionContent>\r\n            </AccordionItem>\r\n          );\r\n        })}\r\n      </Accordion>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/accordion/accordion-10.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

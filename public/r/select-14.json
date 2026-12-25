@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "select-14",
+  "title": "Select 14 - Inline Sentence Select",
+  "description": "Ghost select triggers placed inside a sentence for natural language notification settings.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "select"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/select/select-14.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { BellIcon } from \"lucide-react\";\r\nimport {\r\n  Select,\r\n  SelectContent,\r\n  SelectItem,\r\n  SelectTrigger,\r\n  SelectValue,\r\n} from \"@/components/ui/select\";\r\n\r\nconst frequencies = [\r\n  { value: \"instantly\", label: \"instantly\" },\r\n  { value: \"hourly\", label: \"once an hour\" },\r\n  { value: \"daily\", label: \"once a day\" },\r\n  { value: \"weekly\", label: \"once a week\" },\r\n];\r\n\r\nconst topics = [\r\n  { value: \"everything\", label: \"all activity\" },\r\n  { value: \"mentions\", label: \"mentions only\" },\r\n  { value: \"assigned\", label: \"issues assigned to me\" },\r\n];\r\n\r\nconst triggerClassName =\r\n  \"text-foreground inline-flex h-7 gap-1 align-middle border-0 border-b border-dashed border-border bg-transparent px-1 font-medium rounded-none hover:bg-muted dark:bg-transparent\";\r\n\r\nexport default function Select14() {\r\n  const [frequency, setFrequency] = useState(\"daily\");\r\n  const [topic, setTopic] = useState(\"mentions\");\r\n\r\n  const frequencyLabel = frequencies.find((item) => item.value === frequency)?.label;\r\n  const topicLabel = topics.find((item) => item.value === topic)?.label;\r\n\r\n  return (\r\n    <div className=\"bg-background flex w-full max-w-md items-start gap-3 rounded-xl border border-border p-4\">\r\n      <span className=\"bg-sky-400/15 text-sky-400 flex size-9 shrink-0 items-center justify-center rounded-lg\">\r\n        <BellIcon className=\"size-4\" />\r\n      </span>\r\n      <div className=\"text-muted-foreground text-sm leading-8\">\r\n        Email me{\" \"}\r\n        <Select value={frequency} onValueChange={(next) => next && setFrequency(next)}>\r\n          <SelectTrigger aria-label=\"Frequency\" className={triggerClassName}>\r\n            <SelectValue>{frequencyLabel}</SelectValue>\r\n          </SelectTrigger>\r\n          <SelectContent alignItemWithTrigger={false} align=\"start\" className=\"w-48\">\r\n            {frequencies.map((item) => (\r\n              <SelectItem key={item.value} value={item.value}>\r\n                {item.label}\r\n              </SelectItem>\r\n            ))}\r\n          </SelectContent>\r\n        </Select>{\" \"}\r\n        with a summary of{\" \"}\r\n        <Select value={topic} onValueChange={(next) => next && setTopic(next)}>\r\n          <SelectTrigger aria-label=\"Topic\" className={triggerClassName}>\r\n            <SelectValue>{topicLabel}</SelectValue>\r\n          </SelectTrigger>\r\n          <SelectContent alignItemWithTrigger={false} align=\"start\" className=\"w-48\">\r\n            {topics.map((item) => (\r\n              <SelectItem key={item.value} value={item.value}>\r\n                {item.label}\r\n              </SelectItem>\r\n            ))}\r\n          </SelectContent>\r\n        </Select>\r\n        .\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/select/select-14.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

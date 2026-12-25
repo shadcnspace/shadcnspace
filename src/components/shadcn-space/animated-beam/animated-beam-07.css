@@ -1,0 +1,90 @@
+.animated-beam-07-pulse {
+  stroke-dasharray: 14 200;
+  stroke-dashoffset: 14;
+  animation-duration: 3.6s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* The request travels first, the response comes back once it lands */
+.animated-beam-07-request {
+  animation-name: animated-beam-07-flow-request;
+}
+
+.animated-beam-07-response {
+  animation-name: animated-beam-07-flow-response;
+}
+
+@keyframes animated-beam-07-flow-request {
+  0% {
+    stroke-dashoffset: 14;
+  }
+  38%,
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+
+@keyframes animated-beam-07-flow-response {
+  0%,
+  50% {
+    stroke-dashoffset: 14;
+  }
+  88%,
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+
+/* Labels fade in while their beam is moving */
+.animated-beam-07-label {
+  animation-duration: 3.6s;
+  animation-timing-function: ease-out;
+  animation-iteration-count: infinite;
+}
+
+.animated-beam-07-label-request {
+  animation-name: animated-beam-07-show-request;
+}
+
+.animated-beam-07-label-response {
+  animation-name: animated-beam-07-show-response;
+}
+
+@keyframes animated-beam-07-show-request {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes animated-beam-07-show-response {
+  0%,
+  45% {
+    opacity: 0.35;
+  }
+  52%,
+  95% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-beam-07-pulse {
+    animation: none;
+    stroke-dasharray: none;
+    opacity: 0.4;
+  }
+
+  .animated-beam-07-label {
+    animation: none;
+    opacity: 1;
+  }
+}

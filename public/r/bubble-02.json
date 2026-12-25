@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-02",
+  "title": "Bubble 02 - Alignment",
+  "description": "Two-sided chat exchange showing align start for received messages and align end for sent replies",
+  "dependencies": [],
+  "registryDependencies": [
+    "bubble"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-02.tsx",
+      "content": "import { Bubble, BubbleContent } from \"@/components/ui/bubble\";\r\n\r\nconst MESSAGES = [\r\n  { align: \"start\", text: \"Are we still on for the design review at 2?\" },\r\n  { align: \"end\", text: \"Yes, I'll be there.\" },\r\n  { align: \"start\", text: \"Great, I'll share the deck beforehand.\" },\r\n  { align: \"end\", text: \"Sounds good, thanks!\" },\r\n] as const;\r\n\r\nconst BubbleAlignment = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-4\">\r\n      {MESSAGES.map(({ align, text }, index) => (\r\n        <Bubble\r\n          key={index}\r\n          align={align}\r\n          variant={align === \"end\" ? \"default\" : \"secondary\"}\r\n          className={\r\n            align === \"end\"\r\n              ? \"*:data-[slot=bubble-content]:bg-blue-500! *:data-[slot=bubble-content]:text-white!\"\r\n              : undefined\r\n          }\r\n        >\r\n          <BubbleContent>{text}</BubbleContent>\r\n        </Bubble>\r\n      ))}\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleAlignment;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-02.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

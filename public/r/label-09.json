@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "label-09",
+  "title": "Label 09 - With Inline Link",
+  "description": "A sign in form where the password label carries a forgot password link on the right.",
+  "dependencies": [],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/label/label-09.tsx",
+      "content": "import { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\n\r\nexport default function Label09() {\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col gap-5\">\r\n      <div className=\"flex flex-col gap-2\">\r\n        <Label htmlFor=\"label-09-email\">Work email</Label>\r\n        <Input id=\"label-09-email\" type=\"email\" autoComplete=\"email\" placeholder=\"you@company.com\" />\r\n      </div>\r\n      <div className=\"flex flex-col gap-2\">\r\n        <div className=\"flex items-center justify-between\">\r\n          <Label htmlFor=\"label-09-password\">Password</Label>\r\n          <a\r\n            href=\"#\"\r\n            className=\"text-muted-foreground hover:text-foreground text-xs font-medium underline-offset-4 transition-colors hover:underline\"\r\n          >\r\n            Forgot password?\r\n          </a>\r\n        </div>\r\n        <Input id=\"label-09-password\" type=\"password\" autoComplete=\"current-password\" />\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/label/label-09.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

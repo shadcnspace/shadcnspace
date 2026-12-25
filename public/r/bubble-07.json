@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-07",
+  "title": "Bubble 07 - Tooltip",
+  "description": "Sent message with a read-receipt icon inside BubbleReactions, using Tooltip to reveal when the message was seen",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "bubble",
+    "button",
+    "tooltip"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-07.tsx",
+      "content": "import { CheckIcon } from \"lucide-react\";\r\nimport {\r\n  Bubble,\r\n  BubbleContent,\r\n  BubbleReactions,\r\n} from \"@/components/ui/bubble\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport {\r\n  Tooltip,\r\n  TooltipContent,\r\n  TooltipTrigger,\r\n} from \"@/components/ui/tooltip\";\r\n\r\nconst SENT_BUBBLE_CLASS =\r\n  \"*:data-[slot=bubble-content]:bg-blue-500! *:data-[slot=bubble-content]:text-white!\";\r\n\r\nconst BubbleTooltipDemo = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-4 py-12\">\r\n      <Bubble variant=\"secondary\">\r\n        <BubbleContent>Did you merge the fix yet?</BubbleContent>\r\n      </Bubble>\r\n      <Bubble align=\"end\" className={SENT_BUBBLE_CLASS}>\r\n        <BubbleContent>Yes, just merged it.</BubbleContent>\r\n        <BubbleReactions>\r\n          <Tooltip>\r\n            <TooltipTrigger\r\n              render={\r\n                <Button\r\n                  variant=\"ghost\"\r\n                  size=\"icon-xs\"\r\n                  className=\"cursor-pointer\"\r\n                >\r\n                  <CheckIcon />\r\n                </Button>\r\n              }\r\n            />\r\n            <TooltipContent>Seen today at 2:47 PM</TooltipContent>\r\n          </Tooltip>\r\n        </BubbleReactions>\r\n      </Bubble>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleTooltipDemo;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

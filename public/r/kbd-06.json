@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "kbd-06",
+  "title": "KBD 06 - Shortcut Cheat Sheet",
+  "description": "A grouped keyboard shortcut reference with key combos and then sequences.",
+  "dependencies": [],
+  "registryDependencies": [
+    "kbd"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/kbd/kbd-06.tsx",
+      "content": "import { Kbd, KbdGroup } from \"@/components/ui/kbd\";\r\n\r\ntype Shortcut = { label: string; keys: string[]; sequence?: boolean };\r\n\r\nconst groups: { title: string; items: Shortcut[] }[] = [\r\n  {\r\n    title: \"General\",\r\n    items: [\r\n      { label: \"Open command menu\", keys: [\"⌘\", \"K\"] },\r\n      { label: \"Toggle sidebar\", keys: [\"⌘\", \"B\"] },\r\n      { label: \"Open settings\", keys: [\"⌘\", \",\"] },\r\n    ],\r\n  },\r\n  {\r\n    title: \"Editing\",\r\n    items: [\r\n      { label: \"Bold\", keys: [\"⌘\", \"B\"] },\r\n      { label: \"Insert link\", keys: [\"⌘\", \"K\"] },\r\n      { label: \"Undo\", keys: [\"⌘\", \"Z\"] },\r\n      { label: \"Redo\", keys: [\"⌘\", \"⇧\", \"Z\"] },\r\n    ],\r\n  },\r\n  {\r\n    title: \"Navigation\",\r\n    items: [\r\n      { label: \"Go to inbox\", keys: [\"G\", \"I\"], sequence: true },\r\n      { label: \"Go to projects\", keys: [\"G\", \"P\"], sequence: true },\r\n    ],\r\n  },\r\n];\r\n\r\nexport default function Kbd06() {\r\n  return (\r\n    <div className=\"bg-background w-full max-w-md rounded-xl border border-border p-5\">\r\n      <div className=\"mb-4 flex items-center justify-between\">\r\n        <p className=\"text-foreground text-base font-semibold\">Keyboard shortcuts</p>\r\n        <KbdGroup>\r\n          <Kbd>?</Kbd>\r\n        </KbdGroup>\r\n      </div>\r\n      <div className=\"flex flex-col gap-5\">\r\n        {groups.map((group) => (\r\n          <section key={group.title} className=\"flex flex-col gap-1\">\r\n            <h3 className=\"text-muted-foreground text-xs font-medium tracking-wide uppercase\">\r\n              {group.title}\r\n            </h3>\r\n            <ul className=\"flex flex-col\">\r\n              {group.items.map((item) => (\r\n                <li\r\n                  key={`${group.title}-${item.label}`}\r\n                  className=\"flex items-center justify-between border-b border-border py-2 text-sm last:border-b-0\"\r\n                >\r\n                  <span className=\"text-foreground\">{item.label}</span>\r\n                  <KbdGroup>\r\n                    {item.keys.map((key, index) => (\r\n                      <span key={key + index} className=\"flex items-center gap-1\">\r\n                        {item.sequence && index > 0 && (\r\n                          <span className=\"text-muted-foreground text-xs\">then</span>\r\n                        )}\r\n                        <Kbd>{key}</Kbd>\r\n                      </span>\r\n                    ))}\r\n                  </KbdGroup>\r\n                </li>\r\n              ))}\r\n            </ul>\r\n          </section>\r\n        ))}\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/kbd/kbd-06.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

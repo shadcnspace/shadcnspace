@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "button-45",
+  "title": "Button 45 - Download Progress",
+  "description": "A download button that fills with progress, can be cancelled, and confirms when saved.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/button/button-45.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useEffect, useState } from \"react\";\r\nimport { CheckIcon, DownloadIcon, XIcon } from \"lucide-react\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\ntype State = \"idle\" | \"downloading\" | \"done\";\r\n\r\nexport default function Button45() {\r\n  const [state, setState] = useState<State>(\"idle\");\r\n  const [progress, setProgress] = useState(0);\r\n\r\n  useEffect(() => {\r\n    if (state !== \"downloading\") return;\r\n    if (progress >= 100) {\r\n      setState(\"done\");\r\n      return;\r\n    }\r\n    const timer = setTimeout(\r\n      () => setProgress((value) => Math.min(100, value + Math.ceil(Math.random() * 12))),\r\n      120,\r\n    );\r\n    return () => clearTimeout(timer);\r\n  }, [state, progress]);\r\n\r\n  const start = () => {\r\n    setProgress(0);\r\n    setState(\"downloading\");\r\n  };\r\n\r\n  const cancel = () => {\r\n    setState(\"idle\");\r\n    setProgress(0);\r\n  };\r\n\r\n  return (\r\n    <div className=\"flex items-center gap-2\">\r\n      <Button\r\n        variant=\"outline\"\r\n        onClick={state === \"idle\" ? start : state === \"done\" ? cancel : undefined}\r\n        aria-live=\"polite\"\r\n        className={cn(\r\n          \"relative h-10 w-48 cursor-pointer overflow-hidden\",\r\n          state === \"done\" && \"border-teal-400 text-teal-400 hover:text-teal-400\",\r\n        )}\r\n      >\r\n        {state === \"downloading\" && (\r\n          <span\r\n            aria-hidden\r\n            className=\"absolute inset-y-0 left-0 bg-blue-500/15 transition-all duration-150\"\r\n            style={{ width: `${progress}%` }}\r\n          />\r\n        )}\r\n        <span className=\"relative flex items-center gap-2\">\r\n          {state === \"idle\" && (\r\n            <>\r\n              <DownloadIcon />\r\n              Download report\r\n            </>\r\n          )}\r\n          {state === \"downloading\" && (\r\n            <>\r\n              <span className=\"tabular-nums\">{progress}%</span>\r\n              <span className=\"text-muted-foreground\">of 24 MB</span>\r\n            </>\r\n          )}\r\n          {state === \"done\" && (\r\n            <>\r\n              <CheckIcon />\r\n              Saved to Downloads\r\n            </>\r\n          )}\r\n        </span>\r\n      </Button>\r\n      {state === \"downloading\" && (\r\n        <Button\r\n          variant=\"ghost\"\r\n          size=\"icon\"\r\n          onClick={cancel}\r\n          aria-label=\"Cancel download\"\r\n          className=\"text-muted-foreground size-10 cursor-pointer\"\r\n        >\r\n          <XIcon />\r\n        </Button>\r\n      )}\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/button/button-45.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

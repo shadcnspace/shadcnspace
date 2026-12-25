@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-mask-04",
+  "title": "Input Mask 04 - Phone Number",
+  "description": "A US phone number mask with a country prefix and a digits remaining hint.",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-mask/input-mask-04.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { PhoneIcon } from \"lucide-react\";\r\nimport { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\n\r\nconst formatPhone = (value: string) => {\r\n  const digits = value.replace(/\\D/g, \"\").slice(0, 10);\r\n  if (digits.length === 0) return \"\";\r\n  if (digits.length < 4) return `(${digits}`;\r\n  if (digits.length < 7) return `(${digits.slice(0, 3)}) ${digits.slice(3)}`;\r\n  return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;\r\n};\r\n\r\nexport default function InputMask04() {\r\n  const [value, setValue] = useState(\"\");\r\n  const digits = value.replace(/\\D/g, \"\").length;\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col gap-2\">\r\n      <Label htmlFor=\"input-mask-04\">Phone number</Label>\r\n      <div className=\"relative\">\r\n        <PhoneIcon className=\"text-muted-foreground absolute top-1/2 left-3 size-4 -translate-y-1/2\" />\r\n        <span className=\"text-muted-foreground absolute top-1/2 left-9 -translate-y-1/2 text-sm\">+1</span>\r\n        <Input\r\n          id=\"input-mask-04\"\r\n          type=\"tel\"\r\n          inputMode=\"tel\"\r\n          autoComplete=\"tel-national\"\r\n          placeholder=\"(555) 000-0000\"\r\n          value={value}\r\n          onChange={(event) => setValue(formatPhone(event.target.value))}\r\n          className=\"bg-background pl-15 tabular-nums\"\r\n          aria-describedby=\"input-mask-04-hint\"\r\n        />\r\n      </div>\r\n      <p id=\"input-mask-04-hint\" className=\"text-muted-foreground text-xs tabular-nums\">\r\n        {digits === 10 ? \"Looks good.\" : `${10 - digits} digits to go`}\r\n      </p>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-mask/input-mask-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

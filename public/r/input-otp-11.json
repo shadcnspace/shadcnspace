@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "input-otp-11",
+  "title": "Input OTP 12 - Auto Verify Status",
+  "description": "An OTP input that verifies on completion and shows checking, success, and error states.",
+  "dependencies": [
+    "lucide-react",
+    "input-otp"
+  ],
+  "registryDependencies": [
+    "input-otp",
+    "spinner"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/input-otp/input-otp-11.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useEffect, useState } from \"react\";\r\nimport { CircleCheckIcon, CircleXIcon } from \"lucide-react\";\r\nimport {\r\n  InputOTP,\r\n  InputOTPGroup,\r\n  InputOTPSeparator,\r\n  InputOTPSlot,\r\n} from \"@/components/ui/input-otp\";\r\nimport { Spinner } from \"@/components/ui/spinner\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst DEMO_CODE = \"246810\";\r\n\r\ntype Status = \"idle\" | \"checking\" | \"success\" | \"error\";\r\n\r\nexport default function InputOtp11() {\r\n  const [code, setCode] = useState(\"\");\r\n  const [status, setStatus] = useState<Status>(\"idle\");\r\n\r\n  useEffect(() => {\r\n    if (code.length < 6) return;\r\n    setStatus(\"checking\");\r\n    const timer = setTimeout(() => {\r\n      setStatus(code === DEMO_CODE ? \"success\" : \"error\");\r\n    }, 900);\r\n    return () => clearTimeout(timer);\r\n  }, [code]);\r\n\r\n  const handleChange = (next: string) => {\r\n    setCode(next);\r\n    if (next.length < 6) setStatus(\"idle\");\r\n  };\r\n\r\n  const slotClassName = cn(\r\n    \"size-10 text-base font-medium transition-colors\",\r\n    status === \"success\" && \"border-teal-400 text-teal-400\",\r\n    status === \"error\" && \"border-destructive text-destructive\",\r\n  );\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col items-center gap-4\">\r\n      <div className=\"flex flex-col items-center gap-1 text-center\">\r\n        <p className=\"text-foreground text-sm font-medium\">Two step verification</p>\r\n        <p className=\"text-muted-foreground text-xs\">\r\n          Enter the code from your authenticator app. Try {DEMO_CODE}.\r\n        </p>\r\n      </div>\r\n\r\n      <InputOTP\r\n        maxLength={6}\r\n        value={code}\r\n        onChange={handleChange}\r\n        disabled={status === \"checking\" || status === \"success\"}\r\n        aria-label=\"Authenticator code\"\r\n        aria-invalid={status === \"error\"}\r\n      >\r\n        <InputOTPGroup>\r\n          {[0, 1, 2].map((index) => (\r\n            <InputOTPSlot key={index} index={index} className={slotClassName} />\r\n          ))}\r\n        </InputOTPGroup>\r\n        <InputOTPSeparator />\r\n        <InputOTPGroup>\r\n          {[3, 4, 5].map((index) => (\r\n            <InputOTPSlot key={index} index={index} className={slotClassName} />\r\n          ))}\r\n        </InputOTPGroup>\r\n      </InputOTP>\r\n\r\n      <div className=\"flex h-5 items-center gap-1.5 text-sm\" aria-live=\"polite\">\r\n        {status === \"checking\" && (\r\n          <>\r\n            <Spinner className=\"text-muted-foreground size-4\" />\r\n            <span className=\"text-muted-foreground\">Checking code</span>\r\n          </>\r\n        )}\r\n        {status === \"success\" && (\r\n          <>\r\n            <CircleCheckIcon className=\"size-4 text-teal-400\" />\r\n            <span className=\"text-foreground\">Device verified</span>\r\n          </>\r\n        )}\r\n        {status === \"error\" && (\r\n          <>\r\n            <CircleXIcon className=\"text-destructive size-4\" />\r\n            <span className=\"text-destructive\">That code did not match</span>\r\n          </>\r\n        )}\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/input-otp/input-otp-11.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

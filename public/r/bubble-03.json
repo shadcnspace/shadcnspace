@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-03",
+  "title": "Bubble 03 - Bubble Group",
+  "description": "A back-and-forth exchange where a burst of three consecutive sent messages is wrapped in BubbleGroup, with a reaction on the last one",
+  "dependencies": [],
+  "registryDependencies": [
+    "bubble"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-03.tsx",
+      "content": "import {\r\n  Bubble,\r\n  BubbleContent,\r\n  BubbleGroup,\r\n  BubbleReactions,\r\n} from \"@/components/ui/bubble\";\r\n\r\nconst SENT_BURST = [\r\n  \"You tell me, it was working an hour ago.\",\r\n  \"Nothing changed on my end.\",\r\n  \"Check the last deploy, that's probably it.\",\r\n];\r\n\r\nconst SENT_BUBBLE_CLASS =\r\n  \"*:data-[slot=bubble-content]:bg-blue-500! *:data-[slot=bubble-content]:text-white!\";\r\n\r\nconst BubbleGroupDemo = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-6\">\r\n      <Bubble variant=\"secondary\" align=\"start\">\r\n        <BubbleContent>The staging build is broken again.</BubbleContent>\r\n      </Bubble>\r\n\r\n      <BubbleGroup>\r\n        {SENT_BURST.map((text, index) => (\r\n          <Bubble key={index} align=\"end\" className={SENT_BUBBLE_CLASS}>\r\n            <BubbleContent>{text}</BubbleContent>\r\n            {index === SENT_BURST.length - 1 && (\r\n              <BubbleReactions\r\n                align=\"start\"\r\n                role=\"img\"\r\n                aria-label=\"Reaction: eyes\"\r\n              >\r\n                <span>👀</span>\r\n              </BubbleReactions>\r\n            )}\r\n          </Bubble>\r\n        ))}\r\n      </BubbleGroup>\r\n\r\n      <Bubble variant=\"secondary\" align=\"start\">\r\n        <BubbleContent>\r\n          On it, comparing this deploy against yesterday's now.\r\n        </BubbleContent>\r\n      </Bubble>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleGroupDemo;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-03.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

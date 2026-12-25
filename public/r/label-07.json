@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "label-07",
+  "title": "Label 07 - Required and Optional",
+  "description": "Labels that mark a required field with an accessible asterisk and an optional field with a hint.",
+  "dependencies": [],
+  "registryDependencies": [
+    "input",
+    "label"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/label/label-07.tsx",
+      "content": "import { Input } from \"@/components/ui/input\";\r\nimport { Label } from \"@/components/ui/label\";\r\n\r\nexport default function Label07() {\r\n  return (\r\n    <div className=\"flex w-full max-w-sm flex-col gap-5\">\r\n      <div className=\"flex flex-col gap-2\">\r\n        <Label htmlFor=\"label-07-company\">\r\n          Company name\r\n          <span className=\"text-orange-400\" aria-hidden>\r\n            *\r\n          </span>\r\n          <span className=\"sr-only\">(required)</span>\r\n        </Label>\r\n        <Input id=\"label-07-company\" required placeholder=\"Acme Inc.\" />\r\n      </div>\r\n\r\n      <div className=\"flex flex-col gap-2\">\r\n        <Label htmlFor=\"label-07-vat\" className=\"w-full justify-between\">\r\n          VAT number\r\n          <span className=\"text-muted-foreground text-xs font-normal\">Optional</span>\r\n        </Label>\r\n        <Input\r\n          id=\"label-07-vat\"\r\n          placeholder=\"GB123456789\"\r\n          aria-describedby=\"label-07-vat-hint\"\r\n        />\r\n        <p id=\"label-07-vat-hint\" className=\"text-muted-foreground text-xs\">\r\n          Add it to show on every invoice.\r\n        </p>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/label/label-07.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

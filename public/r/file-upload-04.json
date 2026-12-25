@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "file-upload-04",
+  "title": "File Upload 04 - Avatar",
+  "description": "Avatar uploader with a camera overlay, drag and drop onto the avatar, and upload and remove actions",
+  "dependencies": [
+    "react-dropzone",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "avatar",
+    "button"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/file-upload/file-upload-04.tsx",
+      "content": "\"use client\";\r\n\r\nimport { useState } from \"react\";\r\nimport { useDropzone } from \"react-dropzone\";\r\nimport { Camera } from \"lucide-react\";\r\nimport { Avatar, AvatarFallback, AvatarImage } from \"@/components/ui/avatar\";\r\nimport { Button } from \"@/components/ui/button\";\r\nimport { cn } from \"@/lib/utils\";\r\n\r\nconst DEFAULT_AVATAR =\r\n  \"https://images.shadcnspace.com/assets/shadcn-dashboard/profile/user-1.webp\";\r\n\r\nexport default function FileUploadAvatar() {\r\n  const [src, setSrc] = useState<string | undefined>(DEFAULT_AVATAR);\r\n\r\n  const replace = (next?: string) => {\r\n    setSrc((prev) => {\r\n      if (prev?.startsWith(\"blob:\")) URL.revokeObjectURL(prev);\r\n      return next;\r\n    });\r\n  };\r\n\r\n  const { getRootProps, getInputProps, isDragActive, open } = useDropzone({\r\n    accept: { \"image/*\": [] },\r\n    multiple: false,\r\n    noClick: true,\r\n    noKeyboard: true,\r\n    onDrop: (files) => {\r\n      if (files[0]) replace(URL.createObjectURL(files[0]));\r\n    },\r\n  });\r\n\r\n  return (\r\n    <div className=\"flex w-full max-w-md items-center gap-5\">\r\n      <div {...getRootProps()} className=\"relative shrink-0\">\r\n        <input {...getInputProps()} />\r\n        <button\r\n          type=\"button\"\r\n          onClick={open}\r\n          aria-label=\"Change profile photo\"\r\n          className={cn(\r\n            \"group relative block cursor-pointer rounded-full outline-none ring-offset-2 ring-offset-background focus-visible:ring-2 focus-visible:ring-ring\",\r\n            isDragActive && \"ring-2 ring-primary\",\r\n          )}\r\n        >\r\n          <Avatar className=\"size-24\">\r\n            <AvatarImage src={src} alt=\"Profile photo\" />\r\n            <AvatarFallback className=\"text-2xl\">MC</AvatarFallback>\r\n          </Avatar>\r\n          <span\r\n            className={cn(\r\n              \"absolute inset-0 flex items-center justify-center rounded-full bg-black/55 text-white transition-opacity\",\r\n              isDragActive ? \"opacity-100\" : \"opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100\",\r\n            )}\r\n          >\r\n            <Camera className=\"size-6\" />\r\n          </span>\r\n        </button>\r\n      </div>\r\n\r\n      <div className=\"min-w-0\">\r\n        <h3 className=\"text-sm font-semibold\">Profile photo</h3>\r\n        <p className=\"mt-0.5 text-xs text-muted-foreground\">\r\n          Drop an image onto the avatar, or choose one. JPG, PNG or WebP up to 2 MB.\r\n        </p>\r\n        <div className=\"mt-3 flex gap-2\">\r\n          <Button size=\"sm\" className=\"cursor-pointer\" onClick={open}>\r\n            Upload new\r\n          </Button>\r\n          <Button\r\n            size=\"sm\"\r\n            variant=\"outline\"\r\n            className=\"cursor-pointer\"\r\n            disabled={!src}\r\n            onClick={() => replace(undefined)}\r\n          >\r\n            Remove\r\n          </Button>\r\n        </div>\r\n      </div>\r\n    </div>\r\n  );\r\n}\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/file-upload/file-upload-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}

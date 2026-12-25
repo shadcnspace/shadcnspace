@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "bubble-04",
+  "title": "Bubble 04 - Links & Buttons",
+  "description": "Interactive bubbles rendered as a real button and a real link via BubbleContent's render prop, for quick actions and reference links in a chat",
+  "dependencies": [],
+  "registryDependencies": [
+    "bubble"
+  ],
+  "files": [
+    {
+      "path": "src/components/shadcn-space/bubble/bubble-04.tsx",
+      "content": "import { Bubble, BubbleContent } from \"@/components/ui/bubble\";\r\n\r\nconst BubbleLinksAndButtons = () => {\r\n  return (\r\n    <div className=\"flex w-full max-w-90 flex-col gap-3\">\r\n      <Bubble variant=\"secondary\" align=\"start\">\r\n        <BubbleContent>Need help getting back into your account?</BubbleContent>\r\n      </Bubble>\r\n\r\n      <Bubble align=\"start\">\r\n        <BubbleContent\r\n          render={<button type=\"button\" className=\"cursor-pointer\" />}\r\n        >\r\n          Reset my password\r\n        </BubbleContent>\r\n      </Bubble>\r\n\r\n      <Bubble variant=\"outline\" align=\"start\">\r\n        <BubbleContent\r\n          render={\r\n            <a\r\n              href=\"#\"\r\n              target=\"_blank\"\r\n              rel=\"noopener noreferrer\"\r\n            />\r\n          }\r\n        >\r\n          Read our security FAQ\r\n        </BubbleContent>\r\n      </Bubble>\r\n    </div>\r\n  );\r\n};\r\n\r\nexport default BubbleLinksAndButtons;\r\n",
+      "type": "registry:component",
+      "target": "components/shadcn-space/bubble/bubble-04.tsx"
+    }
+  ],
+  "type": "registry:component"
+}
